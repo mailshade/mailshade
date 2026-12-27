@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "source": {
+    "name": "Peter Lowe's ad server list",
+    "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&mimetype=plaintext&showintro=1&notrackers=1",
+    "homepage": "https://pgl.yoyo.org/adservers/",
+    "policy": "https://pgl.yoyo.org/adservers/policy.php",
+    "lastModified": "Mon, 17 Aug 2026 15:23:00 GMT",
+    "canonicalDomainSha256": "bedf5632895dc626703f25565055dc29c89cc16a828e6b755183364b817990b9",
+    "snapshot": "third_party/peter-lowe/adservers-2026-08-17-ads-only.txt",
+    "trackersExcluded": true
+  },
+  "ruleSemantics": {
+    "action": "block",
+    "mainFrameExcluded": true,
+    "optInScope": "enabled client plus live optional host permission",
+    "domainCount": 2275,
+    "resourceTypes": [
+      "font",
+      "image",
+      "media",
+      "object",
+      "other",
+      "ping",
+      "script",
+      "stylesheet",
+      "sub_frame",
+      "websocket",
+      "xmlhttprequest"
+    ]
+  },
+  "clients": {
+    "gmail": [
+      "mail.google.com"
+    ],
+    "outlook": [
+      "outlook.live.com"
+    ],
+    "office365": [
+      "outlook.office.com",
+      "outlook.office365.com"
+    ],
+    "superhuman": [
+      "mail.superhuman.com"
+    ],
+    "yahoo": [
+      "mail.yahoo.com"
+    ],
+    "protonmail": [
+      "mail.proton.me"
+    ]
+  },
+  "rulesetSha256": {
+    "gmail": "e82e47308e967a75e228803d9b71f48335df320160bca6912a6160b0a4226864",
+    "outlook": "5ed2a172968af309be96cf6afa2c19d396372a6a21765f0d20ea450ab9cc24cc",
+    "office365": "8a401ae4b0e78ffd409985edabacc790eea64b2e9fd69d20b5ddb76e4eda0a3b",
+    "superhuman": "558537601115f49b9e4c2ac76db1387b8168f17a5c4d3beb1a54b6d69346cb44",
+    "yahoo": "4aaf8648e6db4732f7949f80959c8cc8134ed7dd01a52aa544fa9c9a4e98b05f",
+    "protonmail": "61f16fc9b24dc6c84ccd5f62f63f17e553c6e59773b435e2b206e27be5e7f824"
+  }
+}

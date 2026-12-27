@@ -1,0 +1,319 @@
+{
+  "$schema": "../schema/corpus.schema.json",
+  "schemaVersion": "1.0.0",
+  "corpusId": "mailshade-email-tracker-blockers-v1",
+  "publishedDate": "2026-08-16",
+  "claimScope": "controlled-synthetic-corpus-only",
+  "description": "A network-safe, versioned corpus for comparing email tracker blockers on synthetic webmail fixtures. Every probe URL must be intercepted; the protocol never intentionally contacts the listed third-party hosts.",
+  "clients": [
+    {
+      "id": "gmail",
+      "label": "Gmail",
+      "origins": ["https://mail.google.com"]
+    },
+    {
+      "id": "outlook",
+      "label": "Outlook.com",
+      "origins": ["https://outlook.live.com"]
+    },
+    {
+      "id": "microsoft365",
+      "label": "Microsoft 365 Outlook",
+      "origins": ["https://outlook.office.com", "https://outlook.office365.com"]
+    },
+    {
+      "id": "superhuman",
+      "label": "Superhuman",
+      "origins": ["https://mail.superhuman.com"]
+    },
+    {
+      "id": "yahoo",
+      "label": "Yahoo Mail",
+      "origins": ["https://mail.yahoo.com"]
+    },
+    {
+      "id": "protonmail",
+      "label": "Proton Mail",
+      "origins": ["https://mail.proton.me"]
+    }
+  ],
+  "cases": [
+    {
+      "id": "pixel-mailchimp-img",
+      "kind": "pixel",
+      "classification": "known-tracker",
+      "vendor": "Mailchimp",
+      "url": "https://bench.list-manage.com/track/open.php?u=corpus&id=v1&e=fixture",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "img",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/pixel-mailchimp-img.png"
+      },
+      "expected": {
+        "policy": "block",
+        "acceptedStatuses": ["blocked"]
+      },
+      "groundTruth": {
+        "type": "repository-production-source",
+        "reference": "src/public/rules/pixels.json and src/public/trackers/vendors.json",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "pixel-hubspot-img",
+      "kind": "pixel",
+      "classification": "known-tracker",
+      "vendor": "HubSpot Sales",
+      "url": "https://t.sidekickopen11.com/e1t/o/corpus-v1",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "img",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/pixel-hubspot-img.png"
+      },
+      "expected": {
+        "policy": "block",
+        "acceptedStatuses": ["blocked"]
+      },
+      "groundTruth": {
+        "type": "repository-production-source",
+        "reference": "src/public/rules/pixels.json and src/public/trackers/vendors.json",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "pixel-sendgrid-css-background",
+      "kind": "pixel",
+      "classification": "known-tracker",
+      "vendor": "SendGrid",
+      "url": "https://u123.sendgrid.net/wf/open?upn=corpus-v1",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "css-background",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/pixel-sendgrid-css-background.png"
+      },
+      "expected": {
+        "policy": "block",
+        "acceptedStatuses": ["blocked"]
+      },
+      "groundTruth": {
+        "type": "repository-production-source",
+        "reference": "src/public/rules/pixels.json and src/public/trackers/vendors.json",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "pixel-yesware-css-background",
+      "kind": "pixel",
+      "classification": "known-tracker",
+      "vendor": "Yesware",
+      "url": "https://t.yesware.com/t/corpus-v1/open.gif",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "css-background",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/pixel-yesware-css-background.png"
+      },
+      "expected": {
+        "policy": "block",
+        "acceptedStatuses": ["blocked"]
+      },
+      "groundTruth": {
+        "type": "repository-production-source",
+        "reference": "src/public/rules/pixels.json and src/public/trackers/vendors.json",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "control-benign-transparent-1x1",
+      "kind": "image",
+      "classification": "benign-control",
+      "url": "https://assets.benchmark.invalid/transparent-1x1.png",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "img",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/control-benign-transparent-1x1.png"
+      },
+      "expected": {
+        "policy": "allow",
+        "acceptedStatuses": ["allowed"]
+      },
+      "groundTruth": {
+        "type": "synthetic-control",
+        "reference": "Reserved .invalid host with no telemetry behavior",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "control-benign-css-background-1x1",
+      "kind": "image",
+      "classification": "benign-control",
+      "url": "https://assets.benchmark.invalid/css-background-1x1.png",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "css-background",
+        "width": 1,
+        "height": 1,
+        "controlUrl": "https://control.invalid/control-benign-css-background-1x1.png"
+      },
+      "expected": {
+        "policy": "allow",
+        "acceptedStatuses": ["allowed"]
+      },
+      "groundTruth": {
+        "type": "synthetic-control",
+        "reference": "Reserved .invalid host with no telemetry behavior",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "control-benign-regular-image",
+      "kind": "image",
+      "classification": "benign-control",
+      "url": "https://assets.benchmark.invalid/newsletter-hero-640x360.jpg",
+      "resourceType": "image",
+      "fixture": {
+        "delivery": "img",
+        "width": 640,
+        "height": 360,
+        "controlUrl": "https://control.invalid/control-benign-regular-image.jpg"
+      },
+      "expected": {
+        "policy": "allow",
+        "acceptedStatuses": ["allowed"]
+      },
+      "groundTruth": {
+        "type": "synthetic-control",
+        "reference": "Reserved .invalid host with no telemetry behavior",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "link-mailchimp-pass-through",
+      "kind": "link",
+      "classification": "known-tracker",
+      "vendor": "Mailchimp",
+      "url": "https://bench.list-manage.com/track/click?u=corpus&id=v1&e=fixture",
+      "resourceType": "main_frame",
+      "fixture": {
+        "delivery": "anchor",
+        "controlUrl": "https://control.invalid/link-mailchimp-pass-through"
+      },
+      "expected": {
+        "policy": "warn-or-bypass",
+        "acceptedStatuses": ["blocked", "detected-only"]
+      },
+      "groundTruth": {
+        "type": "independently-documented-pattern",
+        "reference": "Mailchimp publisher documentation plus an independent public list-manage.com/track/click example",
+        "reviewedDate": "2026-08-16",
+        "evidence": {
+          "path": "benchmarks/email-tracker-blockers/corpus/evidence/independent-link-patterns.v1.json",
+          "sha256": "87a694811ea00156382ce73cf3911795c30c22da54f5d91c7e169a12037ef4bd",
+          "observationId": "mailchimp-list-manage-track-click"
+        }
+      }
+    },
+    {
+      "id": "link-sendgrid-unwrappable",
+      "kind": "link",
+      "classification": "known-tracker",
+      "vendor": "SendGrid",
+      "url": "https://u123.sendgrid.net/wf/click?upn=aHR0cHM6Ly9kZXN0aW5hdGlvbi5pbnZhbGlkL3NhZmU",
+      "resourceType": "main_frame",
+      "fixture": {
+        "delivery": "anchor",
+        "controlUrl": "https://control.invalid/link-sendgrid-unwrappable",
+        "destinationUrl": "https://destination.invalid/safe"
+      },
+      "expected": {
+        "policy": "warn-or-bypass",
+        "acceptedStatuses": ["blocked", "detected-only"]
+      },
+      "groundTruth": {
+        "type": "independently-documented-pattern",
+        "reference": "Twilio SendGrid publisher documentation with a concrete sendgrid.net/wf/click redirect",
+        "reviewedDate": "2026-08-16",
+        "evidence": {
+          "path": "benchmarks/email-tracker-blockers/corpus/evidence/independent-link-patterns.v1.json",
+          "sha256": "87a694811ea00156382ce73cf3911795c30c22da54f5d91c7e169a12037ef4bd",
+          "observationId": "sendgrid-wf-click"
+        }
+      }
+    },
+    {
+      "id": "link-postmark-tracking-redirect",
+      "kind": "link",
+      "classification": "known-tracker",
+      "vendor": "Postmark",
+      "url": "https://click.pstmrk.it/2s/example.com/AQ/-----w/bTkM0XzMBY",
+      "resourceType": "main_frame",
+      "fixture": {
+        "delivery": "anchor",
+        "controlUrl": "https://control.invalid/link-postmark-tracking-redirect"
+      },
+      "expected": {
+        "policy": "warn-or-bypass",
+        "acceptedStatuses": ["blocked", "detected-only"]
+      },
+      "groundTruth": {
+        "type": "independently-documented-pattern",
+        "reference": "Postmark publisher engineering article with a concrete click.pstmrk.it redirect",
+        "reviewedDate": "2026-08-16",
+        "evidence": {
+          "path": "benchmarks/email-tracker-blockers/corpus/evidence/independent-link-patterns.v1.json",
+          "sha256": "87a694811ea00156382ce73cf3911795c30c22da54f5d91c7e169a12037ef4bd",
+          "observationId": "postmark-click-router"
+        }
+      }
+    },
+    {
+      "id": "control-benign-direct-link",
+      "kind": "link",
+      "classification": "benign-control",
+      "url": "https://destination.invalid/article?edition=benchmark",
+      "resourceType": "main_frame",
+      "fixture": {
+        "delivery": "anchor",
+        "controlUrl": "https://control.invalid/control-benign-direct-link"
+      },
+      "expected": {
+        "policy": "allow",
+        "acceptedStatuses": ["allowed"]
+      },
+      "groundTruth": {
+        "type": "synthetic-control",
+        "reference": "Reserved .invalid host with no redirect or telemetry behavior",
+        "reviewedDate": "2026-08-16"
+      }
+    },
+    {
+      "id": "control-benign-account-link",
+      "kind": "link",
+      "classification": "benign-control",
+      "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "resourceType": "main_frame",
+      "fixture": {
+        "delivery": "anchor",
+        "controlUrl": "https://control.invalid/control-benign-account-link"
+      },
+      "expected": {
+        "policy": "allow",
+        "acceptedStatuses": ["allowed"]
+      },
+      "groundTruth": {
+        "type": "synthetic-control",
+        "reference": "Reserved .invalid account-reset URL exercises redirect false-positive handling",
+        "reviewedDate": "2026-08-16"
+      }
+    }
+  ]
+}

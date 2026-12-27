@@ -1,0 +1,43 @@
+{
+  "evidenceType": "reporting-source-audit",
+  "finding": {
+    "aggregateHistoryObserved": true,
+    "exportOrDownloadApiDeclared": false,
+    "inspectableLocalRecordObserved": false,
+    "reason": "The options UI exposes aggregate counters retained in chrome.storage, but the reviewed package did not expose an event-level record or export/download control in the tested default UI."
+  },
+  "inspectedSourceFiles": [
+    {
+      "name": "manifest.json",
+      "sha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d"
+    },
+    {
+      "name": "options.html",
+      "sha256": "d29dfb5821fb16a5b30463455919d06da34ce47bad5a3b87670a8a466fd0ed99"
+    },
+    {
+      "name": "options.js",
+      "sha256": "8fadab64910f7d4d4488f6aadf6645f49edb7737f82d45d8cbaf0fc947227e21"
+    },
+    {
+      "name": "tools.js",
+      "sha256": "5e8103eaa8c9fa4250ddb6a2f28bced2ed4458f1e68c9e117aa69aef1efa0c84"
+    },
+    {
+      "name": "service-worker.js",
+      "sha256": "41c4aeb17338fe4962c1e6edfb48830740835f96004420d11f639ede3bfb4840"
+    }
+  ],
+  "limitations": [
+    "This zero score does not assert that no hidden developer-only path exists; it records what the exact package and tested UI objectively exposed."
+  ],
+  "product": {
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "recordedDate": "2026-08-16",
+  "schemaVersion": "1.0.0"
+}

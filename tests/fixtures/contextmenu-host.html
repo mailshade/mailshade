@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — contextmenu-resolver e2e fixture</title>
+    <style>
+      body {
+        font:
+          14px / 1.4 system-ui,
+          sans-serif;
+        margin: 40px auto;
+        max-width: 640px;
+        padding: 0 16px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      tr.zA {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      tr.zA td {
+        padding: 12px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Inbox (contextmenu fixture)</h1>
+
+    <!--
+      tr.zA / .yX.xY / .zF[name][email] is the Gmail legacy row shape that
+      gmailAdapter.findEmailRows + extractSender + resolveSenderFromPoint
+      walk. The e2e spec right-clicks #spec-chip, then synthesises a
+      chrome.contextMenus.onClicked event from the SW evaluate. The SW
+      sends `content:resolveSenderAtElement` to this tab; the content
+      script (loaded via page.addInitScript) replies with the lower-cased
+      domain `news.list-manage.com`.
+    -->
+    <table>
+      <tbody>
+        <tr class="zA" id="spec-row">
+          <td class="yX xY">
+            <span
+              id="spec-chip"
+              class="zF"
+              name="Spec Sender"
+              email="qa@news.list-manage.com"
+              >Spec Sender</span
+            >
+          </td>
+          <td class="y6">A mailshade contextmenu fixture row</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

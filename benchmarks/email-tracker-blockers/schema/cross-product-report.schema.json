@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mailshade.org/benchmarks/email-tracker-blockers/cross-product-quality-matrix-v1",
+  "title": "Cross-product email tracker blocker quality matrix",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "reportType",
+    "reportSchema",
+    "recordedDate",
+    "corpus",
+    "methodology",
+    "environment",
+    "scope",
+    "activeRunRoster",
+    "cohort",
+    "products",
+    "claimLimits",
+    "claimEligibility"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "reportType": { "const": "cross-product-quality-matrix" },
+    "reportSchema": { "$ref": "#/$defs/lockedInput" },
+    "recordedDate": { "type": "string", "format": "date" },
+    "corpus": { "$ref": "#/$defs/corpus" },
+    "methodology": { "$ref": "#/$defs/lockedInput" },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chromeVersion", "osName", "osVersion", "architecture"],
+      "properties": {
+        "chromeVersion": { "type": "string", "minLength": 1 },
+        "osName": { "type": "string", "minLength": 1 },
+        "osVersion": { "type": "string", "minLength": 1 },
+        "architecture": { "type": "string", "minLength": 1 }
+      }
+    },
+    "scope": { "type": "object" },
+    "activeRunRoster": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rosterId",
+            "recordedDate",
+            "manifest",
+            "observations",
+            "supplemental",
+            "comparisonReview"
+          ],
+          "properties": {
+            "rosterId": { "type": "string", "minLength": 1 },
+            "recordedDate": { "type": "string", "format": "date" },
+            "manifest": { "$ref": "#/$defs/artifact" },
+            "observations": {
+              "type": "array",
+              "minItems": 2,
+              "items": { "$ref": "#/$defs/runBinding" }
+            },
+            "supplemental": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/runBinding" }
+            },
+            "comparisonReview": {
+              "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/artifact" }]
+            }
+          }
+        }
+      ]
+    },
+    "cohort": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidateProductKeys",
+        "referenceProductKeys",
+        "candidateCohortComplete",
+        "discoveryEvidence",
+        "review"
+      ],
+      "properties": {
+        "candidateProductKeys": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "referenceProductKeys": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "candidateCohortComplete": { "type": "boolean" },
+        "discoveryEvidence": {
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/artifact" }]
+        },
+        "review": { "$ref": "#/$defs/review" }
+      }
+    },
+    "products": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "productKey",
+          "name",
+          "version",
+          "releaseStatus",
+          "setup",
+          "perOrigin",
+          "confusion",
+          "trackerRecall",
+          "benignSpecificity",
+          "missedTrackerCaseIds",
+          "blockedBenignCaseIds",
+          "provenanceStrata",
+          "hardFailures",
+          "hardFailureFree",
+          "pixelQualityScoreEligible",
+          "cohortEligible",
+          "dimensions",
+          "aggregateScore",
+          "fullRubricScoreEligible"
+        ],
+        "properties": {
+          "productKey": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "version": { "type": "string", "minLength": 1 },
+          "releaseStatus": { "enum": ["current-public", "release-candidate"] },
+          "setup": { "type": "object" },
+          "perOrigin": { "type": "object" },
+          "confusion": { "type": "object" },
+          "trackerRecall": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+          "benignSpecificity": {
+            "type": ["number", "null"],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "missedTrackerCaseIds": { "$ref": "#/$defs/stringArray" },
+          "blockedBenignCaseIds": { "$ref": "#/$defs/stringArray" },
+          "provenanceStrata": { "type": "object" },
+          "hardFailures": { "type": "array", "items": { "type": "object" } },
+          "hardFailureFree": { "type": "boolean" },
+          "pixelQualityScoreEligible": { "type": "boolean" },
+          "cohortEligible": { "type": "boolean" },
+          "dimensions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "trackerBlockingEfficacy",
+              "benignAssetPrecision",
+              "verifiedMultiWebmailCoverage",
+              "trackingLinkProtection",
+              "permissionAndDataMinimization",
+              "localEvidenceAndReporting"
+            ],
+            "properties": {
+              "trackerBlockingEfficacy": { "$ref": "#/$defs/scoreOrNull" },
+              "benignAssetPrecision": { "$ref": "#/$defs/scoreOrNull" },
+              "verifiedMultiWebmailCoverage": { "$ref": "#/$defs/scoreOrNull" },
+              "trackingLinkProtection": { "$ref": "#/$defs/scoreOrNull" },
+              "permissionAndDataMinimization": { "$ref": "#/$defs/scoreOrNull" },
+              "localEvidenceAndReporting": { "$ref": "#/$defs/scoreOrNull" }
+            }
+          },
+          "aggregateScore": { "$ref": "#/$defs/scoreOrNull" },
+          "fullRubricScoreEligible": { "type": "boolean" }
+        }
+      }
+    },
+    "claimLimits": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "const": "The comparison is limited to the reviewed direct category candidates and exact public product versions recorded on the stated date."
+        },
+        {
+          "const": "The score covers only the locked controlled documented-pattern, benign-control, real-client, tracking-link, privacy/permission and local-reporting tests."
+        },
+        {
+          "const": "The result does not establish universal coverage of every tracker, every mailbox state or any future product version."
+        }
+      ],
+      "items": false,
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "claimEligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "pixelQualityComparisonEligible",
+        "fullRubricScoreEligible",
+        "comparisonReviewComplete",
+        "activeRunRosterVerified",
+        "categoryWinnerClaimEligible",
+        "winner",
+        "canBecomeEligibleWithReviewedSupplementalEvidence",
+        "missingEvidenceLayers",
+        "reasons"
+      ],
+      "properties": {
+        "status": { "enum": ["eligible", "incomplete"] },
+        "pixelQualityComparisonEligible": { "type": "boolean" },
+        "fullRubricScoreEligible": { "type": "boolean" },
+        "comparisonReviewComplete": { "type": "boolean" },
+        "activeRunRosterVerified": { "type": "boolean" },
+        "categoryWinnerClaimEligible": { "type": "boolean" },
+        "winner": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["productKey", "name", "version", "aggregateScore"],
+              "properties": {
+                "productKey": { "type": "string", "minLength": 1 },
+                "name": { "type": "string", "minLength": 1 },
+                "version": { "type": "string", "minLength": 1 },
+                "aggregateScore": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            }
+          ]
+        },
+        "canBecomeEligibleWithReviewedSupplementalEvidence": { "type": "boolean" },
+        "missingEvidenceLayers": { "$ref": "#/$defs/stringArray" },
+        "reasons": { "$ref": "#/$defs/stringArray" }
+      }
+    }
+  },
+  "$defs": {
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256",
+        "evidenceKind",
+        "rankingEligible",
+        "aggregationUnit",
+        "probeSemantics",
+        "provenancePolicy"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "evidenceKind": { "const": "independently-sourced-pattern-ranking" },
+        "rankingEligible": { "const": true },
+        "aggregationUnit": { "const": "independent-family-macro-average" },
+        "probeSemantics": { "type": "string", "minLength": 1 },
+        "provenancePolicy": { "type": "string", "minLength": 1 }
+      }
+    },
+    "lockedInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "sha256"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "runBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "runId", "productKey"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "runId": { "type": "string", "minLength": 1 },
+        "productKey": { "type": "string", "minLength": 1 }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewed", "reviewedAt", "reviewer", "notes"],
+      "properties": {
+        "reviewed": { "type": "boolean" },
+        "reviewedAt": { "type": ["string", "null"], "format": "date-time" },
+        "reviewer": { "type": ["string", "null"] },
+        "notes": { "$ref": "#/$defs/stringArray" }
+      }
+    },
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "scoreOrNull": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100
+    }
+  }
+}

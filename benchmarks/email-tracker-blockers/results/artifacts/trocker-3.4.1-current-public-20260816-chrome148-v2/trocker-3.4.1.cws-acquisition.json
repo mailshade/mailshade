@@ -1,0 +1,24 @@
+{
+  "evidenceType": "chrome-web-store-current-public-acquisition",
+  "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+  "finalUrl": "https://clients2.googleusercontent.com/crx/blobs/Abe5cL6Bcx4fvs8fTRRxwt1Ot7q9Z26BkPiig6eBg2ZN0srFignwdEqovzVJDAq-wX1zt_xYzW3wAc6NNwR8gE9mkB69TZLf_jtQPft2FPQ4QIpQmSlCLdNSmUKNz_LYprUAxlKa5ZT9NOqjT_ex-ZXzPT1ehOdhI90S/BJOJFEILLMMOEADGOBBCKNKGDKNGBCDB_3_4_1_0.crx",
+  "packageFormat": "crx3",
+  "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+  "recordedDate": "2026-08-16",
+  "requestUrl": "https://clients2.google.com/service/update2/crx?response=redirect&prodversion=148.0.7778.96&acceptformat=crx2%2Ccrx3&x=id%3Dbjojfeillmmoeadgobbcknkgdkngbcdb%26uc",
+  "responseHeaders": {
+    "contentType": "application/x-chrome-extension",
+    "etag": "1e997ecf_3e363b64_f60558ac_1e0e6355_2c01be28",
+    "lastModified": "Fri, 10 Jul 2026 04:17:27 GMT"
+  },
+  "responseStatus": 200,
+  "retrievedAt": "2026-08-16T20:41:03.066Z",
+  "schemaVersion": "1.0.0",
+  "signature": {
+    "algorithm": "rsa-pkcs1-sha256",
+    "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+    "verified": true
+  },
+  "sourceAuthority": "chrome-web-store-update-service",
+  "version": "3.4.1"
+}

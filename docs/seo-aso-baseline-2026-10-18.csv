@@ -1,0 +1,31 @@
+product,source,metric,period_start,period_end,value,previous_start,previous_end,previous_value,note
+Mailshade,Search Console,clicks,2026-09-19,2026-10-16,4,2026-08-22,2026-09-18,1,Web search; domain property
+Mailshade,Search Console,impressions,2026-09-19,2026-10-16,170,2026-08-22,2026-09-18,163,Query rows omit anonymized queries; do not sum page impressions
+Tabwell,Search Console,clicks,2026-09-19,2026-10-16,3,2026-08-22,2026-09-18,1,Web search; domain property
+Tabwell,Search Console,impressions,2026-09-19,2026-10-16,109,2026-08-22,2026-09-18,290,Web search; domain property
+Kliplet,Search Console,clicks,2026-09-19,2026-10-16,4,2026-08-22,2026-09-18,4,Web search; domain property
+Kliplet,Search Console,impressions,2026-09-19,2026-10-16,150,2026-08-22,2026-09-18,272,Web search; domain property
+Mailshade,Chrome Web Store,page_views,2026-09-18,2026-10-16,85,,,,Exact displayed dates under Last 30 days; not equal to GSC period
+Mailshade,Chrome Web Store,store_impressions,2026-09-18,2026-10-16,968,,,,Not Google Search impressions
+Mailshade,Chrome Web Store,install_requests,2026-09-18,2026-10-16,67,,,,Includes successful unsuccessful and unknown requests; not completed installs
+Mailshade,Chrome Web Store,uninstalls,2026-09-18,2026-10-16,9,,,,Dashboard total
+Mailshade,Chrome Web Store,average_weekly_users,2026-09-18,2026-10-16,23,,,,Not feature usage or retention
+Tabwell,Chrome Web Store,page_views,2026-09-18,2026-10-16,34,,,,Exact displayed dates under Last 30 days
+Tabwell,Chrome Web Store,store_impressions,2026-09-18,2026-10-16,274,,,,Not Google Search impressions
+Tabwell,Chrome Web Store,install_requests,2026-09-18,2026-10-16,57,,,,Includes successful unsuccessful and unknown requests
+Tabwell,Chrome Web Store,uninstalls,2026-09-18,2026-10-16,3,,,,Dashboard total
+Tabwell,Chrome Web Store,average_weekly_users,2026-09-18,2026-10-16,19,,,,Not feature usage or retention
+Kliplet,Chrome Web Store,page_views,2026-09-18,2026-10-16,19,,,,Exact displayed dates under Last 30 days
+Kliplet,Chrome Web Store,store_impressions,2026-09-18,2026-10-16,89,,,,Not Google Search impressions
+Kliplet,Chrome Web Store,install_requests,2026-09-18,2026-10-16,60,,,,Includes successful unsuccessful and unknown requests
+Kliplet,Chrome Web Store,uninstalls,2026-09-18,2026-10-16,0,,,,Dashboard total
+Kliplet,Chrome Web Store,average_weekly_users,2026-09-18,2026-10-16,16,,,,Not feature usage or retention
+Mailshade,GA4 CWS,listing_page_view_events,2026-09-19,2026-10-16,82,,,,Report filtering enabled; CWS property 551796721
+Mailshade,GA4 CWS,install_events,2026-09-19,2026-10-16,15,,,,Completed permission-prompt acceptance; aggregate data may be withheld
+Mailshade,GA4 CWS,listing_total_users,2026-09-19,2026-10-16,68,,,,Store visitors; not extension users
+Tabwell,GA4 CWS,listing_page_view_events,2026-09-19,2026-10-16,34,,,,Report filtering enabled; CWS property 551810145
+Tabwell,GA4 CWS,install_events,2026-09-19,2026-10-16,4,,,,Completed permission-prompt acceptance; aggregate data may be withheld
+Tabwell,GA4 CWS,listing_total_users,2026-09-19,2026-10-16,22,,,,Store visitors; not extension users
+Kliplet,GA4 CWS,listing_page_view_events,2026-09-19,2026-10-16,15,,,,Report filtering enabled; CWS property 551796726
+Kliplet,GA4 CWS,install_events,2026-09-19,2026-10-16,,,,,Not present in complete three-row event report; not proof of zero real installs
+Kliplet,GA4 CWS,listing_total_users,2026-09-19,2026-10-16,11,,,,Store visitors; not extension users

@@ -1,0 +1,190 @@
+{
+  "$schema": "https://mailshade.org/benchmarks/email-tracker-blockers/supplemental-execution-binding.schema.json",
+  "bindingId": "00beb04a72b8bbd592efb869a574d1ee11b9b8348475302cfc1efdd2963270b2",
+  "evidenceArtifacts": [
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-gmail-link-mailchimp-pass-through.json",
+      "sha256": "80be2d7789c44af97aca9473081f3942943dd52ccca33c2afa2c492fd2de3512"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-gmail-link-sendgrid-unwrappable.json",
+      "sha256": "9fbabddbf9c80fa6b838e8f5c4ff34794c5ea008d41bad2f52cb69db0fce68fc"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-gmail-link-postmark-tracking-redirect.json",
+      "sha256": "903aab943d9e41681c2d9ef127a8e62f5a03c57592df7c8162a3381ddf856d27"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-gmail-control-benign-direct-link.json",
+      "sha256": "0bc4b3a37ac3fc0aaa701bd120434200f8b507cb85623c04507629f170aa7673"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-gmail-control-benign-account-link.json",
+      "sha256": "6410fd520251e6d32bc82acc6d5e7e999ac5ed1a18c614edbf52822370b9809e"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-outlook-link-mailchimp-pass-through.json",
+      "sha256": "67591172809b0033e9e2d8757d346cfdcae440adeeed558178f48463e91588f2"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-outlook-link-sendgrid-unwrappable.json",
+      "sha256": "b8ae8c75907a4a62ab3cd2da017f7a0cf267e0071133daea3b71ecc69181a6c7"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-outlook-link-postmark-tracking-redirect.json",
+      "sha256": "024c5b25f9f78659be1b4a6a6a8f2160c4f4f7bb5e9eb3d3fbcedc2ba3a39f5f"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-outlook-control-benign-direct-link.json",
+      "sha256": "17e108706cee5e2a7ce769b0281a29df9fea812c2e72047bad153137bb6fccbc"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-outlook-control-benign-account-link.json",
+      "sha256": "6b202213c1948b4bac45337cb1b9c051dc89e9cb2e7013e8c9616ed2d1a26d8b"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-yahoo-link-mailchimp-pass-through.json",
+      "sha256": "6ffbc4253a64801a02a1dd83e75a32470d51f8395bd02f9d290ecaff24af883e"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-yahoo-link-sendgrid-unwrappable.json",
+      "sha256": "aa1de7ee2ef150f96d031272252fa115526fa35883e915e43049a2af5892dd76"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-yahoo-link-postmark-tracking-redirect.json",
+      "sha256": "3059492883040ceb1fb940dc5c1103025ce8b38ee43c6d4bb0477f145d4ffb12"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-yahoo-control-benign-direct-link.json",
+      "sha256": "68a572a453911676af2b093e1060451c7a4288064e5e8fa7cf04f0746ae8aaa7"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/link-yahoo-control-benign-account-link.json",
+      "sha256": "496f51d6f85f5e794f160577936bd058a07f129ada3ff20f150c8909322c30a5"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/privacy-network-capture.json",
+      "sha256": "6935a8dec08785b9b1868a6212da6355dce0d28d429fface81245c48dbdfa101"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/per-message-visible.png",
+      "sha256": "71369c589766bc6532e661495515f1c2aeeaa6d4e0397841d19b08d1c7c63c63"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/retained-local-history.png",
+      "sha256": "0b1a914df503f2ed4af8517d947d43f47d849679f14efb854b9d4fda3422b2a4"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/inspectable-local-record.json",
+      "sha256": "17e7780b5cd67661d7d50c831d61aba387b569e011d1fe439191652eb8db8a52"
+    }
+  ],
+  "evidenceType": "supplemental-execution-binding",
+  "packageArtifact": {
+    "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3/trocker-3.4.1.exact-package.crx",
+    "sha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1"
+  },
+  "producer": {
+    "driver": {
+      "id": "trocker-3.4.1-default-free-v1",
+      "path": "benchmarks/email-tracker-blockers/drivers/trocker-3.4.1-default-free.mjs",
+      "sha256": "26333025588d5e0b8aa0cdd0b831a9754377834c5c27d03df277c7abac6026e5"
+    },
+    "runner": {
+      "path": "benchmarks/email-tracker-blockers/bin/supplemental-runner.mjs",
+      "sha256": "bdd432551dfbf2eaa613e72c57cb70eeeca3360c26018962416d52ed00102090"
+    },
+    "source": {
+      "path": "benchmarks/email-tracker-blockers/config/supplemental-run-plans.v1.json",
+      "sha256": "977e2563c270459619efa66dd18d9012a966cdbb57b517dbc328d0225b5fcdd6"
+    }
+  },
+  "product": {
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "recordedDate": "2026-08-16",
+  "runId": "trocker-3.4.1-2026-08-16-a155d1e7713b-supplemental-v1",
+  "runtime": {
+    "observationMethod": "chrome-extension-runtime-url",
+    "sourceExecutedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "supplementalExecutedExtensionId": "cckdfhbccbjacbeknfcoaadjkdloeijf"
+  },
+  "schemaVersion": "1.0.0",
+  "setupEvidence": {
+    "chromeVersion": "148.0.7778.96",
+    "environment": {
+      "architecture": "arm64",
+      "osName": "macOS",
+      "osVersion": "26.5.2"
+    },
+    "fixtureProtocolVersion": "webmail-dom-v1",
+    "permissionPromptEvidence": {
+      "approved": false,
+      "mode": "none",
+      "promptObserved": false
+    },
+    "planId": "trocker-3.4.1-supplemental-v1",
+    "qualityObservation": {
+      "path": "benchmarks/email-tracker-blockers/results/observed/trocker-3.4.1-current-public-20260816-chrome148-v2.json",
+      "sha256": "530a380cf866df408f6509b49340186f4207cf9a07c82aeceb344d2d20751801"
+    },
+    "readinessProof": "Extension-page DNR API returned 103 dynamic rules and two enabled static rulesets",
+    "runtimeReady": true,
+    "serviceWorkerUrls": [
+      "chrome-extension://cckdfhbccbjacbeknfcoaadjkdloeijf/service-worker.js"
+    ],
+    "settleMs": 1500,
+    "setupEvidence": {
+      "dynamicRuleCount": 103,
+      "enabledStaticRulesets": [
+        "DNR_proxy_rules",
+        "DNR_bypass_redirects"
+      ],
+      "permissions": {
+        "origins": [
+          "*://*.google.com/*",
+          "*://*.googleusercontent.com/*",
+          "*://*.live.com/*",
+          "*://*.mail.live.com/*",
+          "*://*.mail.yahoo.com/*",
+          "*://*.outlook.cloud.microsoft/*",
+          "*://*.outlook.live.com/*",
+          "*://*.outlook.office.com/*",
+          "*://*.outlook.office365.com/*",
+          "*://inbox.google.com/*",
+          "*://mail.google.com/*",
+          "<all_urls>"
+        ],
+        "permissions": [
+          "storage",
+          "declarativeNetRequest",
+          "declarativeNetRequestFeedback",
+          "declarativeNetRequestWithHostAccess",
+          "offscreen"
+        ]
+      },
+      "setupOutboundOrigins": []
+    },
+    "setupEvidenceSha256": "78683e6d18ae741346b8b46c2d18eb6f9172428e8e2355d0003bb03114ed95ef",
+    "surfaceEvidence": [
+      {
+        "errors": [],
+        "id": "options",
+        "path": "options.html",
+        "ready": true,
+        "readySelector": "#blockedOpenTrackers"
+      }
+    ]
+  },
+  "setupEvidenceSha256": "b7e53cf9e53eb787909facee538f0cd58a0f3bf9c69be54c49eb4dc58a293dac"
+}

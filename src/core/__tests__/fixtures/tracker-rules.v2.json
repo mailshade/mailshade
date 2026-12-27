@@ -1,0 +1,1437 @@
+{
+  "version": 2,
+  "reviewedAt": "2026-08-16",
+  "probeSemantics": "source-derived-synthetic; intercepted locally; not a captured mailbox sample",
+  "sources": {
+    "trocker-apache-2.0": {
+      "label": "Trocker 3.4.1 open-tracker list",
+      "url": "https://github.com/trockerapp/trocker/blob/c68d9f56f22155aaf4bf5b3114f8f23aca50d994/chrome/lists.js",
+      "revision": "c68d9f56f22155aaf4bf5b3114f8f23aca50d994",
+      "license": "Apache-2.0"
+    },
+    "easyprivacy-email-trackers": {
+      "label": "EasyPrivacy email-tracker list",
+      "url": "https://github.com/easylist/easylist/blob/02ddf9f47b8df5873ad3680d7f7fa5bd71f95446/easyprivacy/easyprivacy_general_emailtrackers.txt",
+      "revision": "02ddf9f47b8df5873ad3680d7f7fa5bd71f95446",
+      "license": "CC-BY-SA-3.0-or-later"
+    },
+    "disconnect-services": {
+      "label": "Disconnect Tracking Protection services",
+      "url": "https://github.com/disconnectme/disconnect-tracking-protection/blob/22c7d6166b6e30f7629ee1b49386855bb9b64a50/services.json",
+      "revision": "22c7d6166b6e30f7629ee1b49386855bb9b64a50",
+      "license": "source-list attribution only; no list data bundled"
+    },
+    "hubspot-support-docs": {
+      "label": "HubSpot Sales tracking-pixel troubleshooting example",
+      "url": "https://knowledge.hubspot.com/connected-email/troubleshooting-the-hubspot-sales-chrome-extension",
+      "revision": "2026-08-16",
+      "license": "documentation citation"
+    },
+    "gmass-tracking-pixel-docs": {
+      "label": "GMass tracking-pixel endpoint example",
+      "url": "https://www.gmass.co/blog/tracking-pixel-blockers/",
+      "revision": "2026-08-16",
+      "license": "documentation citation"
+    },
+    "customer-io-docs": {
+      "label": "Customer.io default tracking hosts",
+      "url": "https://docs.customer.io/messaging/channels/email/deliverability/link-tracking-custom-domain/",
+      "revision": "2026-08-16",
+      "license": "documentation citation"
+    },
+    "sparkpost-tracking-domain-docs": {
+      "label": "SparkPost engagement-tracking domains",
+      "url": "https://developers.sparkpost.com/api/tracking-domains/",
+      "revision": "2026-08-16",
+      "license": "documentation citation"
+    },
+    "sparkpost-open-path-docs": {
+      "label": "SparkPost firsthand open-path log example",
+      "url": "https://support.sparkpost.com/docs/tech-resources/deep-links-self-serve",
+      "revision": "2026-08-16",
+      "license": "documentation citation"
+    }
+  },
+  "rules": [
+    {
+      "id": 1,
+      "urlFilter": "||list-manage.com/track/open.php^",
+      "host": "list-manage.com",
+      "pathPrefix": "/track/open.php",
+      "vendor": "Mailchimp",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services",
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://us15.list-manage.com/track/open.phpx",
+      "positiveUrl": "https://us15.list-manage.com/track/open.php?u=account&id=campaign&e=recipient",
+      "benignUrl": "https://us15.list-manage.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://us15.list-manage.com/TRACK/OPEN.PHP"
+    },
+    {
+      "id": 2,
+      "urlFilter": "||list-manage1.com/track/open.php^",
+      "host": "list-manage1.com",
+      "pathPrefix": "/track/open.php",
+      "vendor": "Mailchimp",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://news.list-manage1.com/track/open.phpx",
+      "positiveUrl": "https://news.list-manage1.com/track/open.php?u=account&id=campaign",
+      "benignUrl": "https://news.list-manage1.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://news.list-manage1.com/TRACK/OPEN.PHP"
+    },
+    {
+      "id": 3,
+      "urlFilter": "||track.getsidekick.com^",
+      "host": "track.getsidekick.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://track.getsidekick.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 4,
+      "urlFilter": "||t.sigopn01.com^",
+      "host": "t.sigopn01.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sigopn01.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 5,
+      "urlFilter": "||t.sigopn02.com^",
+      "host": "t.sigopn02.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sigopn02.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 6,
+      "urlFilter": "||t.sigopn04.com^",
+      "host": "t.sigopn04.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sigopn04.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 7,
+      "urlFilter": "||t.sigopn05.com^",
+      "host": "t.sigopn05.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sigopn05.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 8,
+      "urlFilter": "||t.senaluno.com^",
+      "host": "t.senaluno.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.senaluno.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 9,
+      "urlFilter": "||t.senaldos.com^",
+      "host": "t.senaldos.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.senaldos.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 10,
+      "urlFilter": "||t.senaltres.com^",
+      "host": "t.senaltres.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.senaltres.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 11,
+      "urlFilter": "||t.senalquatro.com^",
+      "host": "t.senalquatro.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.senalquatro.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 12,
+      "urlFilter": "||t.senalcinco.com^",
+      "host": "t.senalcinco.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.senalcinco.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 13,
+      "urlFilter": "||t.signauxun.com^",
+      "host": "t.signauxun.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxun.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 14,
+      "urlFilter": "||t.signauxdeux.com^",
+      "host": "t.signauxdeux.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxdeux.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 15,
+      "urlFilter": "||t.signauxtrois.com^",
+      "host": "t.signauxtrois.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxtrois.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 16,
+      "urlFilter": "||t.signauxquatre.com^",
+      "host": "t.signauxquatre.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxquatre.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 17,
+      "urlFilter": "||t.signauxcinq.com^",
+      "host": "t.signauxcinq.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxcinq.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 18,
+      "urlFilter": "||t.signauxsix.com^",
+      "host": "t.signauxsix.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxsix.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 19,
+      "urlFilter": "||t.signauxsept.com^",
+      "host": "t.signauxsept.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxsept.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 20,
+      "urlFilter": "||t.signauxhuit.com^",
+      "host": "t.signauxhuit.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxhuit.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 21,
+      "urlFilter": "||t.signauxneuf.com^",
+      "host": "t.signauxneuf.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxneuf.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 22,
+      "urlFilter": "||t.signauxdix.com^",
+      "host": "t.signauxdix.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signauxdix.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 23,
+      "urlFilter": "||t.signaleuna.com^",
+      "host": "t.signaleuna.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signaleuna.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 24,
+      "urlFilter": "||t.signaledue.com^",
+      "host": "t.signaledue.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signaledue.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 25,
+      "urlFilter": "||t.signaletre.com^",
+      "host": "t.signaletre.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signaletre.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 26,
+      "urlFilter": "||t.signalequattro.com^",
+      "host": "t.signalequattro.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signalequattro.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 27,
+      "urlFilter": "||t.signalecinque.com^",
+      "host": "t.signalecinque.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.signalecinque.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 28,
+      "urlFilter": "||t.strk01.email^",
+      "host": "t.strk01.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk01.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 29,
+      "urlFilter": "||t.strk02.email^",
+      "host": "t.strk02.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk02.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 30,
+      "urlFilter": "||t.strk03.email^",
+      "host": "t.strk03.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk03.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 31,
+      "urlFilter": "||t.strk04.email^",
+      "host": "t.strk04.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk04.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 32,
+      "urlFilter": "||t.strk05.email^",
+      "host": "t.strk05.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk05.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 33,
+      "urlFilter": "||t.strk06.email^",
+      "host": "t.strk06.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk06.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 34,
+      "urlFilter": "||t.strk07.email^",
+      "host": "t.strk07.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk07.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 35,
+      "urlFilter": "||t.strk08.email^",
+      "host": "t.strk08.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk08.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 36,
+      "urlFilter": "||t.strk09.email^",
+      "host": "t.strk09.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk09.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 37,
+      "urlFilter": "||t.strk10.email^",
+      "host": "t.strk10.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk10.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 38,
+      "urlFilter": "||t.strk11.email^",
+      "host": "t.strk11.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk11.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 39,
+      "urlFilter": "||t.strk12.email^",
+      "host": "t.strk12.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk12.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 40,
+      "urlFilter": "||t.strk13.email^",
+      "host": "t.strk13.email",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.strk13.email/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 41,
+      "urlFilter": "||t.sidekickopen01.com^",
+      "host": "t.sidekickopen01.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen01.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 42,
+      "urlFilter": "||t.sidekickopen02.com^",
+      "host": "t.sidekickopen02.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen02.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 43,
+      "urlFilter": "||t.sidekickopen03.com^",
+      "host": "t.sidekickopen03.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen03.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 44,
+      "urlFilter": "||t.sidekickopen04.com^",
+      "host": "t.sidekickopen04.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen04.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 45,
+      "urlFilter": "||t.sidekickopen05.com^",
+      "host": "t.sidekickopen05.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen05.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 46,
+      "urlFilter": "||t.sidekickopen06.com^",
+      "host": "t.sidekickopen06.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen06.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 47,
+      "urlFilter": "||t.sidekickopen07.com^",
+      "host": "t.sidekickopen07.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen07.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 48,
+      "urlFilter": "||t.sidekickopen08.com^",
+      "host": "t.sidekickopen08.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen08.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 49,
+      "urlFilter": "||t.sidekickopen09.com^",
+      "host": "t.sidekickopen09.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen09.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 50,
+      "urlFilter": "||t.sidekickopen10.com^",
+      "host": "t.sidekickopen10.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen10.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 51,
+      "urlFilter": "||t.sidekickopen11.com^",
+      "host": "t.sidekickopen11.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen11.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 52,
+      "urlFilter": "||t.sidekickopen12.com^",
+      "host": "t.sidekickopen12.com",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen12.com/e1t/o/5/opaque-recipient-token",
+      "evidenceNote": "Current Trocker tracker host with a resolving DNS record; HubSpot documents the shared /e1t/o/5/ pixel family."
+    },
+    {
+      "id": 53,
+      "urlFilter": "||constantcontact.com/images/p1x1.gif^",
+      "host": "constantcontact.com",
+      "pathPrefix": "/images/p1x1.gif",
+      "vendor": "Constant Contact",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://img.constantcontact.com/images/p1x1.gifx",
+      "positiveUrl": "https://img.constantcontact.com/images/p1x1.gif?recipient=opaque-token",
+      "benignUrl": "https://img.constantcontact.com/images/newsletter-hero.jpg",
+      "caseBenignUrl": "https://img.constantcontact.com/IMAGES/P1X1.GIF"
+    },
+    {
+      "id": 54,
+      "urlFilter": "||rs6.net/on.jsp^",
+      "host": "rs6.net",
+      "pathPrefix": "/on.jsp",
+      "vendor": "Constant Contact",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://r20.rs6.net/on.jspx",
+      "positiveUrl": "https://r20.rs6.net/on.jsp?id=opaque-token",
+      "benignUrl": "https://r20.rs6.net/images/newsletter-hero.jpg",
+      "caseBenignUrl": "https://r20.rs6.net/ON.JSP"
+    },
+    {
+      "id": 55,
+      "urlFilter": "||t.yesware.com/t/",
+      "host": "t.yesware.com",
+      "pathPrefix": "/t/",
+      "vendor": "Yesware",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://t.yesware.com/t/recipient/message/spacer.gif",
+      "benignUrl": "https://t.yesware.com/assets/benign-control.png",
+      "caseBenignUrl": "https://t.yesware.com/T/"
+    },
+    {
+      "id": 56,
+      "urlFilter": "||mailtrack.io/trace/",
+      "host": "mailtrack.io",
+      "pathPrefix": "/trace/",
+      "vendor": "Mailtrack by Mailsuite",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://mailtrack.io/trace/mail/opaque-recipient-token.png",
+      "benignUrl": "https://mailtrack.io/en/assets/logo.png",
+      "caseBenignUrl": "https://mailtrack.io/TRACE/"
+    },
+    {
+      "id": 57,
+      "urlFilter": "||mandrillapp.com/track/open.php^",
+      "host": "mandrillapp.com",
+      "pathPrefix": "/track/open.php",
+      "vendor": "Mandrill",
+      "category": "other",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://mandrillapp.com/track/open.phpx",
+      "positiveUrl": "https://mandrillapp.com/track/open.php?u=account&id=message",
+      "benignUrl": "https://mandrillapp.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://mandrillapp.com/TRACK/OPEN.PHP"
+    },
+    {
+      "id": 58,
+      "urlFilter": "||sendgrid.net/wf/open^",
+      "host": "sendgrid.net",
+      "pathPrefix": "/wf/open",
+      "vendor": "SendGrid",
+      "category": "other",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services",
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://u123.ct.sendgrid.net/wf/openx",
+      "positiveUrl": "https://u123.ct.sendgrid.net/wf/open?upn=opaque-recipient-token",
+      "benignUrl": "https://u123.ct.sendgrid.net/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://u123.ct.sendgrid.net/WF/OPEN"
+    },
+    {
+      "id": 59,
+      "urlFilter": "||icptrack.com/icp/track.php^",
+      "host": "icptrack.com",
+      "pathPrefix": "/icp/track.php",
+      "vendor": "iContact",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://click.icptrack.com/icp/track.phpx",
+      "positiveUrl": "https://click.icptrack.com/icp/track.php?msgid=opaque-token",
+      "benignUrl": "https://click.icptrack.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://click.icptrack.com/ICP/TRACK.PHP"
+    },
+    {
+      "id": 60,
+      "urlFilter": "||s.bl-1.com^",
+      "host": "s.bl-1.com",
+      "vendor": "Staffbase Employee Email (Bananatag)",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://s.bl-1.com/opaque-recipient-token.gif"
+    },
+    {
+      "id": 61,
+      "urlFilter": "||app.mixmax.com/api/track^",
+      "host": "app.mixmax.com",
+      "pathPrefix": "/api/track",
+      "vendor": "Mixmax",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://app.mixmax.com/api/trackx",
+      "positiveUrl": "https://app.mixmax.com/api/track/open/opaque-token",
+      "benignUrl": "https://app.mixmax.com/assets/product-hero.png",
+      "caseBenignUrl": "https://app.mixmax.com/API/TRACK"
+    },
+    {
+      "id": 62,
+      "urlFilter": "||google-analytics.com/collect^",
+      "host": "google-analytics.com",
+      "pathPrefix": "/collect",
+      "vendor": "Google Analytics",
+      "category": "analytics",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://www.google-analytics.com/collectx",
+      "positiveUrl": "https://www.google-analytics.com/collect?v=1&t=event&cid=opaque-recipient-token",
+      "benignUrl": "https://www.google-analytics.com/assets/benign-control.png",
+      "caseBenignUrl": "https://www.google-analytics.com/COLLECT"
+    },
+    {
+      "id": 63,
+      "urlFilter": "||mkt4477.com/open/",
+      "host": "mkt4477.com",
+      "pathPrefix": "/open/",
+      "vendor": "Acoustic Campaign",
+      "category": "marketing",
+      "sources": [
+        "trocker-apache-2.0",
+        "disconnect-services"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://open.mkt4477.com/open/opaque-recipient-token.gif",
+      "benignUrl": "https://open.mkt4477.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://open.mkt4477.com/OPEN/"
+    },
+    {
+      "id": 64,
+      "urlFilter": "||mixpanel.com/track^",
+      "host": "mixpanel.com",
+      "pathPrefix": "/track",
+      "vendor": "Mixpanel",
+      "category": "analytics",
+      "sources": [
+        "trocker-apache-2.0"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://api.mixpanel.com/trackx",
+      "positiveUrl": "https://api.mixpanel.com/track?data=opaque-recipient-token",
+      "benignUrl": "https://api.mixpanel.com/assets/benign-control.png",
+      "caseBenignUrl": "https://api.mixpanel.com/TRACK"
+    },
+    {
+      "id": 65,
+      "urlFilter": "||ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o^",
+      "host": "ec2-52-26-194-35.us-west-2.compute.amazonaws.com",
+      "pathPrefix": "/x/o",
+      "vendor": "GMass",
+      "category": "sales",
+      "sources": [
+        "trocker-apache-2.0",
+        "gmass-tracking-pixel-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/ox",
+      "positiveUrl": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o?u=opaque-recipient-token",
+      "benignUrl": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/assets/benign-control.png",
+      "caseBenignUrl": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/X/O"
+    },
+    {
+      "id": 66,
+      "urlFilter": "||e.customeriomail.com/e/o/",
+      "host": "e.customeriomail.com",
+      "pathPrefix": "/e/o/",
+      "vendor": "Customer.io",
+      "category": "crm",
+      "sources": [
+        "easyprivacy-email-trackers",
+        "disconnect-services",
+        "customer-io-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://e.customeriomail.com/e/o/opaque-recipient-token.gif",
+      "benignUrl": "https://e.customeriomail.com/deliveries/benign-control.png",
+      "caseBenignUrl": "https://e.customeriomail.com/E/O/"
+    },
+    {
+      "id": 67,
+      "urlFilter": "||pstmrk.it/open^",
+      "host": "pstmrk.it",
+      "pathPrefix": "/open",
+      "vendor": "Postmark",
+      "category": "other",
+      "sources": [
+        "disconnect-services",
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "pathBoundary": true,
+      "boundaryBenignUrl": "https://pstmrk.it/openx",
+      "positiveUrl": "https://pstmrk.it/open/opaque-recipient-token.png",
+      "benignUrl": "https://pstmrk.it/assets/benign-control.png",
+      "caseBenignUrl": "https://pstmrk.it/OPEN"
+    },
+    {
+      "id": 68,
+      "urlFilter": "||sp1-brevo.net/mk/op/",
+      "host": "sp1-brevo.net",
+      "pathPrefix": "/mk/op/",
+      "vendor": "Brevo",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://sp1-brevo.net/mk/op/opaque-recipient-token.gif",
+      "benignUrl": "https://sp1-brevo.net/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://sp1-brevo.net/MK/OP/"
+    },
+    {
+      "id": 69,
+      "urlFilter": "||sparkpostmail.com/q/",
+      "host": "sparkpostmail.com",
+      "pathPrefix": "/q/",
+      "vendor": "SparkPost",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://sparkpostmail.com/q/opaque-recipient-token.gif",
+      "benignUrl": "https://sparkpostmail.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://sparkpostmail.com/Q/"
+    },
+    {
+      "id": 70,
+      "urlFilter": "||mjt.lu/oo/",
+      "host": "mjt.lu",
+      "pathPrefix": "/oo/",
+      "vendor": "Mailjet",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://os8n.mjt.lu/oo/opaque-recipient-token.gif",
+      "benignUrl": "https://os8n.mjt.lu/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://os8n.mjt.lu/OO/"
+    },
+    {
+      "id": 71,
+      "urlFilter": "||cmail19.com/t/",
+      "host": "cmail19.com",
+      "pathPrefix": "/t/",
+      "vendor": "Campaign Monitor",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://track.cmail19.com/t/opaque-recipient-token.gif",
+      "benignUrl": "https://track.cmail19.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://track.cmail19.com/T/"
+    },
+    {
+      "id": 72,
+      "urlFilter": "||cmail19.com/ti/",
+      "host": "cmail19.com",
+      "pathPrefix": "/ti/",
+      "vendor": "Campaign Monitor",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://track.cmail19.com/ti/opaque-recipient-token.gif",
+      "benignUrl": "https://track.cmail19.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://track.cmail19.com/TI/"
+    },
+    {
+      "id": 73,
+      "urlFilter": "||cmail20.com/t/",
+      "host": "cmail20.com",
+      "pathPrefix": "/t/",
+      "vendor": "Campaign Monitor",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://track.cmail20.com/t/opaque-recipient-token.gif",
+      "benignUrl": "https://track.cmail20.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://track.cmail20.com/T/"
+    },
+    {
+      "id": 74,
+      "urlFilter": "||crsend.com/stats/",
+      "host": "crsend.com",
+      "pathPrefix": "/stats/",
+      "vendor": "CleverReach",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://stats-eu2.crsend.com/stats/opaque-recipient-token.gif",
+      "benignUrl": "https://stats-eu2.crsend.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://stats-eu2.crsend.com/STATS/"
+    },
+    {
+      "id": 75,
+      "urlFilter": "||substack.com/o/",
+      "host": "substack.com",
+      "pathPrefix": "/o/",
+      "vendor": "Substack",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://open.substack.com/o/opaque-recipient-token.gif",
+      "benignUrl": "https://open.substack.com/assets/newsletter-cover.jpg",
+      "caseBenignUrl": "https://open.substack.com/O/"
+    },
+    {
+      "id": 76,
+      "urlFilter": "||substackcdn.com/open?",
+      "host": "substackcdn.com",
+      "pathPrefix": "/open?",
+      "vendor": "Substack",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://substackcdn.com/open?token=opaque-recipient-token",
+      "benignUrl": "https://substackcdn.com/image/fetch/w_1200/newsletter-cover.jpg",
+      "caseBenignUrl": "https://substackcdn.com/OPEN?"
+    },
+    {
+      "id": 77,
+      "urlFilter": "||intercom-mail.com/q/",
+      "host": "intercom-mail.com",
+      "pathPrefix": "/q/",
+      "vendor": "Intercom",
+      "category": "crm",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://intercom-mail.com/q/opaque-recipient-token.gif",
+      "benignUrl": "https://intercom-mail.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://intercom-mail.com/Q/"
+    },
+    {
+      "id": 78,
+      "urlFilter": "||intercom-mail.com/via/",
+      "host": "intercom-mail.com",
+      "pathPrefix": "/via/",
+      "vendor": "Intercom",
+      "category": "crm",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://intercom-mail.com/via/opaque-recipient-token.gif",
+      "benignUrl": "https://intercom-mail.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://intercom-mail.com/VIA/"
+    },
+    {
+      "id": 79,
+      "urlFilter": "||mailbutler.io/tracking/",
+      "host": "mailbutler.io",
+      "pathPrefix": "/tracking/",
+      "vendor": "Mailbutler",
+      "category": "sales",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://mailbutler.io/tracking/opaque-recipient-token.gif",
+      "benignUrl": "https://mailbutler.io/assets/product-screenshot.png",
+      "caseBenignUrl": "https://mailbutler.io/TRACKING/"
+    },
+    {
+      "id": 80,
+      "urlFilter": "||getblueshift.com/q/",
+      "host": "getblueshift.com",
+      "pathPrefix": "/q/",
+      "vendor": "Blueshift",
+      "category": "marketing",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://links.getblueshift.com/q/opaque-recipient-token.gif",
+      "benignUrl": "https://links.getblueshift.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://links.getblueshift.com/Q/"
+    },
+    {
+      "id": 81,
+      "urlFilter": "||sendcloud.net/track/",
+      "host": "sendcloud.net",
+      "pathPrefix": "/track/",
+      "vendor": "SendCloud",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://sendcloud.net/track/opaque-recipient-token.gif",
+      "benignUrl": "https://sendcloud.net/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://sendcloud.net/TRACK/"
+    },
+    {
+      "id": 82,
+      "urlFilter": "||smtp.net/o/",
+      "host": "smtp.net",
+      "pathPrefix": "/o/",
+      "vendor": "SMTP.com",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://email.smtp.net/o/opaque-recipient-token.gif",
+      "benignUrl": "https://email.smtp.net/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://email.smtp.net/O/"
+    },
+    {
+      "id": 83,
+      "urlFilter": "||travelperk.com/e/o/",
+      "host": "travelperk.com",
+      "pathPrefix": "/e/o/",
+      "vendor": "TravelPerk",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://email.travelperk.com/e/o/opaque-recipient-token.gif",
+      "benignUrl": "https://email.travelperk.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://email.travelperk.com/E/O/"
+    },
+    {
+      "id": 84,
+      "urlFilter": "||nordvpn.com/q/",
+      "host": "nordvpn.com",
+      "pathPrefix": "/q/",
+      "vendor": "NordVPN",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://mail.nordvpn.com/q/opaque-recipient-token.gif",
+      "benignUrl": "https://mail.nordvpn.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://mail.nordvpn.com/Q/"
+    },
+    {
+      "id": 85,
+      "urlFilter": "||webex.com/q/",
+      "host": "webex.com",
+      "pathPrefix": "/q/",
+      "vendor": "Webex",
+      "category": "other",
+      "sources": [
+        "easyprivacy-email-trackers"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://webex.com/q/opaque-recipient-token.gif",
+      "benignUrl": "https://webex.com/assets/newsletter-hero.jpg",
+      "caseBenignUrl": "https://webex.com/Q/"
+    },
+    {
+      "id": 86,
+      "urlFilter": "||t.sidekickopen69.com/e1t/o/5/",
+      "host": "t.sidekickopen69.com",
+      "pathPrefix": "/e1t/o/5/",
+      "vendor": "HubSpot Sales",
+      "category": "sales",
+      "sources": [
+        "hubspot-support-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": true,
+      "positiveUrl": "https://t.sidekickopen69.com/e1t/o/5/opaque-recipient-token",
+      "benignUrl": "https://t.sidekickopen69.com/e1t/o/50/benign-control.png",
+      "caseBenignUrl": "https://t.sidekickopen69.com/E1T/O/5/",
+      "evidenceNote": "HubSpot publishes a hidden 1 by 1 image on this exact dedicated host and /e1t/o/5/ route; the rule remains route-scoped and is checked against same-host sibling and case-variant controls."
+    },
+    {
+      "id": 87,
+      "urlFilter": "||spgo.io/q/",
+      "host": "spgo.io",
+      "pathPrefix": "/q/",
+      "vendor": "SparkPost",
+      "category": "other",
+      "sources": [
+        "sparkpost-tracking-domain-docs",
+        "sparkpost-open-path-docs"
+      ],
+      "reviewedAt": "2026-08-16",
+      "dedicatedTrackerHost": false,
+      "positiveUrl": "https://spgo.io/q/product-regression-a1b2c3/opaque-recipient-token",
+      "benignUrl": "https://spgo.io/assets/product-regression-brand.svg",
+      "caseBenignUrl": "https://spgo.io/Q/",
+      "evidenceNote": "SparkPost documents spgo.io as its default US engagement-tracking domain; its firsthand support example identifies /q/ as the open-pixel path. The rule stays path-scoped so /e/ clicks and ordinary same-host assets remain untouched."
+    }
+  ]
+}

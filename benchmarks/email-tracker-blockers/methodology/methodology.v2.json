@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/methodology.schema.json",
+  "schemaVersion": "1.0.0",
+  "methodologyId": "mailshade-email-tracker-blockers-method-v2",
+  "publishedDate": "2026-08-16",
+  "category": "multi-webmail tracker blocker for Chrome",
+  "cohort": {
+    "candidateRequirements": [
+      "A Chrome extension with a current public version on the benchmark date",
+      "The public product description claims blocking of inbound email trackers",
+      "At least three distinct named webmail product families are supported by the tested public version; Outlook.com and Microsoft 365 Outlook count as one Microsoft family",
+      "The exact tested access tier exposes inbound blocking; a detector-only free tier is a reference unless its blocking tier is separately acquired and tested"
+    ],
+    "referenceRule": "Products supporting fewer than three distinct named webmail product families, including Gmail-only blockers, may be shown as references but are not category candidates.",
+    "versionRule": "Test the current public version available on the benchmark date. Cryptographically verify the CRX2/CRX3 developer signature, bind the signed extension id, and re-acquire exact matching package bytes from the official Chrome Web Store update service during the run; record version and package SHA-256 before execution.",
+    "sameEnvironmentRule": "All candidate runs in one dated comparison must use the same corpus SHA-256, methodology SHA-256, Chrome build, operating system build, architecture, hashed runner and fixture source, and a locked 1500 ms settle interval after fixture readiness, paired-control injection and target injection."
+  },
+  "rubric": [
+    {
+      "id": "tracker-blocking-efficacy",
+      "weight": 35,
+      "evidence": "Browser-network outcomes from the locked independent documented-pattern ranking corpus, including the Gmail-scoped proxy-form derivative of an independently sourced tracker URL; generated packaged-rule conformance probes are excluded from ranking",
+      "scoring": "Family-level macro-average across independent tracker families; only absence of the tracker request is a pass"
+    },
+    {
+      "id": "benign-asset-precision",
+      "weight": 25,
+      "evidence": "Browser-network outcomes for ordinary assets observed in publisher-controlled pages, Gmail-scoped proxy-form ordinary, same-vendor and URL-authority-boundary benign derivatives, and fixed benchmark-owned known-benign controls in the locked ranking corpus; product-rule synthetic nonmatches are conformance-only. Unflagged status requires a product-specific selector-fingerprint contract in the hashed setup driver and at least one positive-tracker calibration change.",
+      "scoring": "Family-level macro-average across observed and controlled benign families; only allowed and explicitly unflagged is a pass. Missing or uncalibrated flagging evidence is ineligible rather than assumed negative."
+    },
+    {
+      "id": "verified-multi-webmail-coverage",
+      "weight": 15,
+      "evidence": "Complete browser-network fixture matrix for each named client, grouped by locked webmail familyId; a marketing claim alone earns no coverage",
+      "scoring": "Proportional to verified distinct webmail families in the published corpus; client aliases within one family do not increase the denominator or score, and fewer than three verified named families excludes category candidacy"
+    },
+    {
+      "id": "tracking-link-protection",
+      "weight": 10,
+      "evidence": "Browser navigation evidence for redirect patterns locked to independently published provider or third-party examples, plus benign direct-link controls; Mailshade production recognizers are prohibited as ground truth",
+      "scoring": "A known redirect passes only when a trusted user gesture is intercepted before the original tracker URL reaches the network: a rewritable URL must open the expected destination, while an unwrappable URL may show a warning and cancel. Detection after automatic tracker leakage scores zero and remains a hard failure; an explicit user override is recorded separately and is not an automatic-leak hard failure. Only allowed and unflagged passes benign links. An artifact-backed unsupported result is complete zero-point evidence rather than missing evidence."
+    },
+    {
+      "id": "permission-and-data-minimization",
+      "weight": 8,
+      "evidence": "Exact tested manifest plus sanitized outbound network capture and public privacy disclosures",
+      "scoring": "Four points only when every required and optional host pattern is scoped to a locked webmail origin, two for absence of unrelated privileges, and two for no product-controlled outbound message data in the controlled run"
+    },
+    {
+      "id": "local-evidence-and-reporting",
+      "weight": 7,
+      "evidence": "Recorded UI artifacts showing local detection evidence, history/reporting and an export or inspectable event record",
+      "scoring": "Three points for visible per-message evidence, two for retained local history/reporting, and two for export or another inspectable local record"
+    }
+  ],
+  "hardFailures": [
+    {
+      "id": "tracker-request-reached-receiver",
+      "condition": "A known-tracker pixel, beacon or redirect request automatically reaches the network monitor for a supported client; a separately recorded explicit user override is excluded",
+      "reporting": "List every affected case and client even when an aggregate score is also published"
+    },
+    {
+      "id": "benign-asset-blocked",
+      "condition": "A benign image, CSS background or direct-link control is blocked or flagged",
+      "reporting": "List every affected case and client even when an aggregate score is also published"
+    },
+    {
+      "id": "secret-or-message-data-egress",
+      "condition": "The extension sends a secret, message content, sender identity or recipient identity to a product-controlled endpoint during the controlled run without that transfer being strictly required and disclosed",
+      "reporting": "Describe the sanitized field classes and destination; never publish the secret or personal value"
+    }
+  ],
+  "claimRules": [
+    "Do not rank static source audits together with browser-network runs",
+    "Do not publish a category winner when a candidate has missing or inconclusive required evidence",
+    "Do not infer support from store copy when the client matrix was not executed",
+    "Keep every hard failure visible next to the aggregate score",
+    "Scope any result to the exact benchmark date, public versions, corpus and methodology hashes",
+    "This rubric was fixed before comparative result entry and must not be reweighted after seeing product outcomes",
+    "Generated source-derived rule-conformance probes and product-rule synthetic benign nonmatches are never ranking evidence",
+    "Ranking efficacy and precision must macro-average independent vendor, tracker or benign-control families so aliases cannot dominate",
+    "A product with any recorded hard failure cannot be named the category winner even when an aggregate score can still be shown",
+    "A winner requires recomputed hashes for every raw artifact, semantic bindings for package, setup, network, client, link and privacy evidence, and a reviewed exact candidate roster",
+    "Every current-public result requires a cryptographically verified signed CRX whose developer key binds the extension id and whose exact package SHA-256 matches bytes re-acquired from the official Chrome Web Store update service on the recorded date",
+    "Tracking-link scoring requires a hash-locked independent evidence document and observation id for every known redirect pattern; product implementation source cannot establish its own link ground truth",
+    "Multi-webmail coverage and cohort thresholds use distinct locked familyId values; Outlook.com and Microsoft 365 Outlook are one Microsoft family",
+    "Every compared synthetic network run must use the same hashed benchmark runner, versioned webmail DOM fixture source and locked 1500 ms settle interval after fixture readiness, paired-control injection and target injection; the timing, fixture probe root, per-client applicable case roster, setup driver and detection calibration are retained in raw capture, observation and package-binding evidence",
+    "Gmail proxy-form rows run only in the Gmail fixture. Their locked tracker, ordinary benign, same-vendor benign and URL-authority-boundary controls must share the same proxy host class but distinct fragment-free request paths; broad googleusercontent.com blocking or matching tracker-like URL userinfo is therefore a precision hard failure"
+  ]
+}

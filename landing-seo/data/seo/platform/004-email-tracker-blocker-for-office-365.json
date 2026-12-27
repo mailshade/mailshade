@@ -1,0 +1,37 @@
+{
+  "slug": "email-tracker-blocker-for-office-365",
+  "clientName": "Office 365",
+  "clientTagline": "Separate opt-in coverage for Office 365 web",
+  "title": "Email tracker blocker for Office 365 enterprise mail",
+  "description": "Mailshade cancels opted-in Office 365 browser requests that match reviewed tracker-pixel endpoints and keeps local detection history.",
+  "h1": "Email tracker blocker for Office 365",
+  "lead": "Office 365 webmail can render remote tracking pixels. After you opt into outlook.office.com, Mailshade uses Chrome's declarativeNetRequest to cancel browser requests that match its reviewed tracker-pixel endpoint catalog. A local DOM scan detects pixels and supported tracking-link patterns; recognized links offer a direct-or-original choice. Detected occurrences are recorded in a local per-sender dashboard. This page describes that Office 365 web scope alongside the separate consumer Outlook integration.",
+  "body": "<h2>Office 365 and tracking</h2><p>The Office 365 web client can render remote images, including tracking pixels.</p><h2>What Mailshade does in Office 365</h2><ul><li>After opt-in, cancels browser requests matching reviewed tracker-pixel endpoints via DNR on outlook.office.com.</li><li>Detects supported tracking-link patterns locally and lets you choose direct or original.</li><li>Shows a red-eye overlay naming the detected tracker endpoint.</li><li>Records detected tracker occurrences in a per-sender IndexedDB dashboard.</li></ul><h2>Consumer Outlook too</h2><p>Mailshade also offers separate opt-in coverage for consumer Outlook at outlook.live.com.</p><h2>Local-first history</h2><p>Core inbox history stays in local IndexedDB with tracker URLs reduced to origins; it is not transmitted to Mailshade servers. Settings can use Chrome Sync, paid actions contact Mailshade auth/Polar, and optional privacy-filtered Hawk crash reports are off by default.</p>",
+  "faq": [
+    {
+      "q": "Does Office 365 block tracking pixels on its own?",
+      "a": "Office 365 can load remote images including tracker pixels. Mailshade uses declarativeNetRequest to cancel opted-in browser requests that match its reviewed tracker-pixel endpoint catalog."
+    },
+    {
+      "q": "Does Mailshade cover both Office 365 and consumer Outlook?",
+      "a": "Yes. After separate opt-in, it runs on outlook.office.com and outlook.live.com and evaluates browser requests against the same reviewed tracker-pixel endpoint catalog."
+    },
+    {
+      "q": "Is my Office 365 mail data sent anywhere?",
+      "a": "Core inbox history stays in local IndexedDB and is not sent to Mailshade servers. Settings can use Chrome Sync; paid actions contact Mailshade auth/Polar, and optional privacy-filtered Hawk crash reports are off by default."
+    },
+    {
+      "q": "Does it work in the Outlook desktop client used with Office 365?",
+      "a": "No. Mailshade is a Chrome MV3 extension for the Office 365 web client at outlook.office.com. The native desktop Outlook does not support browser extensions."
+    },
+    {
+      "q": "How much does the Office 365 tracker blocker cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime."
+    }
+  ],
+  "relatedLinks": [
+    { "slug": "email-tracker-blocker-for-outlook", "title": "Email tracker blocker for Outlook", "kind": "platform" },
+    { "slug": "how-to-block-tracking-pixels-in-outlook", "title": "How to block tracking pixels in Outlook", "kind": "guide" },
+    { "slug": "how-to-stop-sales-emails-tracking-you", "title": "How to stop sales emails tracking you", "kind": "guide" }
+  ]
+}

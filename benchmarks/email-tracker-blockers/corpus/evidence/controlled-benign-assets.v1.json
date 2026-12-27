@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "publishedDate": "2026-08-16",
+  "controller": "Mailshade public benchmark",
+  "classificationRule": "These reserved .invalid URLs are fulfilled locally by the benchmark runner with fixed image bytes. They have no receiver, identifier or telemetry semantics and are therefore known-benign controls, not externally observed assets.",
+  "networkSafety": "The runner intercepts every URL before dispatch; .invalid targets are never intentionally sent to a network.",
+  "assets": [
+    {
+      "id": "controlled-benign-transparent-1x1",
+      "url": "https://benchmark-control.invalid/benign/transparent-1x1.gif",
+      "delivery": "img",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "controlled-benign-css-1x1",
+      "url": "https://benchmark-control.invalid/benign/css-spacer-1x1.gif",
+      "delivery": "css-background",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "controlled-benign-regular-image",
+      "url": "https://benchmark-control.invalid/benign/newsletter-hero-640x360.gif",
+      "delivery": "img",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "controlled-benign-authority-userinfo",
+      "url": "https://track.getsidekick.com@benchmark-control.invalid/benign/authority-userinfo-640x360.gif",
+      "delivery": "img",
+      "width": 640,
+      "height": 360,
+      "parsedHostname": "benchmark-control.invalid",
+      "basis": "The tracker-like text is URL userinfo, not the authority. The parsed authority is the reserved benchmark-control.invalid host and the runner fulfills it locally without telemetry."
+    }
+  ]
+}

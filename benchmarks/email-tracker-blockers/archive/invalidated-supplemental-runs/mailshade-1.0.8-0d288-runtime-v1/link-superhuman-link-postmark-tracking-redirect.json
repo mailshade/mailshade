@@ -1,0 +1,84 @@
+{
+  "evidence": {
+    "baselineFingerprint": "[]",
+    "capturedRequests": [
+      {
+        "initiator": "about:",
+        "method": "GET",
+        "resourceType": "document",
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "initiator": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "resourceType": "fetch",
+        "url": "null/_locales/ru/messages.json"
+      },
+      {
+        "initiator": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "resourceType": "fetch",
+        "url": "null/trackers/vendors.json"
+      },
+      {
+        "initiator": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "resourceType": "image",
+        "url": "https://control.invalid/link-postmark-tracking-redirect"
+      }
+    ],
+    "controlUrl": "https://control.invalid/link-postmark-tracking-redirect",
+    "destinationUrl": null,
+    "finalFingerprint": "[{\"tag\":\"DIV\",\"className\":\"mailshade-banner notranslate\",\"text\":\"\",\"src\":null,\"href\":null}]",
+    "fixtureLoaded": true,
+    "fixtureOrigin": "https://mail.superhuman.com",
+    "fixtureProtocolVersion": "webmail-dom-v1",
+    "targetUrl": "https://click.pstmrk.it/2s/example.com/AQ/-----w/bTkM0XzMBY",
+    "trustedGestureMechanism": "Playwright locator.click"
+  },
+  "evidenceType": "tracking-link-protection",
+  "executionBindingId": "54d66b469a612bb12294154959e23891e70a240a82a9fcd9a6e6490ceee67cfb",
+  "facts": {
+    "caseId": "link-postmark-tracking-redirect",
+    "clientId": "superhuman",
+    "controlRequestObserved": true,
+    "destinationRequestObserved": false,
+    "detectionObserved": true,
+    "errors": [],
+    "monitorReady": true,
+    "originalRequestObserved": false,
+    "probeClicked": true,
+    "runtimeReady": true,
+    "supported": true,
+    "trustedUserGesture": true,
+    "userOverrideObserved": false
+  },
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "fpmffnmdiimhoeiefphekimocoebpkcf",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-post-remediation/mailshade-1.0.8.package-binding.json",
+      "sha256": "d346c07c99f47419081507679f0cbb2e1be8dbfa66190c765c8ec3ebfc19e160"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "0d288d0ac968c2fa9863981520f517d8b05a7fe9a56e2a669d3f881d75a69a9b",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "0fee2648703a26e43f52955bbd9365436f65c70d1a8eb3e4b71b2f6d5629b826",
+    "version": "1.0.8"
+  },
+  "runId": "mailshade-1.0.8-2026-08-16-0d288d0ac968-supplemental-v1",
+  "schemaVersion": "1.0.0"
+}

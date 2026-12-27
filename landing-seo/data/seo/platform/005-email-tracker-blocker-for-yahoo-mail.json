@@ -1,0 +1,37 @@
+{
+  "slug": "email-tracker-blocker-for-yahoo-mail",
+  "clientName": "Yahoo Mail",
+  "clientTagline": "Opt-in Yahoo Mail coverage and local reporting",
+  "title": "Email tracker blocker for Yahoo Mail with reporting",
+  "description": "Mailshade cancels opted-in Yahoo Mail browser requests that match reviewed tracker-pixel endpoints and keeps local detection history.",
+  "h1": "Email tracker blocker for Yahoo Mail",
+  "lead": "Yahoo Mail can render remote tracking pixels. After you opt into mail.yahoo.com, Mailshade uses Chrome's declarativeNetRequest to cancel browser requests that match its reviewed tracker-pixel endpoint catalog. A local DOM scan detects pixels and supported tracking-link patterns; recognized links offer a direct-or-original choice. Detected tracker occurrences are stored in a local per-sender dashboard. This page describes that Yahoo Mail scope and the evidence used to test it. The dated benchmark separates publisher-stated coverage from behavior exercised in a controlled Yahoo Mail fixture.",
+  "body": "<h2>Yahoo Mail and tracking</h2><p>The Yahoo Mail web client can render remote images, including tracking pixels.</p><h2>What Mailshade does in Yahoo Mail</h2><ul><li>After opt-in, scopes reviewed tracker-endpoint rules to mail.yahoo.com.</li><li>Detects supported tracking-link patterns locally and lets you choose direct or original.</li><li>Shows a red-eye overlay naming the detected tracker endpoint.</li><li>Records detected tracker occurrences in a per-sender IndexedDB dashboard.</li></ul><h2>Evidence and limits</h2><p>Mailshade ships an opt-in Yahoo adapter and local sender-level history. Comparative claims about other products belong to the dated benchmark, which distinguishes documented scope from behavior exercised in the tested client.</p><h2>Keep ordinary images</h2><p>Mailshade uses reviewed endpoint rules rather than disabling all images, and the benchmark includes benign controls.</p>",
+  "faq": [
+    {
+      "q": "How is Mailshade's Yahoo Mail coverage scoped?",
+      "a": "Mailshade ships an explicit opt-in adapter for mail.yahoo.com and keeps detected tracker occurrences in a local sender dashboard. Dated comparative behavior is reported by the benchmark."
+    },
+    {
+      "q": "How does Mailshade block tracking in Yahoo Mail?",
+      "a": "It runs on mail.yahoo.com and uses declarativeNetRequest to cancel opted-in browser requests that match its reviewed tracker-pixel endpoint catalog."
+    },
+    {
+      "q": "Is my Yahoo Mail data sent anywhere?",
+      "a": "Core inbox history stays in local IndexedDB and is not sent to Mailshade servers. Settings can use Chrome Sync; paid actions and optional off-by-default crash reports are separate and documented."
+    },
+    {
+      "q": "Will blocking break images in Yahoo Mail?",
+      "a": "Mailshade targets reviewed tracker-pixel endpoints rather than disabling all images, so non-matching images can continue to load."
+    },
+    {
+      "q": "How much does the Yahoo Mail tracker blocker cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime. Mailshade source code is published under AGPL-3.0-or-later at mailshade.org/source/."
+    }
+  ],
+  "relatedLinks": [
+    { "slug": "mailshade-vs-trocker", "title": "Mailshade vs Trocker", "kind": "compare" },
+    { "slug": "how-to-block-email-tracking", "title": "How to block email tracking", "kind": "guide" },
+    { "slug": "best-email-tracker-blocker", "title": "Evidence-led blocker overview", "kind": "compare" }
+  ]
+}

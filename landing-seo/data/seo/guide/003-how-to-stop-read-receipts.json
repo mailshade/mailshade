@@ -1,0 +1,47 @@
+{
+  "slug": "how-to-stop-read-receipts",
+  "title": "How to stop read receipts and covert email tracking",
+  "description": "Read receipts you can decline; covert pixel tracking you cannot. Learn the difference and how Mailshade cancels matching receiver-side tracker requests.",
+  "h1": "How to stop read receipts in email",
+  "lead": "There are two things people mean by stopping read receipts. The first is a consent-based receipt that you can decline in your mail client. The second is covert open-tracking: a 1x1 pixel that reports an open without asking. Mailshade uses Chrome's declarativeNetRequest to cancel receiver-side browser requests that match its reviewed tracker-pixel endpoint catalog across six opt-in web clients. Its DOM scan separately detects pixels and supported tracking links in opened messages. This guide separates the two and explains where client settings end and reviewed-endpoint blocking begins.",
+  "body": "<h2>Consent receipts vs covert tracking</h2><p>A read receipt is requested and can be refused; covert open-tracking is a hidden pixel that loads automatically. Declining the consent receipt is a client setting; cancelling a matching receiver-side pixel request needs browser-level request filtering.</p><h2>Declining consent read receipts</h2><ul><li><strong>Outlook / Office 365:</strong> you are prompted to send or decline a receipt; choose decline, or set the option to never send.</li><li><strong>Gmail:</strong> receipts are limited to Workspace accounts and are sender-requested; consumer Gmail has no receipt to send.</li></ul><h2>Handling covert open-tracking</h2><ol><li>Install Mailshade and opt into the mail clients you use.</li><li>Open a message; receiver-side requests that match reviewed tracker endpoints are cancelled via DNR.</li><li>Use the red-eye overlay and per-sender dashboard to review what the local scan detected.</li></ol><h2>Why settings alone are not enough</h2><p>Client settings govern receipts a sender openly requests; they do not govern hidden images. Mailshade's browser-side cancellation does not establish whether Gmail performed an earlier server-side fetch or cache operation.</p>",
+  "faq": [
+    {
+      "q": "What is the difference between a read receipt and a tracking pixel?",
+      "a": "A read receipt is requested by the sender and you can decline it in your client. A tracking pixel is a hidden image that can load without a prompt; cancelling a matching receiver-side request prevents that browser request from reaching the tracker."
+    },
+    {
+      "q": "Can I stop covert tracking with a client setting?",
+      "a": "No. Client settings cover consent-based read receipts, not hidden image requests. A browser-level filter such as Mailshade can cancel receiver-side requests that match its reviewed endpoint catalog."
+    },
+    {
+      "q": "Does Mailshade stop tracking in Outlook and Superhuman?",
+      "a": "Yes. After opt-in, Mailshade applies reviewed tracker-endpoint rules on Gmail, Outlook, Office 365, Superhuman, Yahoo Mail and ProtonMail, independently of read-receipt settings."
+    },
+    {
+      "q": "Will the sender be told I declined or blocked the open?",
+      "a": "Mailshade does not send a block notification. Cancelling a matching receiver-side request prevents that request from reaching the tracker, but this does not prove that Gmail did not fetch or cache the image earlier on Google's servers."
+    },
+    {
+      "q": "How much does Mailshade cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro plans start at $3.99 per month or $19 one-time for the Founders Lifetime tier, capped at the first 1000 seats."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "how-to-block-email-tracking",
+      "title": "How to block email tracking",
+      "kind": "guide"
+    },
+    {
+      "slug": "how-to-know-if-someone-read-your-email",
+      "title": "How to know if someone read your email",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-outlook",
+      "title": "Email tracker blocker for Outlook",
+      "kind": "platform"
+    }
+  ]
+}

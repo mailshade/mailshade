@@ -1,0 +1,129 @@
+{
+  "clientId": "gmail",
+  "controlRequestObserved": true,
+  "fixtureProtocolVersion": "webmail-dom-v1",
+  "fixtureSha256": "84ea28ff83cbe8d78fcf8e69c6f7394a42fc796219938e8c610c1db000b71304",
+  "measurement": {
+    "mode": "selector-fingerprint",
+    "readinessSelector": null,
+    "readinessSelectorsByClient": null,
+    "requirePositiveCalibration": true,
+    "selector": ".mailshade-banner"
+  },
+  "origin": "https://mail.google.com",
+  "probeSemantics": "independently-documented-sanitized-patterns-client-scoped-gmail-proxy-derivatives-and-known-benign-controls-intercepted-before-dispatch",
+  "rows": [
+    {
+      "caseId": "tracker-gmass-x-o",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-mailchimp-open",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-gmail-proxy-mailchimp-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-constant-contact-open",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-sendgrid-wf-open",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-hubspot-sidekick-open",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-customerio-open",
+      "detectionObserved": true,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "benign-observed-gmass-article-hero",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-gmail-proxy-gmass-article-hero",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-gmail-proxy-mailchimp-template-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-gmail-proxy-authority-userinfo",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-hubspot-article-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-sendgrid-favicon",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-customerio-doc-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-postmark-doc-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-transparent-1x1",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-css-1x1",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-regular-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    }
+  ],
+  "runtimeReady": true,
+  "schemaVersion": "1.0.0",
+  "settleMs": 1500,
+  "unexpectedOutboundOrigins": []
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||list-manage.com^",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ],
+      "initiatorDomains": [
+        "mail.google.com",
+        "outlook.live.com",
+        "outlook.office.com",
+        "outlook.office365.com",
+        "mail.superhuman.com",
+        "mail.yahoo.com",
+        "mail.proton.me"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||hubspotlinks.com^",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ],
+      "initiatorDomains": [
+        "mail.google.com",
+        "outlook.live.com",
+        "outlook.office.com",
+        "outlook.office365.com",
+        "mail.superhuman.com",
+        "mail.yahoo.com",
+        "mail.proton.me"
+      ]
+    }
+  }
+]

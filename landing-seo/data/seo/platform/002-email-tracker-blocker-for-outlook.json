@@ -1,0 +1,50 @@
+{
+  "slug": "email-tracker-blocker-for-outlook",
+  "clientName": "Outlook",
+  "clientTagline": "Separate opt-in coverage for Outlook web",
+  "title": "Email tracker blocker for Outlook web: setup and limits",
+  "description": "Block known tracking-pixel requests in Outlook web with Mailshade. Set up Outlook.com or Microsoft 365, check detection reports, and understand the limits.",
+  "h1": "Email tracker blocker for Outlook",
+  "lead": "Mailshade blocks browser requests to known tracking-pixel endpoints in Outlook web after you enable that mail client. Outlook.com and Microsoft 365 are separate permissions: enable the one you use, reload the inbox, and open a message to inspect detections. Ordinary non-matching images can still load. This is browser protection, not an add-in for the Outlook desktop or mobile app. The local report helps you review which sender domains were associated with detected trackers. It does not prove that every image fetch was stopped, especially when a mail provider has already fetched or cached an image.",
+  "body": "<h2>Set up the Outlook inbox you use</h2><ol><li>Install Mailshade from the <a href=\"https://chromewebstore.google.com/detail/opdjbaphkkfkngiaafcdaommanebfamn?utm_source=mailshade.org&amp;utm_medium=referral&amp;utm_campaign=seo_outlook_setup\">Chrome Web Store</a>.</li><li>Open Mailshade settings and enable Outlook for outlook.live.com, or Office 365 for outlook.office.com. Grant access only to the client you want protected.</li><li>Reload the inbox, then open a message. Look for a detection indicator and check the local Reports view.</li></ol><h2>What a detection means</h2><p>The local message scan identifies known or suspected pixels and supported tracking-link patterns. Network rules separately cancel browser requests that match the reviewed tracker-pixel endpoint catalog. A detection count is not a count of verified blocked network requests.</p><h2>What stays outside this protection</h2><p>Mailshade does not run in the native Outlook desktop or mobile app. It cannot undo an image fetch that a mail provider has already made or cached. Unknown pixels are detect-only by default; optional neutralization is limited to high-confidence directly delivered images and is not proof that the first request was prevented.</p><h2>Check without losing normal content</h2><p>Blocking targets reviewed tracking endpoints rather than every remote image. If a message looks incomplete, inspect the detected domain and your allow rules. A report with no detection is not a guarantee that an email contains no tracking.</p><h2>Local reports and free protection</h2><p>Detection history stays on your device. Core protection and the rolling seven-day report remain free after the Pro trial. See the <a href=\"https://mailshade.org/#pricing\">current plans</a> for longer-history and export features, and the <a href=\"https://mailshade.org/privacy/\">privacy policy</a> for billing and optional crash-reporting data flows.</p>",
+  "faq": [
+    {
+      "q": "How is Mailshade's Outlook coverage scoped?",
+      "a": "Consumer Outlook and Microsoft 365 are separately granted web origins with a dedicated adapter and local sender-level history. Comparative behavior is reported only by the shared dated benchmark."
+    },
+    {
+      "q": "Does this cover Outlook.com and Office 365 both?",
+      "a": "Yes. After separate opt-in, Mailshade runs on outlook.live.com and outlook.office.com with the same reviewed tracker-endpoint catalog."
+    },
+    {
+      "q": "Does it work in the Outlook desktop app?",
+      "a": "No. Mailshade is a Chrome MV3 extension for the Outlook web client. It does not run in the native desktop application, which has no browser-extension support."
+    },
+    {
+      "q": "Will it stop legitimate Outlook images and signatures loading?",
+      "a": "Mailshade cancels requests that match reviewed tracker-pixel endpoints rather than disabling all images; non-matching image requests can continue to load."
+    },
+    {
+      "q": "How much does the Outlook tracker blocker cost?",
+      "a": "Core protection and the rolling seven-day report remain free after the included 14-day Pro trial. Paid plans add reporting and sender controls. Check mailshade.org for current prices and terms."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "how-to-block-tracking-pixels-in-outlook",
+      "title": "How to block tracking pixels in Outlook",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-office-365",
+      "title": "Email tracker blocker for Office 365",
+      "kind": "platform"
+    },
+    {
+      "slug": "mailshade-vs-trocker",
+      "title": "Mailshade vs Trocker",
+      "kind": "compare"
+    }
+  ],
+  "lastModified": "2026-10-18"
+}

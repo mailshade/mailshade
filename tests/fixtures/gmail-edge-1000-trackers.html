@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — Gmail edge-case fixture: 1000+ trackers (skeleton)</title>
+    <style>
+      body {
+        font:
+          14px / 1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        margin: 16px;
+        max-width: 720px;
+      }
+      .opened {
+        margin-top: 24px;
+        border: 1px solid #e2e8f0;
+        padding: 12px;
+        border-radius: 6px;
+      }
+      .opened img.tracker {
+        width: 1px;
+        height: 1px;
+        display: none;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      tr.zA {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      td {
+        padding: 8px;
+      }
+      td.yX.xY {
+        width: 240px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Gmail fixture — 1000+ tracker stress fixture</h1>
+
+    <!--
+      Edge-case sub-case (b): a single opened message containing 1000+ tracker
+      pixels. The spec drives the adapter directly via the __MAILSHADE_TEST__
+      hook with 1000 synthetic events to make sure neither the eye-icon insert
+      loop nor the banner aggregation step crashes or stalls.
+
+      The fixture intentionally renders ONE Gmail-shaped inbox row and the
+      opened body container `.ii.gt` for `findOpenedEmail()`. The actual 1000
+      tracker URLs are NOT embedded as DOM nodes — they would slow Chromium
+      parse-time to no purpose, and our DoD is about the ADAPTER + REPORT,
+      not Chromium's HTML parser. The spec synthesises BlockedEvent[] with
+      1000 entries in `page.evaluate(...)` and feeds them in directly.
+    -->
+    <table role="presentation">
+      <tbody>
+        <tr class="zA" id="row-megasend">
+          <td class="yX xY">
+            <span class="zF" name="MegaSend" email="blast@list-manage.com">MegaSend</span>
+          </td>
+          <td class="y6">1000-tracker stress message</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="opened">
+      <div class="ii gt" id="opened-message-body">
+        <p>You opened the stress-test email.</p>
+      </div>
+    </section>
+  </body>
+</html>

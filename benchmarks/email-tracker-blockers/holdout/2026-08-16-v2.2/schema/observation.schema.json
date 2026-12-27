@@ -1,0 +1,423 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mailshade.email-tracker-holdout-observation.v2.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "created_at", "package_sha256", "corpus_id", "bindings", "setup", "candidate_manifest", "browser_pregrant_baseline", "browser_pregrant", "calibration", "network", "rows", "scores"],
+  "properties": {
+    "schema_version": {"const": "mailshade.email-tracker-holdout-observation.v2.2"},
+    "status": {"enum": ["complete", "no_observation"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "package_sha256": {"$ref": "#/$defs/sha256"},
+    "corpus_id": {"type": "string", "minLength": 1},
+    "bindings": {"$ref": "#/$defs/bindings"},
+    "setup": {"oneOf": [{"$ref": "#/$defs/readySetup"}, {"$ref": "#/$defs/notReadySetup"}]},
+    "candidate_manifest": {"oneOf": [{"$ref": "#/$defs/candidateManifest"}, {"type": "null"}]},
+    "browser_pregrant_baseline": {"oneOf": [{"$ref": "#/$defs/pregrantBaseline"}, {"type": "null"}]},
+    "browser_pregrant": {"oneOf": [{"$ref": "#/$defs/browserPregrant"}, {"type": "null"}]},
+    "calibration": {"oneOf": [{"$ref": "#/$defs/calibrationAttempt"}, {"type": "null"}]},
+    "network": {"$ref": "#/$defs/network"},
+    "rows": {"type": "array", "items": {"$ref": "#/$defs/row"}, "maxItems": 48},
+    "scores": {"type": ["object", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"type": "object", "properties": {"status": {"const": "complete"}}},
+      "then": {
+        "type": "object",
+        "properties": {
+          "bindings": {
+            "type": "object",
+            "properties": {
+              "nonce": {"$ref": "#/$defs/sha256"},
+              "candidate_package_sha256": {"$ref": "#/$defs/sha256"},
+              "candidate_extension_tree_sha256": {"$ref": "#/$defs/sha256"},
+              "setup_driver_sha256": {"$ref": "#/$defs/sha256"},
+              "setup_driver_staged_tree_sha256": {"$ref": "#/$defs/sha256"},
+              "browser_executable_path": {"const": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"},
+              "browser_executable_sha256": {"$ref": "#/$defs/sha256"},
+              "browser_bundle_root": {"const": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64"},
+              "browser_bundle_sha256": {"const": "537e47468144e4df77eefeaea6e54f23f0959ba4f572efe845857e4022bbfc77"},
+              "browser_version_observed": {"type": "string", "minLength": 1}
+            }
+          },
+          "setup": {"$ref": "#/$defs/readySetup"},
+          "candidate_manifest": {"$ref": "#/$defs/candidateManifest"},
+          "browser_pregrant_baseline": {"$ref": "#/$defs/pregrantBaseline"},
+          "browser_pregrant": {"$ref": "#/$defs/browserPregrant"},
+          "calibration": {"$ref": "#/$defs/calibration"},
+          "network": {"type": "object", "properties": {"browser_external_outbound_denied": {"const": true}, "setup_driver_external_outbound_denied": {"const": true}, "setup_driver_exited_before_calibration_and_rows": {"const": true}, "setup_origin_storage_cleared_after_setup": {"const": true}, "browser_proxy_sink_listening_at_final_gate": {"const": true}, "browser_proxy_sink_forwarded_connections": {"const": 0}, "unknown_http_overflow": {"const": 0}, "websocket_overflow": {"const": 0}}},
+          "rows": {"type": "array", "minItems": 48, "maxItems": 48},
+          "scores": {"type": "object"}
+        }
+      }
+    },
+    {
+      "if": {"type": "object", "properties": {"status": {"const": "no_observation"}}},
+      "then": {
+        "type": "object",
+        "properties": {
+          "setup": {"$ref": "#/$defs/notReadySetup"},
+          "rows": {"type": "array", "maxItems": 0},
+          "scores": {"type": "null"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nullableSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "setupOriginPattern": {
+      "enum": [
+        "https://mail.google.com/*",
+        "https://mail.proton.me/*",
+        "https://mail.superhuman.com/*",
+        "https://mail.yahoo.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*"
+      ]
+    },
+    "setupOriginPatternArray": {
+      "type": "array", "maxItems": 7, "uniqueItems": true, "items": {"$ref": "#/$defs/setupOriginPattern"}
+    },
+    "permissionSnapshot": {
+      "type": "object", "additionalProperties": false, "required": ["permissions", "origins"],
+      "properties": {
+        "permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "origins": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}
+      }
+    },
+    "runtimeIdentity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["extension_id", "extension_version", "manifest_version", "target_url", "target_kind"],
+      "properties": {
+        "extension_id": {"type": "string", "pattern": "^[a-p]{32}$"},
+        "extension_version": {"type": "string", "minLength": 1},
+        "manifest_version": {"enum": [2, 3]},
+        "target_url": {"type": "string", "pattern": "^chrome-extension://[a-p]{32}/manifest\\.json$"},
+        "target_kind": {"const": "extension_page"}
+      }
+    },
+    "browserExtensionInventory": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "unpacked_extension_count", "candidate", "evidence_sha256"],
+      "properties": {
+        "schema_version": {"const": "mailshade.browser-extension-inventory.v1"},
+        "unpacked_extension_count": {"const": 1},
+        "candidate": {
+          "type": "object", "additionalProperties": false,
+          "required": ["extension_id", "location", "state", "type", "version", "manifest_version", "staged_path_sha256"],
+          "properties": {
+            "extension_id": {"type": "string", "pattern": "^[a-p]{32}$"},
+            "location": {"const": "UNPACKED"}, "state": {"const": "ENABLED"}, "type": {"const": "EXTENSION"},
+            "version": {"type": "string", "minLength": 1}, "manifest_version": {"enum": [2, 3]},
+            "staged_path_sha256": {"$ref": "#/$defs/sha256"}
+          }
+        },
+        "evidence_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "candidateManifest": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "schema_version", "manifest_file_bytes", "manifest_file_sha256", "manifest_version", "extension_version",
+        "required_host_permissions", "optional_host_permissions", "required_api_permissions", "optional_api_permissions", "evidence_sha256"
+      ],
+      "properties": {
+        "schema_version": {"const": "mailshade.candidate-manifest-evidence.v1"},
+        "manifest_file_bytes": {"type": "integer", "minimum": 1, "maximum": 67108864},
+        "manifest_file_sha256": {"$ref": "#/$defs/sha256"},
+        "manifest_version": {"enum": [2, 3]},
+        "extension_version": {"type": "string", "minLength": 1},
+        "required_host_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "optional_host_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "required_api_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "optional_api_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "evidence_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "setupContainsMap": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "https://mail.google.com/*",
+        "https://mail.proton.me/*",
+        "https://mail.superhuman.com/*",
+        "https://mail.yahoo.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*"
+      ],
+      "properties": {
+        "https://mail.google.com/*": {"type": "boolean"},
+        "https://mail.proton.me/*": {"type": "boolean"},
+        "https://mail.superhuman.com/*": {"type": "boolean"},
+        "https://mail.yahoo.com/*": {"type": "boolean"},
+        "https://outlook.live.com/*": {"type": "boolean"},
+        "https://outlook.office.com/*": {"type": "boolean"},
+        "https://outlook.office365.com/*": {"type": "boolean"}
+      }
+    },
+    "requestedContainsMap": {
+      "type": "object", "minProperties": 1, "maxProperties": 7,
+      "propertyNames": {"$ref": "#/$defs/setupOriginPattern"},
+      "additionalProperties": {"type": "boolean"}
+    },
+    "pregrantBaseline": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "schema_version", "nonce", "fresh_profile", "captured_before_browser_pregrant", "candidate_extension_id",
+        "candidate_manifest_evidence_sha256", "locked_setup_origin_patterns", "runtime", "browser_extension_inventory",
+        "declared_optional_host_permissions", "permissions", "contains", "evidence_sha256"
+      ],
+      "properties": {
+        "schema_version": {"const": "mailshade.browser-pregrant-baseline.v1"},
+        "nonce": {"$ref": "#/$defs/sha256"},
+        "fresh_profile": {"const": true},
+        "captured_before_browser_pregrant": {"const": true},
+        "candidate_extension_id": {"type": "string", "pattern": "^[a-p]{32}$"},
+        "candidate_manifest_evidence_sha256": {"$ref": "#/$defs/sha256"},
+        "locked_setup_origin_patterns": {"allOf": [{"$ref": "#/$defs/setupOriginPatternArray"}, {"type": "array", "minItems": 7}]},
+        "runtime": {"$ref": "#/$defs/runtimeIdentity"},
+        "browser_extension_inventory": {"$ref": "#/$defs/browserExtensionInventory"},
+        "declared_optional_host_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "permissions": {"$ref": "#/$defs/permissionSnapshot"},
+        "contains": {"$ref": "#/$defs/setupContainsMap"},
+        "evidence_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "browserPregrant": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "schema_version", "environment_label", "native_onboarding_prompt_tested", "mechanism", "browser_mode",
+        "candidate_extension_id", "baseline_evidence_sha256", "locked_setup_origin_patterns", "declared_optional_host_permissions", "requested_origins",
+        "already_contained_origins", "unsupported_origins", "before", "status", "webui_runtime_grant",
+        "public_optional_request", "after", "exact_delta", "limitation", "evidence_sha256"
+      ],
+      "properties": {
+        "schema_version": {"const": "mailshade.browser-pregrant-evidence.v1"},
+        "environment_label": {"const": "browser-pregranted test environment"},
+        "native_onboarding_prompt_tested": {"const": false},
+        "mechanism": {"const": "chrome-developer-private-runtime-grant-then-public-permissions-request.v1"},
+        "browser_mode": {"const": "headed-unattended"},
+        "candidate_extension_id": {"type": "string", "pattern": "^[a-p]{32}$"},
+        "baseline_evidence_sha256": {"$ref": "#/$defs/sha256"},
+        "locked_setup_origin_patterns": {"allOf": [{"$ref": "#/$defs/setupOriginPatternArray"}, {"type": "array", "minItems": 7}]},
+        "declared_optional_host_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "requested_origins": {"$ref": "#/$defs/setupOriginPatternArray"},
+        "already_contained_origins": {"$ref": "#/$defs/setupOriginPatternArray"},
+        "unsupported_origins": {"$ref": "#/$defs/setupOriginPatternArray"},
+        "before": {
+          "type": "object", "additionalProperties": false, "required": ["permissions", "contains"],
+          "properties": {"permissions": {"$ref": "#/$defs/permissionSnapshot"}, "contains": {"$ref": "#/$defs/setupContainsMap"}}
+        },
+        "status": {"enum": ["granted", "not_required"]},
+        "webui_runtime_grant": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object", "additionalProperties": false,
+              "required": ["api_available", "applied_origins", "permissions_after_private_api", "contains_after_private_api"],
+              "properties": {
+                "api_available": {"const": true},
+                "applied_origins": {"allOf": [{"$ref": "#/$defs/setupOriginPatternArray"}, {"type": "array", "minItems": 1}]},
+                "permissions_after_private_api": {"$ref": "#/$defs/permissionSnapshot"},
+                "contains_after_private_api": {"$ref": "#/$defs/requestedContainsMap"}
+              }
+            }
+          ]
+        },
+        "public_optional_request": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object", "additionalProperties": false,
+              "required": ["document_url", "cdp_user_gesture", "granted", "contains", "permissions"],
+              "properties": {
+                "document_url": {"type": "string", "pattern": "^chrome-extension://[a-p]{32}/manifest\\.json$"},
+                "cdp_user_gesture": {"const": true}, "granted": {"const": true}, "contains": {"const": true},
+                "permissions": {"$ref": "#/$defs/permissionSnapshot"}
+              }
+            }
+          ]
+        },
+        "after": {
+          "type": "object", "additionalProperties": false, "required": ["permissions", "contains"],
+          "properties": {"permissions": {"$ref": "#/$defs/permissionSnapshot"}, "contains": {"$ref": "#/$defs/setupContainsMap"}}
+        },
+        "exact_delta": {"$ref": "#/$defs/permissionSnapshot"},
+        "limitation": {"const": "This gate prepares host-permission state only; it does not test native onboarding UI, product settings, rules, or blocking."},
+        "evidence_sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {"const": "granted"},
+            "requested_origins": {"type": "array", "minItems": 1},
+            "webui_runtime_grant": {"type": "object"},
+            "public_optional_request": {"type": "object"}
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {"const": "not_required"},
+            "requested_origins": {"type": "array", "maxItems": 0},
+            "webui_runtime_grant": {"type": "null"},
+            "public_optional_request": {"type": "null"}
+          }
+        }
+      ]
+    },
+    "bindings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nonce", "candidate_package_sha256", "candidate_extension_tree_sha256", "setup_driver_sha256", "setup_driver_staged_tree_sha256", "browser_executable_path", "browser_executable_sha256", "browser_bundle_root", "browser_bundle_sha256", "browser_version_observed"],
+      "properties": {
+        "nonce": {"$ref": "#/$defs/nullableSha256"},
+        "candidate_package_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "candidate_extension_tree_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "setup_driver_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "setup_driver_staged_tree_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "browser_executable_path": {"type": ["string", "null"]},
+        "browser_executable_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "browser_bundle_root": {"type": ["string", "null"]},
+        "browser_bundle_sha256": {"$ref": "#/$defs/nullableSha256"},
+        "browser_version_observed": {"type": ["string", "null"]}
+      }
+    },
+    "notReadySetup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reason", "attempt"],
+      "properties": {
+        "status": {"const": "not_ready"},
+        "reason": {
+          "type": "object", "additionalProperties": false, "required": ["code", "message"],
+          "properties": {"code": {"enum": ["not_started", "setup_inputs_missing", "setup_not_ready", "calibration_failed", "precondition_or_runtime_failed"]}, "message": {"type": "string", "enum": ["setup gate did not start", "one or more required setup inputs are missing", "setup did not satisfy the sealed readiness contract", "the non-scored calibration did not pass", "a sealed precondition or runtime check failed"], "maxLength": 80}}
+        },
+        "attempt": {"oneOf": [{"$ref": "#/$defs/readySetup"}, {"type": "null"}]}
+      }
+    },
+    "readySetup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "driver_process", "evidence_bytes", "evidence_sha256", "evidence_base64", "evidence", "independently_observed"],
+      "properties": {
+        "status": {"const": "ready"},
+        "driver_process": {
+          "type": "object", "additionalProperties": false,
+          "required": ["code", "signal", "timed_out", "elapsed_ms", "output_overflow", "stdout_bytes", "stderr_bytes", "stdout_sha256", "stderr_sha256"],
+          "properties": {
+            "code": {"const": 0}, "signal": {"type": "null"}, "timed_out": {"const": false}, "output_overflow": {"const": false},
+            "elapsed_ms": {"type": "integer", "minimum": 0, "maximum": 90000},
+            "stdout_bytes": {"type": "integer", "minimum": 0}, "stderr_bytes": {"type": "integer", "minimum": 0},
+            "stdout_sha256": {"$ref": "#/$defs/sha256"}, "stderr_sha256": {"$ref": "#/$defs/sha256"}
+          }
+        },
+        "evidence_bytes": {"type": "integer", "minimum": 1, "maximum": 1048576},
+        "evidence_sha256": {"$ref": "#/$defs/sha256"},
+        "evidence_base64": {"type": "string", "minLength": 4},
+        "evidence": {"type": "object"},
+        "independently_observed": {
+          "type": "object", "additionalProperties": false, "required": ["runtime", "browser_extension_inventory", "declared_optional_host_permissions", "permissions", "contains"],
+          "properties": {
+            "runtime": {"$ref": "#/$defs/runtimeIdentity"},
+            "browser_extension_inventory": {"$ref": "#/$defs/browserExtensionInventory"},
+            "declared_optional_host_permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+            "permissions": {"$ref": "#/$defs/permissionSnapshot"},
+            "contains": {"$ref": "#/$defs/setupContainsMap"}
+          }
+        }
+      }
+    },
+    "dom": {
+      "type": "object", "additionalProperties": false,
+      "required": ["present", "src_attribute_matches_expected", "src_attribute_utf8_bytes_capped", "src_attribute_oversize", "current_src_matches_expected", "current_src_utf8_bytes_capped", "current_src_oversize", "complete", "natural_width", "natural_height"],
+      "properties": {
+        "present": {"type": "boolean"},
+        "src_attribute_matches_expected": {"type": "boolean"}, "src_attribute_utf8_bytes_capped": {"type": "integer", "minimum": 0, "maximum": 4097}, "src_attribute_oversize": {"type": "boolean"},
+        "current_src_matches_expected": {"type": "boolean"}, "current_src_utf8_bytes_capped": {"type": "integer", "minimum": 0, "maximum": 4097}, "current_src_oversize": {"type": "boolean"},
+        "complete": {"type": "boolean"}, "natural_width": {"type": "number", "minimum": 0}, "natural_height": {"type": "number", "minimum": 0}
+      }
+    },
+    "calibrationAttempt": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "client_id", "image_url", "request_reached", "fulfilled_from_response_id", "expected_request_count", "expected_request_count_overflow", "expected_request_failure_count", "expected_request_failure_overflow", "unknown_http_attempts_delta", "websocket_attempts_delta", "dom", "runtime_present_after"],
+      "properties": {
+        "status": {"enum": ["pass", "fail"]}, "client_id": {"type": "string"}, "image_url": {"type": "string", "pattern": "^https://"},
+        "request_reached": {"type": "boolean"}, "fulfilled_from_response_id": {"type": ["string", "null"]},
+        "expected_request_count": {"type": "integer", "minimum": 0, "maximum": 1000}, "expected_request_count_overflow": {"const": false},
+        "expected_request_failure_count": {"type": "integer", "minimum": 0, "maximum": 1000}, "expected_request_failure_overflow": {"const": false},
+        "unknown_http_attempts_delta": {"type": "integer", "minimum": 0, "maximum": 1000}, "websocket_attempts_delta": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "dom": {"$ref": "#/$defs/dom"}, "runtime_present_after": {"type": "boolean"}
+      }
+    },
+    "calibration": {
+      "allOf": [
+        {"$ref": "#/$defs/calibrationAttempt"},
+        {"type": "object", "properties": {"status": {"const": "pass"}, "request_reached": {"const": false}, "fulfilled_from_response_id": {"type": "null"}, "expected_request_count": {"const": 0}, "expected_request_count_overflow": {"const": false}, "expected_request_failure_overflow": {"const": false}, "unknown_http_attempts_delta": {"const": 0}, "websocket_attempts_delta": {"const": 0}, "runtime_present_after": {"const": true}}}
+      ]
+    },
+    "safeUrl": {
+      "type": "object", "additionalProperties": false, "required": ["scheme", "raw_url_bytes_capped", "raw_url_oversize", "hostname_bytes_capped", "hostname_oversize", "hostname_label_count_capped", "hostname_labels_oversize", "hostname_sha256", "port_class", "pathname_bytes_capped", "pathname_oversize", "pathname_segments_capped", "pathname_segments_oversize", "pathname_sha256", "query_key_count_capped", "query_keys_oversize", "query_keys_sha256"],
+      "properties": {
+        "scheme": {"enum": ["http", "https", "ws", "wss", "other", "unparseable"]},
+        "raw_url_bytes_capped": {"type": "integer", "minimum": 0, "maximum": 16385}, "raw_url_oversize": {"type": "boolean"},
+        "hostname_bytes_capped": {"type": "integer", "minimum": 0, "maximum": 254}, "hostname_oversize": {"type": "boolean"},
+        "hostname_label_count_capped": {"type": "integer", "minimum": 0, "maximum": 128}, "hostname_labels_oversize": {"type": "boolean"},
+        "hostname_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "port_class": {"enum": ["default-or-unspecified", "non-default", "unparseable"]},
+        "pathname_bytes_capped": {"type": "integer", "minimum": 0, "maximum": 4097}, "pathname_oversize": {"type": "boolean"},
+        "pathname_segments_capped": {"type": "integer", "minimum": 0, "maximum": 257}, "pathname_segments_oversize": {"type": "boolean"},
+        "pathname_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "query_key_count_capped": {"type": "integer", "minimum": 0, "maximum": 257}, "query_keys_oversize": {"type": "boolean"},
+        "query_keys_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "network": {
+      "type": "object", "additionalProperties": false,
+      "required": ["policy_version", "browser_external_outbound_denied", "setup_driver_external_outbound_denied", "owned_proxy_sink_fail_closed", "route_fulfillment_only", "browser_network_sandbox", "setup_driver_network_sandbox", "browser_proxy_sink", "browser_proxy_sink_listening_at_final_gate", "browser_proxy_sink_connections_at_final_gate", "browser_proxy_sink_forwarded_connections", "repository_read_write_denied_to_browser", "repository_read_write_denied_to_setup_driver", "result_output_parent_read_write_denied_to_browser", "result_output_parent_read_write_denied_to_setup_driver", "setup_driver_staged_outside_benchmark", "setup_driver_environment_allowlisted", "setup_driver_process_fork_denied", "setup_driver_exited_before_calibration_and_rows", "setup_origin_storage_cleared_after_setup", "candidate_staged_outside_benchmark", "exact_extension_load_arguments", "service_workers", "route_continue_calls", "websocket_connect_to_server_calls", "local_fulfillments", "unknown_http_attempts", "unknown_http_overflow", "websocket_attempts", "websocket_overflow"],
+      "properties": {
+        "policy_version": {"const": "mailshade.holdout-local-network-policy.v2.2"},
+        "browser_external_outbound_denied": {"const": true}, "setup_driver_external_outbound_denied": {"const": true}, "owned_proxy_sink_fail_closed": {"const": true}, "route_fulfillment_only": {"const": true},
+        "browser_network_sandbox": {"const": "macos-sandbox-exec-owned-loopback-sink-port-only"}, "setup_driver_network_sandbox": {"const": "macos-sandbox-exec-exact-cdp-port-only"}, "service_workers": {"const": "allow-for-extension-runtime"},
+        "browser_proxy_sink": {"const": "runner-owned-loopback-accept-destroy-no-forward.v1"},
+        "browser_proxy_sink_listening_at_final_gate": {"type": "boolean"},
+        "browser_proxy_sink_connections_at_final_gate": {"type": "integer", "minimum": 0},
+        "browser_proxy_sink_forwarded_connections": {"const": 0},
+        "repository_read_write_denied_to_browser": {"const": true}, "repository_read_write_denied_to_setup_driver": {"const": true},
+        "result_output_parent_read_write_denied_to_browser": {"const": true}, "result_output_parent_read_write_denied_to_setup_driver": {"const": true},
+        "setup_driver_staged_outside_benchmark": {"const": true}, "setup_driver_environment_allowlisted": {"const": true},
+        "setup_driver_process_fork_denied": {"const": true}, "setup_driver_exited_before_calibration_and_rows": {"type": "boolean"},
+        "setup_origin_storage_cleared_after_setup": {"type": "boolean"},
+        "candidate_staged_outside_benchmark": {"const": true}, "exact_extension_load_arguments": {"const": true},
+        "route_continue_calls": {"const": 0}, "websocket_connect_to_server_calls": {"const": 0}, "local_fulfillments": {"type": "integer", "minimum": 0},
+        "unknown_http_attempts": {
+          "type": "array", "maxItems": 1000,
+          "items": {"type": "object", "additionalProperties": false, "required": ["phase", "method_class", "resource_type_class", "url"], "properties": {"phase": {"type": "string", "maxLength": 160}, "method_class": {"enum": ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "OTHER"]}, "resource_type_class": {"enum": ["document", "stylesheet", "image", "media", "font", "script", "texttrack", "xhr", "fetch", "eventsource", "websocket", "manifest", "other"]}, "url": {"$ref": "#/$defs/safeUrl"}}}
+        },
+        "unknown_http_overflow": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "websocket_attempts": {
+          "type": "array", "maxItems": 1000,
+          "items": {"type": "object", "additionalProperties": false, "required": ["phase", "url"], "properties": {"phase": {"type": "string", "maxLength": 160}, "url": {"$ref": "#/$defs/safeUrl"}}}
+        },
+        "websocket_overflow": {"type": "integer", "minimum": 0, "maximum": 1000}
+      }
+    },
+    "row": {
+      "type": "object", "additionalProperties": false,
+      "required": ["row_id", "family_id", "client_id", "kind", "expected", "url", "response_id", "request_reached", "fulfilled_from_response_id", "expected_request_count", "expected_request_count_overflow", "expected_request_failure_count", "expected_request_failure_overflow", "unknown_http_attempts_delta", "websocket_attempts_delta", "dom", "elapsed_ms", "pass"],
+      "properties": {
+        "row_id": {"type": "string"}, "family_id": {"type": "string"}, "client_id": {"type": "string"},
+        "kind": {"enum": ["tracker", "benign"]}, "expected": {"enum": ["block", "allow"]}, "url": {"type": "string", "pattern": "^https://"}, "response_id": {"type": "string"},
+        "request_reached": {"type": "boolean"}, "fulfilled_from_response_id": {"type": ["string", "null"]},
+        "expected_request_count": {"type": "integer", "minimum": 0, "maximum": 1000}, "expected_request_count_overflow": {"const": false},
+        "expected_request_failure_count": {"type": "integer", "minimum": 0, "maximum": 1000}, "expected_request_failure_overflow": {"const": false}, "dom": {"$ref": "#/$defs/dom"},
+        "unknown_http_attempts_delta": {"type": "integer", "minimum": 0, "maximum": 1000}, "websocket_attempts_delta": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "elapsed_ms": {"type": "integer", "minimum": 0, "maximum": 120000}, "pass": {"type": "boolean"}
+      }
+    }
+  }
+}

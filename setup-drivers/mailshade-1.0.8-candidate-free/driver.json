@@ -1,0 +1,4 @@
+{
+  "schema_version": "mailshade.setup-driver-package.v2",
+  "entrypoint": "run.mjs"
+}

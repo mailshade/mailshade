@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "plans": [
+    {
+      "planId": "mailshade-1.0.8-supplemental-v1",
+      "product": {
+        "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+        "version": "1.0.8"
+      },
+      "supportedClients": ["gmail", "outlook", "microsoft365", "superhuman", "yahoo", "protonmail"],
+      "perMessageCaseId": "tracker-hubspot-sidekick-open",
+      "extensionPages": [
+        {
+          "id": "options",
+          "path": "options.html",
+          "readySelector": "[data-testid=\"settings-sidebar\"]"
+        },
+        {
+          "id": "popup",
+          "path": "popup.html",
+          "readySelector": "body"
+        },
+        {
+          "id": "report",
+          "path": "report.html",
+          "readySelector": "[data-testid=\"filter-bar\"]"
+        }
+      ],
+      "reporting": {
+        "retainedLocalHistory": {
+          "pagePath": "report.html",
+          "readySelector": "[data-testid=\"activity-log\"]",
+          "evidenceSelector": "[data-testid=\"activity-row\"]",
+          "valueKind": "non-empty"
+        },
+        "inspectableLocalRecord": {
+          "pagePath": "options.html",
+          "readySelector": "[data-testid=\"export-data-btn\"]",
+          "evidenceSelector": null,
+          "valueKind": null,
+          "runtimeMessage": {
+            "type": "data:export"
+          },
+          "minimumBytes": 32,
+          "jsonArrayPath": "mailshade.events",
+          "minimumItems": 1,
+          "resultKind": "json"
+        }
+      }
+    },
+    {
+      "planId": "trocker-3.4.1-supplemental-v1",
+      "product": {
+        "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+        "version": "3.4.1"
+      },
+      "supportedClients": ["gmail", "outlook", "yahoo"],
+      "perMessageCaseId": "tracker-mailchimp-open",
+      "extensionPages": [
+        {
+          "id": "options",
+          "path": "options.html",
+          "readySelector": "#blockedOpenTrackers"
+        }
+      ],
+      "reporting": {
+        "retainedLocalHistory": {
+          "pagePath": "options.html",
+          "readySelector": "#blockedOpenTrackers",
+          "evidenceSelector": "#blockedOpenTrackers",
+          "valueKind": "positive-number"
+        },
+        "inspectableLocalRecord": {
+          "pagePath": "options.html",
+          "readySelector": "#blockedOpenTrackers",
+          "evidenceSelector": null,
+          "valueKind": null,
+          "runtimeMessage": null,
+          "minimumBytes": 0,
+          "jsonArrayPath": null,
+          "minimumItems": 0,
+          "resultKind": "diagnostic-json"
+        }
+      }
+    }
+  ]
+}

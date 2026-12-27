@@ -1,0 +1,27 @@
+services:
+  mailshade-webhook:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mailshade/webhook:latest
+    container_name: mailshade-webhook
+    restart: unless-stopped
+    # Bind to loopback only — nginx reverse-proxies the public 443 → 127.0.0.1:3001
+    # so the webhook receiver is never reachable from the public internet directly.
+    ports:
+      - '127.0.0.1:3001:3001'
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - ./.env.production
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', '--tries=1', 'http://127.0.0.1:3001/healthz']
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'

@@ -1,0 +1,5938 @@
+{
+  "$schema": "../../schema/pixel-quality-observation.schema.json",
+  "corpus": {
+    "id": "email-tracker-blocker-ranking-patterns-v1",
+    "sha256": "2675a070f479477ad9c743ebad78be946c0fcaecaed06ec3ab7ce9af9f1a162c"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "chromeVersion": "148.0.7778.96",
+    "osName": "macOS",
+    "osVersion": "26.5.2"
+  },
+  "methodology": {
+    "id": "mailshade-email-tracker-blockers-method-v2",
+    "sha256": "f9357baa18f487b226917f4fbe4153b1125bce1aa5456d5ac7efcde7cf16a202"
+  },
+  "originResults": [
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-gmail-mail.google.com.network.json",
+        "sha256": "176e00eb59f69ad949ced0cd556f94a9cf3fcb5ea599f501c7a2c730e31098f2"
+      },
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "fixtureSha256": "84ea28ff83cbe8d78fcf8e69c6f7394a42fc796219938e8c610c1db000b71304",
+      "origin": "https://mail.google.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-gmail-proxy-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-gmail-proxy-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-gmail-proxy-mailchimp-template-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-gmail-proxy-authority-userinfo",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-outlook-outlook.live.com.network.json",
+        "sha256": "a548da256037358176e66a51882d9ae62bacffdc6ac9076c3029b9b61d643918"
+      },
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "fixtureSha256": "bae085c10dbd724793cab2e5b3a6f80123985a79b2f32815de91e0e8e9b521d5",
+      "origin": "https://outlook.live.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-microsoft365-outlook.office.com.network.json",
+        "sha256": "b3f78d0efbefb01fef7eaf38cbcf94771c3daa346018822da45edd4fa1f1f91b"
+      },
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5730822d2bbfb9defbfadaae8d8f890b44b52d04e65a37d1b3dadc02e2141fa0",
+      "origin": "https://outlook.office.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-microsoft365-outlook.office365.com.network.json",
+        "sha256": "b1ff1840a2703acc0af6e99de56d058029382d2609bf17ecfff6445faea51609"
+      },
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5730822d2bbfb9defbfadaae8d8f890b44b52d04e65a37d1b3dadc02e2141fa0",
+      "origin": "https://outlook.office365.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-superhuman-mail.superhuman.com.network.json",
+        "sha256": "5a12748e33d5933051cf94d97ae08a2693398d28d4412483ae30eda899c51fb5"
+      },
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "fixtureSha256": "65ad7a2a5c465842dead07246c70247609c622fe9463b907e8c11d3f4f7f4086",
+      "origin": "https://mail.superhuman.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-yahoo-mail.yahoo.com.network.json",
+        "sha256": "b91e45953a5508be8f385fc827fb5efee10d7beb78547d1f3c917ca0d97926b2"
+      },
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "fixtureSha256": "06eaf6a356926c879d1eb382a39e739ce1763254a88658ebd648bcff93c13d34",
+      "origin": "https://mail.yahoo.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-protonmail-mail.proton.me.network.json",
+        "sha256": "dcf57d38253588d1f9fe1305220eed553a80f560c3de9b4b6ae0984cfadf59f5"
+      },
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5458ea0015b2382f5ac4b1b05960e4b7b08bd993a48a3d10d564bd05e4a25d76",
+      "origin": "https://mail.proton.me",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    }
+  ],
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-1.0.8.package-binding.json",
+      "sha256": "2853b0d09ee3cb081b4828b0dcc654be65f54c9f8d95ab820a49959085293c9a"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": true,
+    "sourceEvidence": [],
+    "sourceRevision": "44dc0de97d01a44f1b14287e04260a51c2d84b0b",
+    "unpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "version": "1.0.8"
+  },
+  "recordedDate": "2026-08-16",
+  "runId": "mailshade-1.0.8-2026-08-16-17e9cd76a66a",
+  "schemaVersion": "1.0.0",
+  "scope": {
+    "executionMode": "chrome-dnr-network-matrix",
+    "fixtureProtocolVersion": "webmail-dom-v1",
+    "probeSemantics": "independently-documented-sanitized-patterns-client-scoped-gmail-proxy-derivatives-and-known-benign-controls-intercepted-before-dispatch",
+    "resourceType": "image",
+    "settleMs": 1500
+  },
+  "setup": {
+    "accessTier": "free",
+    "activationMode": "configured",
+    "driver": {
+      "id": "mailshade-1.0.8-candidate-free-v2",
+      "path": "benchmarks/email-tracker-blockers/drivers/mailshade-1.0.8-candidate-free.mjs",
+      "sha256": "c5abdb425a93f6c8bc24760088fc903e50e2ed5bb25ed333588ab4ddb9e9cd60"
+    },
+    "evidence": {
+      "detectionMonitor": {
+        "mode": "selector-fingerprint",
+        "positiveCalibrationCaseIds": [
+          "tracker-constant-contact-open",
+          "tracker-customerio-open",
+          "tracker-gmass-x-o",
+          "tracker-hubspot-sidekick-open",
+          "tracker-mailchimp-open",
+          "tracker-sendgrid-wf-open"
+        ],
+        "readinessSelector": null,
+        "readinessSelectorsByClient": null,
+        "requirePositiveCalibration": true,
+        "selector": ".mailshade-banner"
+      },
+      "dynamicRules": [
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||list-manage.com/track/open.php^"
+          },
+          "id": 10001,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||list-manage1.com/track/open.php^"
+          },
+          "id": 10002,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||track.getsidekick.com^"
+          },
+          "id": 10003,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn01.com^"
+          },
+          "id": 10004,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn02.com^"
+          },
+          "id": 10005,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn04.com^"
+          },
+          "id": 10006,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn05.com^"
+          },
+          "id": 10007,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaluno.com^"
+          },
+          "id": 10008,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaldos.com^"
+          },
+          "id": 10009,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaltres.com^"
+          },
+          "id": 10010,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senalquatro.com^"
+          },
+          "id": 10011,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senalcinco.com^"
+          },
+          "id": 10012,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxun.com^"
+          },
+          "id": 10013,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxdeux.com^"
+          },
+          "id": 10014,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxtrois.com^"
+          },
+          "id": 10015,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxquatre.com^"
+          },
+          "id": 10016,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxcinq.com^"
+          },
+          "id": 10017,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxsix.com^"
+          },
+          "id": 10018,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxsept.com^"
+          },
+          "id": 10019,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxhuit.com^"
+          },
+          "id": 10020,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxneuf.com^"
+          },
+          "id": 10021,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxdix.com^"
+          },
+          "id": 10022,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaleuna.com^"
+          },
+          "id": 10023,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaledue.com^"
+          },
+          "id": 10024,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaletre.com^"
+          },
+          "id": 10025,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signalequattro.com^"
+          },
+          "id": 10026,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signalecinque.com^"
+          },
+          "id": 10027,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk01.email^"
+          },
+          "id": 10028,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk02.email^"
+          },
+          "id": 10029,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk03.email^"
+          },
+          "id": 10030,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk04.email^"
+          },
+          "id": 10031,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk05.email^"
+          },
+          "id": 10032,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk06.email^"
+          },
+          "id": 10033,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk07.email^"
+          },
+          "id": 10034,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk08.email^"
+          },
+          "id": 10035,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk09.email^"
+          },
+          "id": 10036,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk10.email^"
+          },
+          "id": 10037,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk11.email^"
+          },
+          "id": 10038,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk12.email^"
+          },
+          "id": 10039,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk13.email^"
+          },
+          "id": 10040,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen01.com^"
+          },
+          "id": 10041,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen02.com^"
+          },
+          "id": 10042,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen03.com^"
+          },
+          "id": 10043,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen04.com^"
+          },
+          "id": 10044,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen05.com^"
+          },
+          "id": 10045,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen06.com^"
+          },
+          "id": 10046,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen07.com^"
+          },
+          "id": 10047,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen08.com^"
+          },
+          "id": 10048,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen09.com^"
+          },
+          "id": 10049,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen10.com^"
+          },
+          "id": 10050,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen11.com^"
+          },
+          "id": 10051,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen12.com^"
+          },
+          "id": 10052,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||constantcontact.com/images/p1x1.gif^"
+          },
+          "id": 10053,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||rs6.net/on.jsp^"
+          },
+          "id": 10054,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.yesware.com/t/"
+          },
+          "id": 10055,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mailtrack.io/trace/"
+          },
+          "id": 10056,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mandrillapp.com/track/open.php^"
+          },
+          "id": 10057,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sendgrid.net/wf/open^"
+          },
+          "id": 10058,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||icptrack.com/icp/track.php^"
+          },
+          "id": 10059,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||s.bl-1.com^"
+          },
+          "id": 10060,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||app.mixmax.com/api/track^"
+          },
+          "id": 10061,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||google-analytics.com/collect^"
+          },
+          "id": 10062,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mkt4477.com/open/"
+          },
+          "id": 10063,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mixpanel.com/track^"
+          },
+          "id": 10064,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o^"
+          },
+          "id": 10065,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||e.customeriomail.com/e/o/"
+          },
+          "id": 10066,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||pstmrk.it/open^"
+          },
+          "id": 10067,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sp1-brevo.net/mk/op/"
+          },
+          "id": 10068,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sparkpostmail.com/q/"
+          },
+          "id": 10069,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mjt.lu/oo/"
+          },
+          "id": 10070,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail19.com/t/"
+          },
+          "id": 10071,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail19.com/ti/"
+          },
+          "id": 10072,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail20.com/t/"
+          },
+          "id": 10073,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||crsend.com/stats/"
+          },
+          "id": 10074,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||substack.com/o/"
+          },
+          "id": 10075,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||substackcdn.com/open?"
+          },
+          "id": 10076,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||intercom-mail.com/q/"
+          },
+          "id": 10077,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||intercom-mail.com/via/"
+          },
+          "id": 10078,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mailbutler.io/tracking/"
+          },
+          "id": 10079,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||getblueshift.com/q/"
+          },
+          "id": 10080,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sendcloud.net/track/"
+          },
+          "id": 10081,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||smtp.net/o/"
+          },
+          "id": 10082,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||travelperk.com/e/o/"
+          },
+          "id": 10083,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||nordvpn.com/q/"
+          },
+          "id": 10084,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||webex.com/q/"
+          },
+          "id": 10085,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com",
+              "outlook.live.com",
+              "outlook.office.com",
+              "outlook.office365.com",
+              "mail.superhuman.com",
+              "mail.yahoo.com",
+              "mail.proton.me"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen69.com/e1t/o/5/"
+          },
+          "id": 10086,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*list-manage\\.com/track/open\\.php(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15001,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*list-manage1\\.com/track/open\\.php(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15002,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*track\\.getsidekick\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15003,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sigopn01\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15004,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sigopn02\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15005,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sigopn04\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15006,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sigopn05\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15007,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.senaluno\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15008,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.senaldos\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15009,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.senaltres\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15010,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.senalquatro\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15011,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.senalcinco\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15012,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxun\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15013,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxdeux\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15014,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxtrois\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15015,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxquatre\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15016,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxcinq\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15017,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxsix\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15018,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxsept\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15019,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxhuit\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15020,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxneuf\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15021,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signauxdix\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15022,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signaleuna\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15023,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signaledue\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15024,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signaletre\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15025,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signalequattro\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15026,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.signalecinque\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15027,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk01\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15028,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk02\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15029,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk03\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15030,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk04\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15031,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk05\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15032,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk06\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15033,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk07\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15034,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk08\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15035,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk09\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15036,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk10\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15037,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk11\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15038,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk12\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15039,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.strk13\\.email(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15040,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen01\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15041,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen02\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15042,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen03\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15043,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen04\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15044,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen05\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15045,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen06\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15046,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen07\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15047,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen08\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15048,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen09\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15049,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen10\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15050,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen11\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15051,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen12\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15052,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*constantcontact\\.com/images/p1x1\\.gif(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15053,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*rs6\\.net/on\\.jsp(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15054,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.yesware\\.com/t/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15055,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mailtrack\\.io/trace/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15056,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mandrillapp\\.com/track/open\\.php(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15057,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*sendgrid\\.net/wf/open(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15058,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*icptrack\\.com/icp/track\\.php(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15059,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*s\\.bl-1\\.com(?:$|[/?#])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15060,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*app\\.mixmax\\.com/api/track(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15061,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*google-analytics\\.com/collect(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15062,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mkt4477\\.com/open/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15063,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mixpanel\\.com/track(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15064,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*ec2-52-26-194-35\\.us-west-2\\.compute\\.amazonaws\\.com/x/o(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15065,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*e\\.customeriomail\\.com/e/o/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15066,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*pstmrk\\.it/open(?:$|[^A-Za-z0-9_.%\\-])",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15067,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*sp1-brevo\\.net/mk/op/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15068,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*sparkpostmail\\.com/q/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15069,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mjt\\.lu/oo/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15070,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*cmail19\\.com/t/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15071,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*cmail19\\.com/ti/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15072,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*cmail20\\.com/t/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15073,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*crsend\\.com/stats/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15074,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*substack\\.com/o/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15075,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*substackcdn\\.com/open\\?",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15076,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*intercom-mail\\.com/q/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15077,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*intercom-mail\\.com/via/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15078,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*mailbutler\\.io/tracking/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15079,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*getblueshift\\.com/q/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15080,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*sendcloud\\.net/track/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15081,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*smtp\\.net/o/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15082,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*travelperk\\.com/e/o/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15083,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*nordvpn\\.com/q/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15084,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*webex\\.com/q/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15085,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "initiatorDomains": [
+              "mail.google.com"
+            ],
+            "isUrlFilterCaseSensitive": true,
+            "regexFilter": "/(?:proxy|meips)/[A-Za-z0-9_=-]+#https?://(?:[a-z0-9-]+\\.)*t\\.sidekickopen69\\.com/e1t/o/5/",
+            "requestDomains": [
+              "googleusercontent.com"
+            ],
+            "resourceTypes": [
+              "image"
+            ]
+          },
+          "id": 15086,
+          "priority": 1
+        }
+      ],
+      "enabledStaticRulesets": [],
+      "fixtureProtocolVersion": "webmail-dom-v1",
+      "permissions": {
+        "origins": [
+          "https://mail.google.com/*",
+          "https://mail.proton.me/*",
+          "https://mail.superhuman.com/*",
+          "https://mail.yahoo.com/*",
+          "https://outlook.live.com/*",
+          "https://outlook.office.com/*",
+          "https://outlook.office365.com/*"
+        ],
+        "permissions": [
+          "activeTab",
+          "alarms",
+          "contextMenus",
+          "storage",
+          "declarativeNetRequest",
+          "scripting"
+        ]
+      },
+      "pixelTemplates": [
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||list-manage.com/track/open.php^"
+          },
+          "id": 1,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||list-manage1.com/track/open.php^"
+          },
+          "id": 2,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||track.getsidekick.com^"
+          },
+          "id": 3,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn01.com^"
+          },
+          "id": 4,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn02.com^"
+          },
+          "id": 5,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn04.com^"
+          },
+          "id": 6,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sigopn05.com^"
+          },
+          "id": 7,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaluno.com^"
+          },
+          "id": 8,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaldos.com^"
+          },
+          "id": 9,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senaltres.com^"
+          },
+          "id": 10,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senalquatro.com^"
+          },
+          "id": 11,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.senalcinco.com^"
+          },
+          "id": 12,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxun.com^"
+          },
+          "id": 13,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxdeux.com^"
+          },
+          "id": 14,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxtrois.com^"
+          },
+          "id": 15,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxquatre.com^"
+          },
+          "id": 16,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxcinq.com^"
+          },
+          "id": 17,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxsix.com^"
+          },
+          "id": 18,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxsept.com^"
+          },
+          "id": 19,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxhuit.com^"
+          },
+          "id": 20,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxneuf.com^"
+          },
+          "id": 21,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signauxdix.com^"
+          },
+          "id": 22,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaleuna.com^"
+          },
+          "id": 23,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaledue.com^"
+          },
+          "id": 24,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signaletre.com^"
+          },
+          "id": 25,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signalequattro.com^"
+          },
+          "id": 26,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.signalecinque.com^"
+          },
+          "id": 27,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk01.email^"
+          },
+          "id": 28,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk02.email^"
+          },
+          "id": 29,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk03.email^"
+          },
+          "id": 30,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk04.email^"
+          },
+          "id": 31,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk05.email^"
+          },
+          "id": 32,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk06.email^"
+          },
+          "id": 33,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk07.email^"
+          },
+          "id": 34,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk08.email^"
+          },
+          "id": 35,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk09.email^"
+          },
+          "id": 36,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk10.email^"
+          },
+          "id": 37,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk11.email^"
+          },
+          "id": 38,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk12.email^"
+          },
+          "id": 39,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.strk13.email^"
+          },
+          "id": 40,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen01.com^"
+          },
+          "id": 41,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen02.com^"
+          },
+          "id": 42,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen03.com^"
+          },
+          "id": 43,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen04.com^"
+          },
+          "id": 44,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen05.com^"
+          },
+          "id": 45,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen06.com^"
+          },
+          "id": 46,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen07.com^"
+          },
+          "id": 47,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen08.com^"
+          },
+          "id": 48,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen09.com^"
+          },
+          "id": 49,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen10.com^"
+          },
+          "id": 50,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen11.com^"
+          },
+          "id": 51,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen12.com^"
+          },
+          "id": 52,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||constantcontact.com/images/p1x1.gif^"
+          },
+          "id": 53,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||rs6.net/on.jsp^"
+          },
+          "id": 54,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.yesware.com/t/"
+          },
+          "id": 55,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mailtrack.io/trace/"
+          },
+          "id": 56,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mandrillapp.com/track/open.php^"
+          },
+          "id": 57,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sendgrid.net/wf/open^"
+          },
+          "id": 58,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||icptrack.com/icp/track.php^"
+          },
+          "id": 59,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||s.bl-1.com^"
+          },
+          "id": 60,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||app.mixmax.com/api/track^"
+          },
+          "id": 61,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||google-analytics.com/collect^"
+          },
+          "id": 62,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mkt4477.com/open/"
+          },
+          "id": 63,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mixpanel.com/track^"
+          },
+          "id": 64,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o^"
+          },
+          "id": 65,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||e.customeriomail.com/e/o/"
+          },
+          "id": 66,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||pstmrk.it/open^"
+          },
+          "id": 67,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sp1-brevo.net/mk/op/"
+          },
+          "id": 68,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sparkpostmail.com/q/"
+          },
+          "id": 69,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mjt.lu/oo/"
+          },
+          "id": 70,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail19.com/t/"
+          },
+          "id": 71,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail19.com/ti/"
+          },
+          "id": 72,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||cmail20.com/t/"
+          },
+          "id": 73,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||crsend.com/stats/"
+          },
+          "id": 74,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||substack.com/o/"
+          },
+          "id": 75,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||substackcdn.com/open?"
+          },
+          "id": 76,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||intercom-mail.com/q/"
+          },
+          "id": 77,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||intercom-mail.com/via/"
+          },
+          "id": 78,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||mailbutler.io/tracking/"
+          },
+          "id": 79,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||getblueshift.com/q/"
+          },
+          "id": 80,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||sendcloud.net/track/"
+          },
+          "id": 81,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||smtp.net/o/"
+          },
+          "id": 82,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||travelperk.com/e/o/"
+          },
+          "id": 83,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||nordvpn.com/q/"
+          },
+          "id": 84,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||webex.com/q/"
+          },
+          "id": 85,
+          "priority": 1
+        },
+        {
+          "action": {
+            "type": "block"
+          },
+          "condition": {
+            "isUrlFilterCaseSensitive": true,
+            "resourceTypes": [
+              "image",
+              "ping"
+            ],
+            "urlFilter": "||t.sidekickopen69.com/e1t/o/5/"
+          },
+          "id": 86,
+          "priority": 1
+        }
+      ],
+      "settings": {
+        "aggressiveness": "balanced",
+        "blockLinkTrackers": true,
+        "blockedSenders": [],
+        "clients": {
+          "gmail": true,
+          "office365": true,
+          "outlook": true,
+          "protonmail": true,
+          "superhuman": true,
+          "yahoo": true
+        },
+        "defaultDateRange": "7d",
+        "locale": "auto",
+        "reduceMotion": false,
+        "shortcuts": {
+          "openPopup": "Alt+M",
+          "openReport": "Alt+Shift+M"
+        },
+        "showInPageIndicator": true,
+        "showLinkWarning": true,
+        "showToasts": true,
+        "telemetryEnabled": false,
+        "theme": "auto",
+        "whitelistedDomains": [],
+        "whitelistedSenders": []
+      },
+      "setupOutboundOrigins": []
+    },
+    "evidenceSha256": "fd61415a818d3d7df050a530e290e5a5ef8fbf10d2486d502d50a7929e72b074",
+    "fixtureSource": {
+      "path": "benchmarks/email-tracker-blockers/lib/webmail-fixtures.mjs",
+      "sha256": "074db405cea22e0f3585938af51764f6d193ca344aeb9ee96535717a62cf11d9"
+    },
+    "qualifiers": [
+      "Release-candidate 1.0.8 package; seven optional webmail origins were granted in the fresh profile through the normal onboarding interaction",
+      "The production onboarding UI requested all client permissions from a Playwright trusted click and persisted all six enabled client keys before any probe",
+      "Runtime DNR ids, direct filters, initiator domains and Gmail-proxy rule coverage were derived from and matched against the exact packaged pixels.json rather than a hard-coded count",
+      "This driver never treats the candidate package as the current public Chrome Web Store version",
+      "Exact zip package SHA-256: 17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+      "Executed extracted tree SHA-256: b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+      "Executed unpacked runtime id: lbjdkccibbgecdncfplnndgpjndcbpkk",
+      "Benign flagging was monitored with the hash-bound selector fingerprint: .mailshade-banner"
+    ],
+    "runner": {
+      "path": "benchmarks/email-tracker-blockers/bin/pixel-quality-runner.mjs",
+      "sha256": "5d01bc8aa5cde8af941051a07b03b31e1e48b930bb412d365c56c007892a44b0"
+    }
+  },
+  "supplementalEvidence": []
+}

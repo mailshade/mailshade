@@ -1,0 +1,781 @@
+{
+  "evidence": {
+    "exactPackageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "exactUnpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "limitation": "Capture covers the configured free-tier surfaces and actions above, not checkout, license activation, opt-in crash reporting, or future paths.",
+    "qualityRunExecutedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "sanitizedRequests": [
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "link:gmail:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:gmail:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/gmail/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "link:gmail:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:gmail:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/gmail/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:gmail:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "link:gmail:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:gmail:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/gmail/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "link:gmail:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:gmail:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/gmail/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:gmail:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "link:gmail:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:gmail:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/gmail/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:gmail:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.live.com",
+        "phase": "link:outlook:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:outlook:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/outlook/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.live.com",
+        "phase": "link:outlook:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:outlook:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/outlook/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:outlook:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.live.com",
+        "phase": "link:outlook:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:outlook:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/outlook/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.live.com",
+        "phase": "link:outlook:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:outlook:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/outlook/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:outlook:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.live.com",
+        "phase": "link:outlook:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:outlook:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/outlook/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://outlook.live.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:outlook:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.office.com",
+        "phase": "link:microsoft365:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.office.com/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:microsoft365:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/microsoft365/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.office.com",
+        "phase": "link:microsoft365:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.office.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:microsoft365:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/microsoft365/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:microsoft365:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.office.com",
+        "phase": "link:microsoft365:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.office.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:microsoft365:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/microsoft365/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.office.com",
+        "phase": "link:microsoft365:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:microsoft365:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/microsoft365/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:microsoft365:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://outlook.office.com",
+        "phase": "link:microsoft365:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:microsoft365:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/microsoft365/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://outlook.office.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:microsoft365:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.superhuman.com",
+        "phase": "link:superhuman:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:superhuman:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/superhuman/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.superhuman.com",
+        "phase": "link:superhuman:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:superhuman:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/superhuman/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:superhuman:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.superhuman.com",
+        "phase": "link:superhuman:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:superhuman:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/superhuman/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.superhuman.com",
+        "phase": "link:superhuman:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:superhuman:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/superhuman/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:superhuman:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.superhuman.com",
+        "phase": "link:superhuman:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:superhuman:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/superhuman/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.superhuman.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:superhuman:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.yahoo.com",
+        "phase": "link:yahoo:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:yahoo:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/yahoo/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.yahoo.com",
+        "phase": "link:yahoo:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:yahoo:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/yahoo/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:yahoo:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.yahoo.com",
+        "phase": "link:yahoo:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:yahoo:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/yahoo/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.yahoo.com",
+        "phase": "link:yahoo:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:yahoo:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/yahoo/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:yahoo:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.yahoo.com",
+        "phase": "link:yahoo:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:yahoo:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/yahoo/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.yahoo.com/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:yahoo:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.proton.me",
+        "phase": "link:protonmail:link-mailchimp-pass-through",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.proton.me/__mailshade_supplemental__/links/link-mailchimp-pass-through"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/link-mailchimp-pass-through",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:protonmail:link-mailchimp-pass-through",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/protonmail/link-mailchimp-pass-through.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.proton.me",
+        "phase": "link:protonmail:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.proton.me/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:protonmail:link-sendgrid-unwrappable",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/protonmail/link-sendgrid-unwrappable.gif"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:protonmail:link-sendgrid-unwrappable",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/safe"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.proton.me",
+        "phase": "link:protonmail:link-postmark-tracking-redirect",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.proton.me/__mailshade_supplemental__/links/link-postmark-tracking-redirect"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/link-postmark-tracking-redirect",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:protonmail:link-postmark-tracking-redirect",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/protonmail/link-postmark-tracking-redirect.gif"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.proton.me",
+        "phase": "link:protonmail:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-direct-link"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:protonmail:control-benign-direct-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/protonmail/control-benign-direct-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-direct-link",
+        "method": "GET",
+        "origin": "https://destination.invalid",
+        "phase": "link:protonmail:control-benign-direct-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://destination.invalid/article"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.proton.me",
+        "phase": "link:protonmail:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-account-link"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://benchmark-control.invalid",
+        "phase": "link:protonmail:control-benign-account-link",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://benchmark-control.invalid/protonmail/control-benign-account-link.gif"
+      },
+      {
+        "frameUrl": "https://mail.proton.me/__mailshade_supplemental__/links/control-benign-account-link",
+        "method": "GET",
+        "origin": "https://accounts.benchmark.invalid",
+        "phase": "link:protonmail:control-benign-account-link",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      },
+      {
+        "frameUrl": "about:blank",
+        "method": "GET",
+        "origin": "https://mail.google.com",
+        "phase": "per-message-ui",
+        "resourceType": "document",
+        "serviceWorker": null,
+        "url": "https://mail.google.com/__mailshade_supplemental__/per-message"
+      },
+      {
+        "frameUrl": "https://mail.google.com/__mailshade_supplemental__/per-message",
+        "method": "GET",
+        "origin": "https://t.sidekickopen69.com",
+        "phase": "per-message-ui",
+        "resourceType": "image",
+        "serviceWorker": null,
+        "url": "https://t.sidekickopen69.com/e1t/o/5/mailshade-supplemental.gif"
+      }
+    ],
+    "supplementalExecutedExtensionId": "abbipnhlpdbhogdebgghenpebjlmdlnn",
+    "surfaces": [
+      "onboarding.html",
+      "options.html",
+      "popup.html",
+      "report.html",
+      "background service worker",
+      "gmail fixture",
+      "outlook fixture",
+      "microsoft365 fixture",
+      "superhuman fixture",
+      "yahoo fixture",
+      "protonmail fixture"
+    ]
+  },
+  "evidenceType": "privacy-network-capture",
+  "facts": {
+    "complete": true,
+    "contentPagesCovered": true,
+    "extensionPagesCovered": true,
+    "outbound": [],
+    "serviceWorkerCovered": true
+  },
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-1.0.8.package-binding.json",
+      "sha256": "2853b0d09ee3cb081b4828b0dcc654be65f54c9f8d95ab820a49959085293c9a"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": true,
+    "sourceEvidence": [],
+    "sourceRevision": "44dc0de97d01a44f1b14287e04260a51c2d84b0b",
+    "unpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "version": "1.0.8"
+  },
+  "runId": "mailshade-1.0.8-2026-08-16-17e9cd76a66a",
+  "schemaVersion": "1.0.0"
+}
+

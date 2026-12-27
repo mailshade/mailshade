@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "로컬 감지 · 예시 데이터"
+  },
+  "screenshot_popup_headline": {
+    "message": "메일 추적기를 확인하세요"
+  },
+  "screenshot_popup_subhead": {
+    "message": "Mailshade 팝업에서 감지된 추적 픽셀과 링크를 확인하세요."
+  },
+  "screenshot_report_eyebrow": {
+    "message": "로컬 보고서 · 예시 데이터"
+  },
+  "screenshot_report_headline": {
+    "message": "메일 추적 현황을 파악하세요"
+  },
+  "screenshot_report_subhead": {
+    "message": "날짜와 발신자로 필터링하세요. Free: 7일, Pro: 보관된 전체 기록."
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "직접 선택"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "사용하는 메일만 활성화하세요"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "메일 서비스를 선택하세요. 선택한 사이트에 대해서만 접근 권한을 요청합니다."
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "받은편지함 보호 · 예시 메일"
+  },
+  "screenshot_inbox_headline": {
+    "message": "메일 속 추적기를 확인하세요"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "메일 목록의 표시와 열린 메시지의 요약으로 확인할 수 있습니다."
+  },
+  "screenshot_link_eyebrow": {
+    "message": "더 안전한 링크 · 예시"
+  },
+  "screenshot_link_headline": {
+    "message": "링크의 이동 경로를 선택하세요"
+  },
+  "screenshot_link_subhead": {
+    "message": "인식된 추적 링크는 이동 전에 직접 연결되는 주소를 표시할 수 있습니다."
+  },
+  "preview_search": {
+    "message": "메일 검색"
+  },
+  "preview_compose": {
+    "message": "편지쓰기"
+  },
+  "preview_inbox": {
+    "message": "받은편지함"
+  },
+  "preview_starred": {
+    "message": "별표편지함"
+  },
+  "preview_snoozed": {
+    "message": "다시 알림"
+  },
+  "preview_sent": {
+    "message": "보낸편지함"
+  },
+  "preview_drafts": {
+    "message": "임시보관함"
+  },
+  "preview_primary": {
+    "message": "기본"
+  },
+  "preview_subject": {
+    "message": "개인정보 보호 가이드"
+  },
+  "preview_sample": {
+    "message": "예시 메일"
+  },
+  "preview_cta": {
+    "message": "가이드 열기"
+  },
+  "preview_hello": {
+    "message": "안녕하세요!"
+  },
+  "preview_body": {
+    "message": "요청하신 개인정보 보호 가이드입니다. 아래 링크를 열어 읽어 보세요."
+  },
+  "storeDesc": {
+    "message": "Proton Mail, Gmail, Outlook, Yahoo Mail 중에서 보호할 웹메일을 선택하세요. Mailshade는 알려진 추적 픽셀로 향하는 요청을 차단하고 추적으로 의심되는 픽셀을 표시합니다. 감지 결과는 기기에 저장된 보고서에서 확인할 수 있습니다. 메일 서비스가 자체 프록시로 이미지를 불러올 때는 브라우저에서 감지한 항목만 보고할 수 있습니다.\n\n주요 기능\n\n- Chrome Manifest V3 규칙으로 검토된 알려진 추적 픽셀 엔드포인트 목록과 일치하는 요청을 차단합니다.\n- 선택적으로 Mailshade Shield를 켜면 확장 프로그램에 포함되어 버전이 고정된 알려진 광고 서버 도메인 목록으로 향하는 네트워크 요청을 활성화된 웹메일 출처 안에서만 차단합니다.\n- 알 수 없는 픽셀은 기본적으로 감지만 합니다. 별도로 동의하면 직접 전달된 아주 작거나 숨겨진 의심 이미지 중 신뢰도가 가장 높은 항목만 무력화할 수 있습니다.\n- 열린 메시지에서 감지된 픽셀과 인식된 추적 링크를 확인합니다.\n- 날짜, 발신자 도메인, 메일 클라이언트, 전달 방식, 의심 픽셀이 감지만 되었는지 메시지 안에서 무력화되었는지에 따라 활동을 확인합니다.\n- 인식된 추적 리디렉션을 열기 전에 경고하고 실제 목적지를 안전하게 디코딩할 수 있으면 직접 엽니다.\n- 감지 민감도 조정, 선택한 도메인 허용, 기록 삭제, Mailshade 소유 데이터의 JSON 내보내기를 지원합니다.\n- 웹메일 서비스가 안정적인 메시지 ID를 제공하면 해당 받은편지함 행에 표시합니다.\n- 10개 인터페이스 언어에서 밝게, 어둡게 또는 자동 테마를 선택할 수 있습니다.\n\n호환성 및 권한\n\n실제로 사용하는 받은편지함만 활성화하세요. 지원되는 각 서비스는 개별적으로 활성화됩니다. Mailshade는 <all_urls> 접근을 요청하지 않으며, 사용자가 특정 웹메일 사이트에 대한 접근을 허용하기 전에는 받은편지함을 검사하지 않습니다.\n\nMailshade Shield는 기본적으로 꺼져 있고 이메일 추적 보호와 독립적으로 작동합니다. 확장 프로그램에 포함된 규칙만 사용하며 실행 중 원격 필터 목록을 다운로드하지 않습니다. Shield는 일치하는 네트워크 요청을 차단하지만 페이지의 외형을 정리하지는 않습니다. 따라서 메일 서비스가 자체 제공하는 광고 행이나 빈 자리 표시자가 계속 보일 수 있습니다.\n\n알 수 없는 픽셀은 기본적으로 감지만 합니다. 별도의 무력화 옵션은 직접 전달된 아주 작거나 숨겨진 이미지 중 의심 신호가 가장 강한 항목에만 적용됩니다. 웹메일 제공자의 프록시를 통해 전달된 이미지는 감지만 합니다. DOM 동작은 이미지 요청이 시작된 뒤 실행될 수 있으므로, 이미지가 무력화되었다는 사실만으로 첫 네트워크 요청이 방지되었다고 볼 수 없습니다.\n\n최신 호환 목록: https://mailshade.org/platform/\n\n개인정보 보호 중심 설계\n\n감지 기록은 로컬 IndexedDB에 저장되며 Mailshade로 전송되지 않습니다. 메시지 본문은 저장하지 않습니다. 추적기를 감지하고 연결하기 위해 확장 프로그램은 발신자 메타데이터, 웹메일 서비스가 제공하는 불투명한 메시지 또는 대화 ID, 관련 이미지 및 링크 주소를 처리합니다. 브라우저 동기화가 켜져 있으면 Chrome Sync가 환경설정을 동기화할 수 있습니다. 유료 활성화와 선택적 충돌 보고는 사용자가 시작하는 별도 기능이며 개인정보 처리방침에 설명되어 있습니다.\n\nFREE 및 PRO\n\n새 설치에는 카드 없이 사용할 수 있는 14일 Pro 체험이 포함됩니다.\n\n- Free에는 핵심 픽셀 보호, 웹메일 안에서만 작동하는 선택적 Shield 광고 차단, 알 수 없는 픽셀 제어, 최근 7일 보고서, 메시지 표시, 로컬 디코딩이 포함된 추적 링크 경고, 추적 도메인 허용 규칙이 포함됩니다.\n- Pro에는 보관된 전체 기록, 상위 30개 발신자 도메인, 필터링 가능한 CSV 내보내기, 발신자별 음소거 및 엄격 검사 제어가 추가됩니다.\n\n첫 1,000명의 후원자를 위한 $19 Founders Lifetime, $59 Lifetime, $29 Annual 또는 $3.99 Monthly 중에서 선택할 수 있습니다. 모든 유료 옵션은 동일한 Pro 기능을 제공합니다. 결제는 Lemon Squeezy가 Merchant of Record로 처리하며 각 플랜에는 30일 환불이 포함됩니다.\n\nMailshade는 AGPL-3.0-or-later 오픈 소스입니다.\n\n- 웹사이트: https://mailshade.org\n- 개인정보 처리방침: https://mailshade.org/privacy/\n- 이용약관: https://mailshade.org/terms/\n- 환불 정책: https://mailshade.org/refund/\n- 소스: https://mailshade.org/source/\n- 지원: support@mailshade.org",
+    "description": "Chrome 웹 스토어 상세 설명"
+  }
+}

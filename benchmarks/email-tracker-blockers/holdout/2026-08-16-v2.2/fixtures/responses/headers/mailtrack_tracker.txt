@@ -1,0 +1,4 @@
+HTTP/2 200
+date: Sun, 16 Aug 2026 22:01:05 GMT
+content-type: image/png
+

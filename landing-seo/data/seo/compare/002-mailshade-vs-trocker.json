@@ -1,0 +1,125 @@
+{
+  "slug": "mailshade-vs-trocker",
+  "vsName": "Trocker",
+  "vsTagline": "Two multi-webmail blockers with auditable source",
+  "title": "Mailshade and Trocker: sourced comparison",
+  "description": "Compare Mailshade 1.1.0 with Trocker 3.4.1 using their official listings and source. Coverage and features are sourced; benchmark results are pending.",
+  "h1": "Mailshade and Trocker compared",
+  "lead": "Trocker is a direct multi-webmail competitor and should not be described as a basic three-client blocker. Its current Chrome Web Store listing says it blocks known trackers in all webmails, adds enhanced visual and heuristic handling in Gmail, Yahoo Mail and Outlook.com, attempts to bypass tracked links, and publishes its source under Apache-2.0. The same listing documents a Manifest V3 limitation involving unknown trackers and webmail image proxies, while Outlook may be limited to known tracking services. Mailshade 1.1.0 declares six opt-in webmail integrations, reviewed endpoint declarativeNetRequest blocking, local tracker detection history and supported tracking-link warnings. Mailshade requests access per enabled inbox; Trocker's manifest declares broad host access for universal known-tracker blocking. These differences are supported by primary sources. Blocking recall, benign-content precision and the usable-result assessment remain pending until both pinned versions complete the same run.",
+  "body": "<h2>What Trocker documents</h2><p>Trocker's current listing describes known-tracker blocking across webmail pages and enhanced behavior in Gmail, Yahoo Mail and Outlook.com. It exposes detected trackers, uses heuristics in supported webmails, attempts to bypass tracked links, supports custom tracker lists and publishes source under Apache-2.0.</p><h2>What Mailshade documents</h2><p>Mailshade uses opt-in host permissions for six named webmail integrations, reviewed endpoint DNR rules, local sender-level detection history and a direct-or-original choice for recognized tracking redirects. Mailshade also makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version.</p><h2>Meaningful design differences</h2><ul><li><strong>Host scope:</strong> Mailshade is opt-in per supported inbox; Trocker uses broader host access to apply its known tracker list widely.</li><li><strong>Enhanced clients:</strong> Trocker names Gmail, Yahoo and Outlook.com for its richest UI and heuristics. Mailshade names six dedicated adapters.</li><li><strong>Reporting:</strong> Trocker reports live blocked or exposed statistics; Mailshade adds local per-sender history.</li><li><strong>Unknown trackers:</strong> both products face Manifest V3 constraints, so a controlled network test is needed.</li></ul><h2>No winner yet</h2><p>Feature lists do not settle blocking recall or false positives. The comparison remains pending until the shared fixtures are run in isolated profiles and the raw observations are published.</p>",
+  "faq": [
+    {
+      "q": "Does Trocker work outside Gmail, Outlook and Yahoo?",
+      "a": "Its official listing says known trackers are blocked in all webmails, while enhanced visual and heuristic capabilities are available in Gmail, Yahoo and Outlook.com. That is broader than the earlier wording on this site."
+    },
+    {
+      "q": "Is Trocker open source?",
+      "a": "Yes. Trocker's official repository is licensed under Apache-2.0. Mailshade makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version."
+    },
+    {
+      "q": "Does Trocker handle tracking links?",
+      "a": "Its official listing says it tries to bypass tracked links and otherwise warns the user. Mailshade also documents a direct-or-original choice for supported tracking redirects."
+    },
+    {
+      "q": "Which blocker handles unknown trackers better?",
+      "a": "That remains pending. Trocker documents different Manifest V3 behavior by webmail, and Mailshade combines reviewed endpoint blocking with DOM detection. Only the shared network corpus can support a comparison."
+    },
+    {
+      "q": "Why are host permissions part of the comparison?",
+      "a": "They reflect a real design trade-off. Broad access can apply known rules widely, while opt-in per-client access limits scope. Permission design does not by itself determine blocking efficacy."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "864ded5ce51be668093a65c492ec176c6308d2836f508bace41432026b9cb6e8",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Trocker",
+        "version": "3.4.1",
+        "sourceUrl": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "Official sources establish current versions and design claims; blocking recall, false positives and an overall result remain pending a shared reproducible run."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Trocker Chrome Web Store listing",
+        "publisher": "Trocker",
+        "url": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Trocker source repository",
+        "publisher": "Trocker",
+        "url": "https://github.com/trockerapp/trocker",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Trocker 3.4.1 claims known-tracker blocking across webmails and enhanced handling in Gmail, Yahoo and Outlook.com.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+        ]
+      },
+      {
+        "claim": "Trocker publishes its source under Apache-2.0. Mailshade makes AGPL-3.0-or-later source archives and checksums available; each archive must be matched to the exact tested package version.",
+        "status": "verified",
+        "sourceUrls": ["https://github.com/trockerapp/trocker", "https://mailshade.org/source/"]
+      },
+      {
+        "claim": "Relative protection efficacy, benign-content breakage and usable coverage remain unmeasured on the shared corpus.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-superhuman",
+      "title": "Email tracker blocker for Superhuman",
+      "kind": "platform"
+    },
+    {
+      "slug": "best-email-tracker-blocker",
+      "title": "Evidence-led blocker overview",
+      "kind": "compare"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+Mailshade tracker-rule data — third-party notices
+
+Trocker
+Copyright (c) the Trocker contributors.
+Portions of the tracker host/path catalog are adapted from Trocker 3.4.1 at
+commit c68d9f56f22155aaf4bf5b3114f8f23aca50d994.
+Source: https://github.com/trockerapp/trocker
+License: Apache License 2.0
+License text: TROCKER-APACHE-2.0.txt
+
+EasyList / EasyPrivacy
+Portions of the literal email-tracker path catalog are adapted from
+easyprivacy_general_emailtrackers.txt at commit
+02ddf9f47b8df5873ad3680d7f7fa5bd71f95446.
+Source: https://github.com/easylist/easylist
+License option used for the adapted filter data: Creative Commons
+Attribution-ShareAlike 3.0 Unported
+License text: https://creativecommons.org/licenses/by-sa/3.0/legalcode
+Changes: converted source filter syntax into Chrome DNR literal domain/path
+rules, removed dead/broad/sender-specific entries, and added synthetic local
+quality probes and vendor labels.
+
+All fixture URLs use synthetic opaque tokens. Mailshade does not intentionally
+send benchmark probes to the third-party hosts named in the catalog.
+
+Peter Lowe's ad server list
+Mailshade Shield includes a transformed, tracker-excluded (`notrackers=1`)
+snapshot of Peter Lowe's manually reviewed ad-server domain list.
+Source: https://pgl.yoyo.org/adservers/
+Inclusion and reuse policy: https://pgl.yoyo.org/adservers/policy.php
+Changes: sorted and pinned the domain set, excluded tracker-labelled entries,
+and converted each domain into network-only Chrome DNR rules scoped to an
+explicitly enabled webmail initiator. Main-frame navigation is not blocked.

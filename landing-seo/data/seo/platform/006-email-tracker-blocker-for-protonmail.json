@@ -1,0 +1,37 @@
+{
+  "slug": "email-tracker-blocker-for-protonmail",
+  "clientName": "ProtonMail",
+  "clientTagline": "Opt-in ProtonMail coverage and local reporting",
+  "title": "Email tracker blocker for ProtonMail web client",
+  "description": "Mailshade cancels opted-in ProtonMail browser requests matching reviewed tracker-pixel endpoints and publishes AGPL-3.0-or-later source.",
+  "h1": "Email tracker blocker for ProtonMail",
+  "lead": "After you opt into the ProtonMail web client, Mailshade uses Chrome's declarativeNetRequest to cancel browser requests that match its reviewed tracker-pixel endpoint catalog. A local DOM scan detects pixels and supported tracking-link patterns; recognized links offer a direct-or-original choice. Detected tracker occurrences are recorded in local IndexedDB and charted per sender. Core inbox history is not transmitted to Mailshade servers, and Mailshade source code is published under AGPL-3.0-or-later at mailshade.org/source/. This page describes that browser-side scope.",
+  "body": "<h2>ProtonMail image handling</h2><p>ProtonMail may proxy remote images to reduce direct exposure. Mailshade separately evaluates receiver-side browser requests against its reviewed tracker-pixel endpoint catalog.</p><h2>What Mailshade does in ProtonMail</h2><ul><li>After opt-in, cancels browser requests matching reviewed tracker-pixel endpoints via DNR.</li><li>Detects supported tracking-link patterns locally and lets you choose direct or original.</li><li>Shows a red-eye overlay naming the detected tracker endpoint.</li><li>Records detected tracker occurrences in a per-sender IndexedDB dashboard.</li></ul><h2>A privacy-first pairing</h2><p>Mailshade keeps core inbox history in local IndexedDB with tracker URLs reduced to origins and does not transmit that history to Mailshade servers. Settings can use Chrome Sync; paid actions contact Mailshade auth/Polar, and optional privacy-filtered Hawk crash reports are off by default. Mailshade source code is published under AGPL-3.0-or-later at mailshade.org/source/.</p><h2>Evidence and limits</h2><p>Mailshade ships an opt-in ProtonMail integration. Comparative claims about other products belong to the dated benchmark, which distinguishes documented scope from behavior exercised in the tested client.</p>",
+  "faq": [
+    {
+      "q": "How does Mailshade complement ProtonMail's image handling?",
+      "a": "ProtonMail may proxy remote images to reduce direct exposure. Mailshade separately uses DNR to cancel opted-in browser requests that match its reviewed tracker-pixel endpoint catalog."
+    },
+    {
+      "q": "How is Mailshade's ProtonMail coverage scoped?",
+      "a": "Mailshade ships an opt-in integration for the ProtonMail web client and evaluates browser requests against reviewed tracker-pixel endpoints. Dated comparative behavior is reported by the benchmark."
+    },
+    {
+      "q": "Does Mailshade fit ProtonMail's privacy model?",
+      "a": "Core inbox history stays in local IndexedDB and is not sent to Mailshade servers. Mailshade source code is published under AGPL-3.0-or-later at mailshade.org/source/. Settings can use Chrome Sync and optional external paths are documented."
+    },
+    {
+      "q": "Is my ProtonMail data sent anywhere by Mailshade?",
+      "a": "Core inbox history is not sent to Mailshade servers. Settings can use Chrome Sync; paid actions contact Mailshade auth/Polar, and optional privacy-filtered Hawk crash reports are off by default. These paths are visible in Mailshade's published AGPL-3.0-or-later source."
+    },
+    {
+      "q": "How much does the ProtonMail tracker blocker cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime."
+    }
+  ],
+  "relatedLinks": [
+    { "slug": "email-tracker-blocker-open-source", "title": "Open-source email tracker blocker", "kind": "compare" },
+    { "slug": "how-to-block-email-tracking", "title": "How to block email tracking", "kind": "guide" },
+    { "slug": "how-to-audit-an-email-tracker-blocker", "title": "How to audit an email tracker blocker", "kind": "guide" }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "mailshade-vs-ugly-email",
+  "vsName": "Ugly Email",
+  "vsTagline": "Two open-source blockers with different webmail scope",
+  "title": "Mailshade and Ugly Email: sourced comparison",
+  "description": "Compare Mailshade 1.1.0 with Ugly Email 4.1.2 using official sources. Both block tracking pixels; shared-corpus test results remain pending.",
+  "h1": "Mailshade and Ugly Email compared",
+  "lead": "Mailshade and Ugly Email both describe blocking, not merely warning about, email tracking pixels. Ugly Email's official site describes a Gmail extension that labels tracked messages with an eye, blocks the pixel and keeps its data in local IndexedDB; its public repository provides auditable source. Mailshade 1.1.0 declares opt-in integrations for Gmail, Outlook, Office 365, Superhuman, Yahoo Mail and Proton Mail, uses Chrome declarativeNetRequest rules for reviewed tracker endpoints, and records detected events locally for sender-level reporting. Those are documented product facts, not a head-to-head performance result. The shared benchmark has not yet completed, so this page leaves blocking recall and false-positive rates unreported. The useful current distinction is scope: Ugly Email is designed for Gmail, while Mailshade targets several webmail surfaces. Users should also consider the tested evidence once raw results are available.",
+  "body": "<h2>What the primary sources establish</h2><p>Ugly Email's own FAQ says it scans Gmail, marks tracked messages, blocks the tracking pixel and stores its data locally. Mailshade's official listing documents reviewed endpoint blocking, opt-in webmail permissions and local reporting. Mailshade also makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version before treating it as package evidence. Both projects publish source code.</p><h2>What is different before testing</h2><p>Ugly Email is a focused Gmail product. Mailshade declares six opt-in webmail integrations and adds a local sender-level report plus warnings for supported tracking-link patterns. A wider declared scope is useful for people who use several inboxes, but it is not proof that every client or tracker passes the shared corpus.</p><h2>What remains unresolved</h2><p>No shared run has yet compared these pinned versions on the same Chrome build, fixtures and settings. Blocking efficacy, detection recall, link behavior and false positives therefore remain pending. This page will only adopt a comparative performance conclusion when the test date and raw results are linked above.</p><h2>How to choose today</h2><p>Ugly Email is the narrower option for someone who wants an open-source Gmail-focused blocker. Mailshade is the broader option for someone who wants opt-in support across multiple webmail services and local per-sender history. Treat both descriptions as product scope, not a benchmark ranking.</p>",
+  "faq": [
+    {
+      "q": "Does Ugly Email block tracking pixels?",
+      "a": "Yes. Ugly Email's official FAQ says tracked messages receive an eye icon and the tracking pixel is blocked. Earlier wording on this page that described it as warning-only was incorrect."
+    },
+    {
+      "q": "Which webmail services do the products target?",
+      "a": "Ugly Email's official site describes a Gmail extension. Mailshade declares opt-in integrations for Gmail, Outlook, Office 365, Superhuman, Yahoo Mail and Proton Mail. Tested coverage is still pending."
+    },
+    {
+      "q": "Are both products open source?",
+      "a": "Yes. Ugly Email links its public repository and MIT license. Mailshade makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version."
+    },
+    {
+      "q": "Which product blocks more trackers?",
+      "a": "There is no result yet under the shared method. The page will not answer that question until both pinned versions are run on the same corpus and raw results are public."
+    },
+    {
+      "q": "Why does this page show a pending result?",
+      "a": "Official pages can verify versions and advertised behavior, but they do not replace a controlled comparative test. Pending prevents those claims from being presented as measured performance."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "f5952cab3260fd208f620c62875868f37a4cdcb857093ab83128e653c07c77ae",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Ugly Email",
+        "version": "4.1.2",
+        "note": "Version recorded from the official source repository.",
+        "sourceUrl": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "Versions and publisher-stated features are sourced, but no shared-corpus performance result or winner is claimed until the raw benchmark is published."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Ugly Email official FAQ",
+        "publisher": "OneClick Lab",
+        "url": "https://uglyemail.com/",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Ugly Email package version",
+        "publisher": "OneClick Lab",
+        "url": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Ugly Email's publisher says the Gmail extension blocks detected tracking pixels and stores its data locally.",
+        "status": "verified",
+        "sourceUrls": ["https://uglyemail.com/"]
+      },
+      {
+        "claim": "The versions recorded for this comparison are Mailshade 1.1.0 and Ugly Email 4.1.2.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+          "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json"
+        ]
+      },
+      {
+        "claim": "Mailshade makes AGPL-3.0-or-later source archives and checksums available; an archive must be matched to the exact tested package version before it is package evidence.",
+        "status": "verified",
+        "sourceUrls": ["https://mailshade.org/source/"]
+      },
+      {
+        "claim": "Relative blocking efficacy and false-positive rates on the shared corpus remain unmeasured.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-gmail",
+      "title": "Email tracker blocker for Gmail",
+      "kind": "platform"
+    }
+  ]
+}

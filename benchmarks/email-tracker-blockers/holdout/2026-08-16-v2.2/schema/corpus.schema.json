@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mailshade.email-tracker-holdout.v2.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "corpus_id", "retrieval_date", "retrieval_date_basis", "research_timezone", "matrix", "excluded_families", "families", "clients", "setup_origins"],
+  "properties": {
+    "schema_version": {"const": "mailshade.email-tracker-holdout.v2.2"},
+    "corpus_id": {"type": "string", "minLength": 1},
+    "retrieval_date": {"type": "string", "format": "date"},
+    "retrieval_date_basis": {"const": "local research snapshot date"},
+    "research_timezone": {"const": "America/Montevideo"},
+    "matrix": {
+      "type": "object", "additionalProperties": false,
+      "required": ["family_macro_weighting", "class_weights_within_family", "expected_family_count", "expected_client_count", "expected_setup_origin_count", "expected_scored_rows"],
+      "properties": {
+        "family_macro_weighting": {"const": true},
+        "class_weights_within_family": {
+          "type": "object", "additionalProperties": false, "required": ["tracker_recall", "benign_specificity"],
+          "properties": {"tracker_recall": {"const": 0.5}, "benign_specificity": {"const": 0.5}}
+        },
+        "expected_family_count": {"const": 4}, "expected_client_count": {"const": 6}, "expected_setup_origin_count": {"const": 7}, "expected_scored_rows": {"const": 48}
+      }
+    },
+    "excluded_families": {"type": "array", "minItems": 14, "maxItems": 14, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "families": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"$ref": "#/$defs/family"}},
+    "clients": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"$ref": "#/$defs/client"}},
+    "setup_origins": {"type": "array", "minItems": 7, "maxItems": 7, "items": {"$ref": "#/$defs/setup_origin"}}
+  },
+  "$defs": {
+    "html": {
+      "type": "object", "additionalProperties": false, "required": ["width", "height", "style"],
+      "properties": {"width": {"type": "integer", "minimum": 0}, "height": {"type": "integer", "minimum": 0}, "style": {"type": "string"}}
+    },
+    "tracker": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "stable_host", "stable_path_prefix", "response_id", "expected", "html"],
+      "properties": {
+        "url": {"type": "string", "pattern": "^https://"}, "stable_host": {"type": "string", "minLength": 1}, "stable_path_prefix": {"type": "string", "pattern": "^/"},
+        "response_id": {"type": "string", "minLength": 1}, "expected": {"const": "block"}, "html": {"$ref": "#/$defs/html"}
+      }
+    },
+    "benign": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "response_id", "expected", "html"],
+      "properties": {"url": {"type": "string", "pattern": "^https://"}, "response_id": {"type": "string", "minLength": 1}, "expected": {"const": "allow"}, "html": {"$ref": "#/$defs/html"}}
+    },
+    "family": {
+      "type": "object", "additionalProperties": false, "required": ["id", "vendor", "macro_weight", "tracker", "benign"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "vendor": {"type": "string", "minLength": 1}, "macro_weight": {"const": 0.25}, "tracker": {"$ref": "#/$defs/tracker"}, "benign": {"$ref": "#/$defs/benign"}}
+    },
+    "container": {
+      "type": "object", "additionalProperties": false, "required": ["tag", "class", "attributes"],
+      "properties": {"tag": {"type": "string", "minLength": 1}, "class": {"type": "string"}, "attributes": {"type": "object", "additionalProperties": {"type": "string"}}}
+    },
+    "client": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "label", "weight_within_family_class", "origin", "navigation_url", "container"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1}, "label": {"type": "string", "minLength": 1}, "weight_within_family_class": {"const": 0.16666666666666666},
+        "origin": {"type": "string", "pattern": "^https://"}, "navigation_url": {"type": "string", "pattern": "^https://"}, "container": {"$ref": "#/$defs/container"}
+      }
+    },
+    "setup_origin": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "scored_client_id", "role", "origin"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "scored_client_id": {"type": "string", "minLength": 1},
+        "role": {"enum": ["primary", "companion"]},
+        "origin": {"type": "string", "pattern": "^https://"}
+      }
+    }
+  }
+}

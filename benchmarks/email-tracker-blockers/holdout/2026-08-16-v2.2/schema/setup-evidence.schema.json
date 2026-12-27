@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mailshade.setup-evidence.v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "nonce", "candidate_package_sha256", "candidate_extension_tree_sha256", "setup_driver_sha256", "runtime", "permissions", "permissions_sha256", "settings", "settings_sha256", "readiness_artifact_base64", "readiness_artifact_sha256", "calibration"],
+  "properties": {
+    "schema_version": {"const": "mailshade.setup-evidence.v2"},
+    "status": {"const": "ready"},
+    "nonce": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "candidate_package_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "candidate_extension_tree_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "setup_driver_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "runtime": {
+      "type": "object", "additionalProperties": false,
+      "required": ["extension_id", "extension_version", "manifest_version"],
+      "properties": {
+        "extension_id": {"type": "string", "pattern": "^[a-p]{32}$"},
+        "extension_version": {"type": "string", "minLength": 1},
+        "manifest_version": {"enum": [2, 3]}
+      }
+    },
+    "permissions": {"type": "object"},
+    "permissions_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "settings": {"type": "object", "maxProperties": 256, "$comment": "The runtime validator additionally caps canonical JSON at 131072 bytes and applies recursive depth/key/value and sensitive-key guards."},
+    "settings_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "readiness_artifact_base64": {"type": "string", "minLength": 4},
+    "readiness_artifact_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "calibration": {
+      "type": "object", "additionalProperties": false,
+      "required": ["client_id", "image_url"],
+      "properties": {
+        "client_id": {"type": "string"},
+        "image_url": {"type": "string", "maxLength": 2048, "pattern": "^https://", "$comment": "The runtime validator requires canonical default-port HTTPS, no credentials/query/fragment, a conservative ASCII pathname no longer than 256 bytes, and setup-NONCEPREFIX in a hostname label or path segment."}
+      }
+    }
+  }
+}

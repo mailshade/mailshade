@@ -1,0 +1,17 @@
+[
+  {
+    "domain": "list-manage.com",
+    "vendor": "Mailchimp",
+    "category": "marketing"
+  },
+  {
+    "domain": "hubspot.com",
+    "vendor": "HubSpot",
+    "category": "crm"
+  },
+  {
+    "domain": "sendgrid.net",
+    "vendor": "SendGrid",
+    "category": "marketing"
+  }
+]

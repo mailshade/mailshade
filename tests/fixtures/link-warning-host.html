@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — link-warning e2e fixture</title>
+    <style>
+      body {
+        font:
+          14px / 1.4 system-ui,
+          sans-serif;
+        margin: 40px auto;
+        max-width: 640px;
+        padding: 0 16px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      tr.zA {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      tr.zA td {
+        padding: 12px 0;
+      }
+      a {
+        color: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Inbox (fixture)</h1>
+
+    <!--
+      Gmail row class `tr.zA` is what gmailAdapter.findEmailRows() looks for.
+      We embed it so the content-gmail bundle's polling tick doesn't crash on
+      an empty selector. The link-warning interceptor is document-level
+      (capture-phase click on `document`) so the click is what actually
+      drives this spec — the row is dressing.
+    -->
+    <table>
+      <tbody>
+        <tr class="zA" id="row-mailchimp">
+          <td>
+            <p>Mailchimp newsletter — September edition</p>
+            <p>
+              <!--
+                Mailchimp `list-manage.com` is the canonical pass-through tracker
+                pattern (linkUnwrapper.ts §1): no URL is encoded in the params,
+                so `real === original`. `page.route(...)` fulfils the navigation
+                synthetically, which makes the post-click URL deterministic
+                without ever leaving the browser.
+              -->
+              <a
+                id="mailchimp-tracker"
+                href="https://example.us2.list-manage.com/track/click?u=foo&id=bar"
+              >
+                Click me
+              </a>
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

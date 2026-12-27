@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — license activation flow note</title>
+  </head>
+  <body>
+    <h1>license-activation fixture</h1>
+    <p>
+      The license-key-activation e2e spec drives the real
+      <code>chrome-extension://&lt;id&gt;/options.html#upgrade</code> surface, so
+      no html host page is actually required for the in-page flow.
+    </p>
+    <p>
+      This file is shipped because the per-spec allowed_paths inventory in
+      <code>.lead/tasks/phase1-w4-t3.json</code> lists it, and keeping the
+      fixture as a documented placeholder avoids a follow-up "create empty
+      file" task. The spec stubs the SW
+      <code>chrome.runtime.sendMessage(&#x7b;type:'license:activate'&#x7d;)</code>
+      handler via <code>addInitScript</code> (see
+      <code>docs/e2e-license-key-activation.md</code>) and asserts on
+      <code>chrome.storage.local.&apos;mailshade.license&apos;</code> + the
+      Senders section transitioning from read-only to editable.
+    </p>
+  </body>
+</html>

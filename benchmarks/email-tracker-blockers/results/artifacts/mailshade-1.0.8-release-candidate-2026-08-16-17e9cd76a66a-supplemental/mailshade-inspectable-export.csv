@@ -1,0 +1,32 @@
+time,sender_name,sender_email,tracker_domain,tracker_vendor,type,client,evidence_kind,confidence,outcome
+2026-08-16T21:18:22.067Z,Benchmark sender,sender@example.invalid,t.sidekickopen69.com,HubSpot Sales,pixel,gmail,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:18:18.536Z,,sender@example.invalid,click.pstmrk.it,Postmark,link,protonmail,known-link-redirect,confirmed,detected
+2026-08-16T21:18:17.238Z,Benchmark Sender 0,sender0@benchmark.example,tracker.benchmark.invalid,Benchmark 0,link,gmail,known-link-redirect,confirmed,detected
+2026-08-16T21:18:17.175Z,,sender@example.invalid,u123.sendgrid.net,SendGrid,link,protonmail,known-link-redirect,confirmed,detected
+2026-08-16T21:18:16.307Z,,sender@example.invalid,bench.list-manage.com,Mailchimp,link,protonmail,known-link-redirect,confirmed,detected
+2026-08-16T21:18:12.766Z,,,click.pstmrk.it,Postmark,link,yahoo,known-link-redirect,confirmed,detected
+2026-08-16T21:18:11.381Z,,,u123.sendgrid.net,SendGrid,link,yahoo,known-link-redirect,confirmed,detected
+2026-08-16T21:18:10.495Z,,,bench.list-manage.com,Mailchimp,link,yahoo,known-link-redirect,confirmed,detected
+2026-08-16T21:18:06.868Z,,,click.pstmrk.it,Postmark,link,superhuman,known-link-redirect,confirmed,detected
+2026-08-16T21:18:05.480Z,,,u123.sendgrid.net,SendGrid,link,superhuman,known-link-redirect,confirmed,detected
+2026-08-16T21:18:04.577Z,,,bench.list-manage.com,Mailchimp,link,superhuman,known-link-redirect,confirmed,detected
+2026-08-16T21:18:01.042Z,,,click.pstmrk.it,Postmark,link,office365,known-link-redirect,confirmed,detected
+2026-08-16T21:17:59.640Z,,,u123.sendgrid.net,SendGrid,link,office365,known-link-redirect,confirmed,detected
+2026-08-16T21:17:58.725Z,,,bench.list-manage.com,Mailchimp,link,office365,known-link-redirect,confirmed,detected
+2026-08-16T21:17:55.191Z,,,click.pstmrk.it,Postmark,link,outlook,known-link-redirect,confirmed,detected
+2026-08-16T21:17:53.816Z,,,u123.sendgrid.net,SendGrid,link,outlook,known-link-redirect,confirmed,detected
+2026-08-16T21:17:52.930Z,,,bench.list-manage.com,Mailchimp,link,outlook,known-link-redirect,confirmed,detected
+2026-08-16T21:17:49.382Z,Benchmark sender,sender@example.invalid,click.pstmrk.it,Postmark,link,gmail,known-link-redirect,confirmed,detected
+2026-08-16T21:17:48.000Z,Benchmark sender,sender@example.invalid,u123.sendgrid.net,SendGrid,link,gmail,known-link-redirect,confirmed,detected
+2026-08-16T21:17:47.238Z,Benchmark Sender 1,sender1@benchmark.example,tracker.benchmark.invalid,Benchmark 1,pixel,outlook,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:17:47.122Z,Benchmark sender,sender@example.invalid,bench.list-manage.com,Mailchimp,link,gmail,known-link-redirect,confirmed,detected
+2026-08-16T21:17:17.238Z,Benchmark Sender 2,sender2@benchmark.example,tracker.benchmark.invalid,Benchmark 2,pixel,gmail,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:16:47.238Z,Benchmark Sender 0,sender0@benchmark.example,tracker.benchmark.invalid,Benchmark 0,link,outlook,known-link-redirect,confirmed,detected
+2026-08-16T21:16:17.238Z,Benchmark Sender 1,sender1@benchmark.example,tracker.benchmark.invalid,Benchmark 1,pixel,gmail,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:15:47.238Z,Benchmark Sender 2,sender2@benchmark.example,tracker.benchmark.invalid,Benchmark 2,pixel,outlook,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:15:17.238Z,Benchmark Sender 0,sender0@benchmark.example,tracker.benchmark.invalid,Benchmark 0,link,gmail,known-link-redirect,confirmed,detected
+2026-08-16T21:14:47.238Z,Benchmark Sender 1,sender1@benchmark.example,tracker.benchmark.invalid,Benchmark 1,pixel,outlook,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:14:17.238Z,Benchmark Sender 2,sender2@benchmark.example,tracker.benchmark.invalid,Benchmark 2,pixel,gmail,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:13:47.238Z,Benchmark Sender 0,sender0@benchmark.example,tracker.benchmark.invalid,Benchmark 0,link,outlook,known-link-redirect,confirmed,detected
+2026-08-16T21:13:17.238Z,Benchmark Sender 1,sender1@benchmark.example,tracker.benchmark.invalid,Benchmark 1,pixel,gmail,known-pixel-endpoint,confirmed,detected
+2026-08-16T21:12:47.238Z,Benchmark Sender 2,sender2@benchmark.example,tracker.benchmark.invalid,Benchmark 2,pixel,outlook,known-pixel-endpoint,confirmed,detected

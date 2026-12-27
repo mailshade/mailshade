@@ -1,0 +1,35 @@
+{
+  "claimBasis": {
+    "blocking": "Official listing states that known tracking-pixel requests are blocked at the network layer.",
+    "clients": "Official listing names Gmail, Outlook consumer and Office 365 web, Superhuman, Yahoo Mail, and Proton Mail."
+  },
+  "currentPublicVersion": "1.0.6",
+  "evidenceType": "public-listing",
+  "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+  "limitation": "The exact tested 1.0.8 ZIP is a release candidate; the current public package was 1.0.6.",
+  "namedWebmailClients": [
+    "gmail",
+    "outlook",
+    "microsoft365",
+    "superhuman",
+    "yahoo",
+    "protonmail"
+  ],
+  "publicListingClaimsInboundBlocking": true,
+  "recordedDate": "2026-08-16",
+  "retrieval": {
+    "contentType": "application/x-chrome-extension",
+    "etag": "cf7c72aa_31577517_ae12d5ca_552c3cf0_f42613bc",
+    "finalUrl": "https://clients2.googleusercontent.com/crx/blobs/Abe5cL6HrHdd-K2JHxMhYstVoGmzxRUxSJUSURARhWN6fQQN-b3GGvhVtJYayFJ5cmylAZBiWRi8QjGfkPzSZoywPoFsR1FL6b6vouUeFvReNfyuxEJVBszuu6aRfg4wjjQAxlKa5VNUnxdtgwbvc3fTngNRm-PpPCT6/OPDJBAPHKKFKNGIAAFCDAOMMANEBFAMN_1_0_6_0.crx",
+    "lastModified": "Sat, 08 Aug 2026 12:20:26 GMT",
+    "manifestVersion": "1.0.6",
+    "packageSha256": "5718003a64dc4f38f991a6ae62bde7d42098ff69223116106d1dfc7459fe9238",
+    "requestUrl": "https://clients2.google.com/service/update2/crx?response=redirect&prodversion=148.0.7778.96&acceptformat=crx2%2Ccrx3&x=id%3Dopdjbaphkkfkngiaafcdaommanebfamn%26uc",
+    "sourceAuthority": "Chrome Web Store update service",
+    "status": 200
+  },
+  "schemaVersion": "1.0.0",
+  "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+  "testedTierProvidesInboundBlocking": true
+}
+

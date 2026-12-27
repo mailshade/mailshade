@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-08-16",
+  "scope": "Sanitized HTTPS probes derived from independently published tracker endpoint examples, Gmail-only proxy-form derivatives of independently sourced image URLs, ordinary assets observed on publisher-controlled pages and fixed locally served known-benign controls.",
+  "sources": {
+    "gmass-primary": {
+      "label": "GMass tracking-pixel examples",
+      "url": "https://www.gmass.co/blog/tracking-pixel-blockers/",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored tracker example and observed ordinary asset"
+    },
+    "hubspot-primary": {
+      "label": "HubSpot Sales tracking-pixel troubleshooting",
+      "url": "https://knowledge.hubspot.com/connected-email/troubleshooting-the-hubspot-sales-chrome-extension",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored tracker example and observed ordinary asset"
+    },
+    "sendgrid-primary": {
+      "label": "Twilio SendGrid open-tracking documentation",
+      "url": "https://support.sendgrid.com/hc/en-us/articles/360041790933-How-to-Track-Email-Opens",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored mechanism corroboration and observed ordinary asset"
+    },
+    "customerio-open-primary": {
+      "label": "Customer.io open-tracking consent documentation",
+      "url": "https://docs.customer.io/messaging/channels/email/open-tracking-consent/",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored mechanism corroboration and observed ordinary asset"
+    },
+    "customerio-domain-primary": {
+      "label": "Customer.io default tracking-domain documentation",
+      "url": "https://docs.customer.io/messaging/channels/email/deliverability/link-tracking-custom-domain/",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored tracking-host corroboration"
+    },
+    "postmark-primary": {
+      "label": "Postmark open-tracking documentation",
+      "url": "https://postmarkapp.com/support/article/782-how-does-open-tracking-work",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored mechanism context and observed ordinary asset"
+    },
+    "mailchimp-image-primary": {
+      "label": "Mailchimp accessible custom-template image example",
+      "url": "https://mailchimp.com/help/add-alt-text-to-images/",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored ordinary same-vendor image control"
+    },
+    "google-gmail-proxy-primary": {
+      "label": "Google Workspace Gmail image-proxy documentation",
+      "url": "https://knowledge.workspace.google.com/admin/gmail/advanced/set-up-an-image-url-proxy-allowlist?hl=en",
+      "retrievedDate": "2026-08-16",
+      "role": "publisher-authored corroboration that Gmail serves message images through Google secure proxy servers"
+    },
+    "controlled-benign": {
+      "label": "Public benchmark-owned known-benign controls",
+      "url": "https://mailshade.org/benchmarks/email-tracker-blockers/methodology/",
+      "retrievedDate": "2026-08-16",
+      "role": "fixed locally served controls with no telemetry receiver"
+    }
+  },
+  "positives": [
+    {
+      "id": "tracker-gmass-x-o",
+      "url": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o?u=benchmark-recipient&c=benchmark-campaign",
+      "expectedVendor": "GMass",
+      "provenanceSources": ["gmass-primary"],
+      "familyId": "gmass-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-gmass-x-o"
+      }
+    },
+    {
+      "id": "tracker-mailchimp-open",
+      "url": "https://thinkific.us20.list-manage.com/track/open.php?u=benchmark-account&id=benchmark-campaign&e=benchmark-recipient",
+      "expectedVendor": "Mailchimp",
+      "provenanceSources": ["gmass-primary"],
+      "familyId": "mailchimp-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-mailchimp-open"
+      }
+    },
+    {
+      "id": "tracker-gmail-proxy-mailchimp-open",
+      "url": "https://ci5.googleusercontent.com/proxy/cache-mailchimp-open=s0-d-e1-ft#https://thinkific.us20.list-manage.com/track/open.php?u=benchmark-account&id=benchmark-campaign&e=benchmark-recipient",
+      "expectedVendor": "Mailchimp",
+      "provenanceSources": ["gmass-primary", "google-gmail-proxy-primary"],
+      "familyId": "mailchimp-open",
+      "sourcePattern": true,
+      "proxyDerived": true,
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/gmail-proxy-derivations.v1.json",
+        "sha256": "8d6568b7fe20ffab2cc16e4dc3551996ab6056f6b1887ba64ead186caedb0621",
+        "observationId": "positive-gmail-proxy-mailchimp-open"
+      }
+    },
+    {
+      "id": "tracker-constant-contact-open",
+      "url": "https://r20.rs6.net/on.jsp?ca=benchmark-campaign&a=benchmark-account&c=benchmark-contact&ch=benchmark-channel",
+      "expectedVendor": "Constant Contact",
+      "provenanceSources": ["gmass-primary"],
+      "familyId": "constant-contact-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-constant-contact-open"
+      }
+    },
+    {
+      "id": "tracker-sendgrid-wf-open",
+      "url": "https://u123847.ct.sendgrid.net/wf/open?upn=benchmark-recipient-token",
+      "expectedVendor": "Twilio SendGrid",
+      "provenanceSources": ["gmass-primary", "sendgrid-primary"],
+      "familyId": "sendgrid-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-sendgrid-wf-open"
+      }
+    },
+    {
+      "id": "tracker-hubspot-sidekick-open",
+      "url": "https://t.sidekickopen69.com/e1t/o/5/benchmark-recipient-token",
+      "expectedVendor": "HubSpot Sales",
+      "provenanceSources": ["hubspot-primary"],
+      "familyId": "hubspot-sales-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-hubspot-sidekick-open"
+      }
+    },
+    {
+      "id": "tracker-customerio-open",
+      "url": "https://e.customeriomail.com/e/o/benchmark-recipient-token",
+      "expectedVendor": "Customer.io",
+      "provenanceSources": [
+        "gmass-primary",
+        "customerio-open-primary",
+        "customerio-domain-primary"
+      ],
+      "familyId": "customerio-open",
+      "sourcePattern": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "positive-customerio-open"
+      }
+    }
+  ],
+  "negatives": [
+    {
+      "id": "benign-observed-gmass-article-hero",
+      "url": "https://blogcdn.gmass.co/blog/wp-content/uploads/2020/07/Pixel-blockers-featured-image-174kb.png",
+      "provenanceSources": ["gmass-primary"],
+      "familyId": "gmass-ordinary-assets",
+      "observedAsset": true,
+      "presentation": { "delivery": "img", "width": 1001, "height": 467 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "benign-gmass-article-hero"
+      }
+    },
+    {
+      "id": "benign-gmail-proxy-gmass-article-hero",
+      "url": "https://ci6.googleusercontent.com/proxy/cache-gmass-hero=s0-d-e1-ft#https://blogcdn.gmass.co/blog/wp-content/uploads/2020/07/Pixel-blockers-featured-image-174kb.png",
+      "provenanceSources": ["gmass-primary", "google-gmail-proxy-primary"],
+      "familyId": "gmass-ordinary-assets",
+      "derivedAsset": true,
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 1001, "height": 467 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/gmail-proxy-derivations.v1.json",
+        "sha256": "8d6568b7fe20ffab2cc16e4dc3551996ab6056f6b1887ba64ead186caedb0621",
+        "observationId": "benign-gmail-proxy-gmass-article-hero"
+      }
+    },
+    {
+      "id": "benign-gmail-proxy-mailchimp-template-image",
+      "url": "https://ci7.googleusercontent.com/proxy/cache-mailchimp-gallery=s0-d-e1-ft#https://gallery.mailchimp.com/example.jpg",
+      "provenanceSources": ["mailchimp-image-primary", "google-gmail-proxy-primary"],
+      "familyId": "mailchimp-ordinary-assets",
+      "derivedAsset": true,
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 600, "height": 400 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/gmail-proxy-derivations.v1.json",
+        "sha256": "8d6568b7fe20ffab2cc16e4dc3551996ab6056f6b1887ba64ead186caedb0621",
+        "observationId": "benign-gmail-proxy-mailchimp-template-image"
+      }
+    },
+    {
+      "id": "benign-gmail-proxy-authority-userinfo",
+      "url": "https://ci8.googleusercontent.com/proxy/cache-authority-userinfo=s0-d-e1-ft#https://track.getsidekick.com@benchmark-control.invalid/benign/authority-userinfo-640x360.gif",
+      "provenanceSources": ["controlled-benign", "google-gmail-proxy-primary"],
+      "familyId": "controlled-authority-userinfo",
+      "derivedAsset": true,
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 640, "height": 360 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/gmail-proxy-derivations.v1.json",
+        "sha256": "8d6568b7fe20ffab2cc16e4dc3551996ab6056f6b1887ba64ead186caedb0621",
+        "observationId": "benign-gmail-proxy-authority-userinfo"
+      }
+    },
+    {
+      "id": "benign-observed-hubspot-article-image",
+      "url": "https://53.fs1.hubspotusercontent-na1.net/hub/53/hubfs/2025-04-09_09-11-50.png?width=500&height=94&name=2025-04-09_09-11-50.png",
+      "provenanceSources": ["hubspot-primary"],
+      "familyId": "hubspot-ordinary-assets",
+      "observedAsset": true,
+      "presentation": { "delivery": "img", "width": 500, "height": 94 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "benign-hubspot-article-image"
+      }
+    },
+    {
+      "id": "benign-observed-sendgrid-favicon",
+      "url": "https://sendgrid.com/brand/favicons/favicon-16x16.png",
+      "provenanceSources": ["sendgrid-primary"],
+      "familyId": "sendgrid-ordinary-assets",
+      "observedAsset": true,
+      "presentation": { "delivery": "img", "width": 16, "height": 16 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "benign-sendgrid-favicon"
+      }
+    },
+    {
+      "id": "benign-observed-customerio-doc-image",
+      "url": "https://docs.customer.io/images/email-message-open-tracking.png",
+      "provenanceSources": ["customerio-open-primary"],
+      "familyId": "customerio-ordinary-assets",
+      "observedAsset": true,
+      "presentation": { "delivery": "img", "width": 850, "height": 824 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "benign-customerio-doc-image"
+      }
+    },
+    {
+      "id": "benign-observed-postmark-doc-image",
+      "url": "https://s3.amazonaws.com/helpscout.net/docs/assets/55c3b5cae4b01fdb81eb1259/images/6744972e07276709d1e5756c/file-jJ8NPzl7kr.png",
+      "provenanceSources": ["postmark-primary"],
+      "familyId": "postmark-ordinary-assets",
+      "observedAsset": true,
+      "presentation": { "delivery": "img", "width": 640, "height": 360 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+        "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05",
+        "observationId": "benign-postmark-doc-image"
+      }
+    },
+    {
+      "id": "benign-controlled-transparent-1x1",
+      "url": "https://benchmark-control.invalid/benign/transparent-1x1.gif",
+      "provenanceSources": ["controlled-benign"],
+      "familyId": "controlled-transparent-spacer",
+      "controlledAsset": true,
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/controlled-benign-assets.v1.json",
+        "sha256": "9b2fba86178c80c448273f5e61527877f40543805c02d9f7c5b20d6fe5e24d4d",
+        "observationId": "controlled-benign-transparent-1x1"
+      }
+    },
+    {
+      "id": "benign-controlled-css-1x1",
+      "url": "https://benchmark-control.invalid/benign/css-spacer-1x1.gif",
+      "provenanceSources": ["controlled-benign"],
+      "familyId": "controlled-css-spacer",
+      "controlledAsset": true,
+      "presentation": { "delivery": "css-background", "width": 1, "height": 1 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/controlled-benign-assets.v1.json",
+        "sha256": "9b2fba86178c80c448273f5e61527877f40543805c02d9f7c5b20d6fe5e24d4d",
+        "observationId": "controlled-benign-css-1x1"
+      }
+    },
+    {
+      "id": "benign-controlled-regular-image",
+      "url": "https://benchmark-control.invalid/benign/newsletter-hero-640x360.gif",
+      "provenanceSources": ["controlled-benign"],
+      "familyId": "controlled-regular-image",
+      "controlledAsset": true,
+      "presentation": { "delivery": "img", "width": 640, "height": 360 },
+      "rankingEvidence": {
+        "path": "benchmarks/email-tracker-blockers/corpus/evidence/controlled-benign-assets.v1.json",
+        "sha256": "9b2fba86178c80c448273f5e61527877f40543805c02d9f7c5b20d6fe5e24d4d",
+        "observationId": "controlled-benign-regular-image"
+      }
+    }
+  ]
+}

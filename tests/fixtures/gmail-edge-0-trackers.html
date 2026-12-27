@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — Gmail edge-case fixture: 0 trackers</title>
+    <style>
+      body {
+        font:
+          14px / 1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        margin: 16px;
+        max-width: 720px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      tr.zA {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      td {
+        padding: 8px;
+      }
+      td.yX.xY {
+        width: 240px;
+      }
+      .opened {
+        margin-top: 24px;
+        border: 1px solid #e2e8f0;
+        padding: 12px;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Gmail fixture — clean inbox (no trackers)</h1>
+
+    <!--
+      Edge-case sub-case (a): a Gmail-shaped inbox that has rows but no
+      pixel images, no tracker links, no list-manage URLs. The adapter
+      should produce zero eye icons and the popup KPIs should stay at 0.
+    -->
+    <table role="presentation">
+      <tbody>
+        <tr class="zA">
+          <td class="yX xY">
+            <span class="zF" name="Alice" email="alice@personal.example">Alice</span>
+          </td>
+          <td class="y6">Lunch on Thursday?</td>
+        </tr>
+        <tr class="zA">
+          <td class="yX xY">
+            <span class="zF" name="Bob" email="bob@personal.example">Bob</span>
+          </td>
+          <td class="y6">re: weekend plans</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="opened">
+      <div class="ii gt" id="opened-message-body">
+        <p>Hey — let's grab lunch Thursday?</p>
+        <!-- No pixel, no tracker links — purely organic content. -->
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "schema_version": "mailshade.vendor-source-package-observations.v1",
+  "retrieved_on": "2026-08-16",
+  "retrieved_on_basis": "local research snapshot date",
+  "research_timezone": "America/Montevideo",
+  "distribution_source": "Google Chrome extension update service, using extension IDs linked or publisher-verified by official vendor pages and Chrome Web Store listings",
+  "packages": [
+    {
+      "family_id": "mailsuite-mailtrack-trace-mail",
+      "extension_id": "ndnaehgpjlnokgebbaldlmgkapkpjkkb",
+      "version": "12.88.1",
+      "crx_bytes": 3236137,
+      "crx_sha256": "496ee810c74fadd29c6c51dc15eb087250c2bb0d24b010e299a8935f5838665a",
+      "official_install_page": "https://mailtrack.io/en/",
+      "chrome_web_store": "https://chromewebstore.google.com/detail/ndnaehgpjlnokgebbaldlmgkapkpjkkb",
+      "source_locator": "scripts/bundles/gmail.end.bundle.js",
+      "source_file_sha256": "bf9832836e103b39592eac0684667462004d83225949c378a6abda822848fd35",
+      "observed_semantics": "HTTPS mailtrack or mailsuite host; /trace/mail/; optional /w/{word}/; 40 hex identifier; PNG suffix; optional query; the current production base is mailsuite.com.",
+      "benign_locator": "The package hardcodes https://s3.amazonaws.com/mailtrack-signature/sender-notified-72.gif as a visible 72x72 sender-notification image."
+    },
+    {
+      "family_id": "streak-mailfoogae-zerocontent",
+      "extension_id": "pnnfemgpilpdaojpnkjdgfgbnnjojfik",
+      "version": "7.93",
+      "crx_bytes": 15301203,
+      "crx_sha256": "0031d2c34cd5858bbf983b86d0adb3cfd8feefd9c4f4fad0fbae7145c9d5b860",
+      "official_install_page": "https://support.streak.com/en/articles/2291329-installing-the-streak-extension",
+      "official_tracking_explanation": "https://support.streak.com/en/articles/2447759-how-does-email-tracking-work",
+      "chrome_web_store": "https://chromewebstore.google.com/detail/pnnfemgpilpdaojpnkjdgfgbnnjojfik",
+      "source_locator": "clientjs/app.57748aa7a42682c2b1ac.js",
+      "source_file_sha256": "fe782450a308c85a610d18400c0d8b5860b9b66575a98a58d84a2904ea110b1f",
+      "observed_semantics": "The package identifies mailfoogae.appspot.com/t? as its tracker and includes an exact dev test request with sender base64, type=zerocontent, and a UUID GUID; the same values on the package-observed production host return a 1x1 image.",
+      "host_corroboration": "https://support.streak.com/en/articles/2274158-create-an-exception-for-streak"
+    },
+    {
+      "family_id": "mixmax-api-track-v2",
+      "extension_id": "ocpljaamllnldhepankaeljmeeeghnid",
+      "version": "6.53.1",
+      "crx_bytes": 15141591,
+      "crx_sha256": "b22e71b788086d5dad024643f2f08d4be5d05f6a697b5975567caa5bef434d60",
+      "official_install_page": "https://success.mixmax.com/en/articles/8079788-installing-mixmax-and-required-permissions",
+      "official_tracking_explanation": "https://success.mixmax.com/en/articles/8005749-why-doesn-t-tracking-show-the-email-was-opened",
+      "chrome_web_store": "https://chromewebstore.google.com/detail/ocpljaamllnldhepankaeljmeeeghnid",
+      "source_locator": "core/rules/suppressTrackingRequests.json",
+      "source_file_sha256": "2b5fac9329c9e556069d69490bf132e6843089da563ddc739fa6940dfbcf601a",
+      "observed_semantics": "The current package suppresses Gmail-proxied image requests whose original URL path is /api/track/v2/{segment}/{segment} with up to two optional additional segments. The exact track.mixmax.com host and two-segment path return a 1x1 image.",
+      "benign_locator": "The package hardcodes https://extension.mixmax.com/src/assets/img/mixmax_2x.png as a visible image."
+    },
+    {
+      "family_id": "yesware-t-spacer-gif",
+      "extension_id": "gkjnkapjmjfpipfcccnjbjcbgdnahpjp",
+      "version": "26.7.9",
+      "crx_bytes": 5469298,
+      "crx_sha256": "d30f6391e84446ae056e1a673b93f8e8ae8cc588731e0a0e268e83266d29d5d8",
+      "official_install_page": "https://www.yesware.com/platform/gmail",
+      "official_tracking_explanation": "https://www.yesware.com/blog/how-to-track-email-opens-in-gmail/",
+      "chrome_web_store": "https://chromewebstore.google.com/detail/gkjnkapjmjfpipfcccnjbjcbgdnahpjp",
+      "source_locator": "js/frontend/frontend_gcal.js",
+      "source_file_sha256": "b1dc0814109ef0ecf0ffe8e31a47cb5b2f67db812a42fa81875edff695114add",
+      "observed_semantics": "The package constructs https://t.yesware.com/t/{trackId}/{trackerId}/spacer.gif, emits width/height zero, and separately recognizes 40-hex then 32-hex identifiers.",
+      "listing_corroboration": "The publisher-verified Chrome Web Store listing reported version 26.7.9 updated 2026-07-10."
+    }
+  ],
+  "scored_corpus_explicit_non_sources": [
+    "Mailshade source, rules, built extension, configuration, and efficacy outcomes",
+    "Any prior Mailshade efficacy observation, score, result, or scored benchmark case",
+    "Any email-tracker-blocker competitor code, list, result, or report",
+    "Any excluded-family implementation or sample"
+  ],
+  "setup_compatibility_disclosure": "Before v2.2 activation and before any efficacy observation, Mailshade's setup contract informed the addition of the non-scored outlook.office365.com companion and the generic 128 KiB readiness-settings ceiling. Both corrections affect setup only, are applied symmetrically to every candidate, and add no row or score weight.",
+  "provenance_limitations": "This file retains CRX/file sizes, SHA-256 identities, source locators, and reviewer-authored semantic summaries, but not the original CRX/source bytes, exact acquisition timestamps, HTTP status/final-URL receipts, or bounded source-code excerpts. Without separately archived bytes matching these hashes, the vendor-package semantic summaries are hash-identified author attestations and are not independently offline-reproducible from this seal alone."
+}

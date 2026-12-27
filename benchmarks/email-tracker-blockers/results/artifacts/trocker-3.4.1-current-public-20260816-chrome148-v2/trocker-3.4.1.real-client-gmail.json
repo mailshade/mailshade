@@ -1,0 +1,71 @@
+{
+  "basis": {
+    "decision": "Source/package support exists, but authenticated real-client evidence is absent and therefore scores zero.",
+    "exactManifestContentScriptPatterns": [
+      "*://mail.google.com/*",
+      "*://inbox.google.com/*",
+      "*://*.mail.live.com/*",
+      "*://*.outlook.live.com/*",
+      "*://*.outlook.office365.com/*",
+      "*://*.outlook.office.com/*",
+      "*://*.outlook.cloud.microsoft/*",
+      "*://*.mail.yahoo.com/*"
+    ],
+    "publicNamedClients": [
+      "gmail",
+      "outlook",
+      "yahoo"
+    ],
+    "qualityRunNetworkArtifactRefs": [
+      {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-gmail-mail.google.com.network.json",
+        "sha256": "19eb9e172337c93fc0c4a193ea459cb95d8e536ccd0e577792906c3eec9ab1d3"
+      }
+    ]
+  },
+  "evidenceType": "real-client-coverage",
+  "facts": {
+    "benignDetectionObserved": null,
+    "benignProbeInjected": false,
+    "benignRequestObserved": null,
+    "clientId": "gmail",
+    "errors": [
+      "No authenticated real-client UI session was available; package-bound synthetic-fixture results are not substituted for real-client coverage."
+    ],
+    "realClientUiReady": false,
+    "supported": true,
+    "trackerProbeInjected": false,
+    "trackerRequestObserved": null
+  },
+  "product": {
+    "acquisition": "crx3 package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+      "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+    },
+    "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "name": "Trocker",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.package-binding.json",
+      "sha256": "906846d16908af05ca9ba6c3831edddbdb41498e6c1cd3b0e7e1c63fbdbcac43"
+    },
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "current-public",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "runId": "trocker-3.4.1-current-public-20260816-supplemental-v2",
+  "schemaVersion": "1.0.0"
+}

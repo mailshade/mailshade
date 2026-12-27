@@ -1,0 +1,233 @@
+{
+  "slug": "best-email-tracker-blocker",
+  "vsName": "Chrome email tracker blockers",
+  "vsTagline": "Ten current tools, separated into sourced claims and pending tests",
+  "title": "Chrome email tracker blockers: 10 tools reviewed",
+  "description": "Ten Chrome email tracker blockers reviewed from current official sources, including multi-webmail and Gmail tools. Comparative benchmark results remain pending.",
+  "h1": "Ten Chrome email tracker blockers reviewed",
+  "lead": "This overview records ten current Chrome products that advertise receiving-side email tracker detection or blocking. The strict multi-webmail cohort currently contains Mailshade, Trocker and Email Tracker + Pixelblock Detector & Blocker, but the third product's free/default tier is detector-only and its blocker is a paid Pro feature. Ugly Email, PixelBlock, Gblock, Klopio, cloudHQ, GMass Tracker Blocker and XMail focus on Gmail. Official listings establish versions, scope and tier claims; they do not prove blocking recall, link protection, false positives or reliability. User counts and ratings are excluded because they change frequently and are not efficacy measurements. No product is named the category leader while the shared controlled benchmark is pending. The dated record below pins the versions and sources that must be used for the next run, and the public method explains exactly what must be observed before a verified result can replace this provisional overview.",
+  "body": "<h2>Publisher-stated scope at a glance</h2><table><thead><tr><th>Product</th><th>Stated webmail scope</th><th>Stated receiving-side features</th><th>Public source link</th></tr></thead><tbody><tr><td>Mailshade 1.1.0 current-public; confirmed 2026-08-19</td><td>Gmail, Outlook, Office 365, Superhuman, Yahoo, Proton Mail</td><td>Free opt-in endpoint blocking, indicators, link warnings, sender reports</td><td>Yes</td></tr><tr><td>Trocker 3.4.1</td><td>Known trackers broadly; enhanced Gmail, Yahoo, Outlook.com</td><td>Pixel blocking, exposure, heuristics, tracked-link handling, statistics</td><td>Yes</td></tr><tr><td>Email Tracker + Pixelblock Detector 5.0.58</td><td>Gmail, Outlook, Hotmail, Office 365, Yahoo</td><td>Free/default detector; receiving-side blocker is a paid Pro feature; also offers sender-side tracking</td><td>Official listing and Pro page</td></tr><tr><td>Ugly Email 4.1.2</td><td>Gmail</td><td>Pixel detection, blocking, eye marker, local storage</td><td>Yes</td></tr><tr><td>PixelBlock 2025.12.01</td><td>Gmail</td><td>Pixel blocking and red-eye marker</td><td>Official listing</td></tr><tr><td>Gblock 0.4.0</td><td>Gmail</td><td>Pixel blocking, link cleaning, proxy resolution, tracker discovery</td><td>Official listing</td></tr><tr><td>Klopio 1.2</td><td>Gmail</td><td>Pixel blocking, tracker identity, pre-open badges, weekly reports</td><td>Official listing</td></tr><tr><td>cloudHQ Email Privacy Protector 1.0.2.3</td><td>Gmail</td><td>Pixel blocking, shield indicator and per-message unblock choice</td><td>Official listing</td></tr><tr><td>GMass Tracker Blocker 2.0.1</td><td>Gmail</td><td>Blocks GMass tracking pixels</td><td>Official listing</td></tr><tr><td>XMail 1.3.7</td><td>Gmail</td><td>Pixel blocking and sender notification controls</td><td>Official listing</td></tr></tbody></table><p>The table repeats publisher claims from the linked sources. It is not a pass table. Mailshade Shield is an unreleased successor candidate and is excluded from this current-public record.</p><h2>Direct multi-webmail cohort</h2><p>Mailshade and Trocker advertise active blocking in free tiers. Email Tracker + Pixelblock Detector & Blocker is a hybrid whose free/default tier detects but does not provide its paid blocker. The benchmark therefore records that free tier as a reference, not as an active blocker candidate; a paid Pro run would need a separate setup and disclosure.</p><h2>Focused Gmail references</h2><p>Ugly Email and PixelBlock emphasize a simple in-inbox marker. Gblock advertises proxy and server-assisted discovery. Klopio advertises identity and weekly reporting. cloudHQ advertises a free blocker with an explicit unblock action. GMass Tracker Blocker is vendor-specific, while XMail advertises a broader Gmail pixel blocker. Their narrower scope does not imply weaker Gmail efficacy, but it excludes them from the multi-webmail category.</p><h2>What determines a verified result</h2><p>The shared corpus measures network blocking, detection, link behavior, benign content and actually exercised clients. Unavailable setup is recorded as inconclusive, not as a zero. A winner can be stated only after the raw result file, environment and pinned current-public versions are public.</p>",
+  "faq": [
+    {
+      "q": "Which products in this overview advertise multiple webmails?",
+      "a": "Mailshade, Trocker and Email Tracker + Pixelblock Detector & Blocker advertise multi-webmail receiving-side behavior. The third product's current free/default tier is detector-only; its active blocker is a paid Pro feature."
+    },
+    {
+      "q": "Which products focus on Gmail?",
+      "a": "Ugly Email, PixelBlock, Gblock, Klopio, cloudHQ Email Privacy Protector, GMass Tracker Blocker and XMail describe Gmail-focused protection in their official sources."
+    },
+    {
+      "q": "Why is Email Tracker + Pixelblock Detector included?",
+      "a": "Its official listing advertises several webmails, but its official Pro page and packaged default configuration separate the free detector from the paid blocker. The free/default run is therefore a reference; only a separately tested Pro run could qualify as an active blocker candidate."
+    },
+    {
+      "q": "Why does this page not name a category leader yet?",
+      "a": "The shared benchmark is not complete. Official feature claims and store ratings do not establish relative blocking efficacy or false-positive rates."
+    },
+    {
+      "q": "Will a Gmail-only product automatically score below a multi-webmail product?",
+      "a": "No. Client coverage is reported separately from efficacy. A focused Gmail product can perform strongly on Gmail without receiving credit for clients it does not claim or that were not tested."
+    },
+    {
+      "q": "How can I verify corrections to this overview?",
+      "a": "Use the dated sources and claim statuses in the comparison record. Future measured conclusions must also link a test date and raw results under the published method."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "637b7402f41ab3aa545353d7ed109ec9035e3b87175d238be6623f7b677078dd",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19. Mailshade Shield is an unreleased successor candidate and is not included in this record.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Trocker",
+        "version": "3.4.1",
+        "sourceUrl": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+      },
+      {
+        "name": "Email Tracker + Pixelblock Detector & Blocker",
+        "version": "5.0.58",
+        "note": "Free/default is detector-only; inbound blocking is listed as a paid Pro feature.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/email-tracker-%2B-pixelbloc/bnompdfnhdbgdaoanapncknhmckenfog"
+      },
+      {
+        "name": "Ugly Email",
+        "version": "4.1.2",
+        "note": "Version recorded from the official source repository.",
+        "sourceUrl": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json"
+      },
+      {
+        "name": "PixelBlock",
+        "version": "2025.12.01",
+        "sourceUrl": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+      },
+      {
+        "name": "Gblock",
+        "version": "0.4.0",
+        "sourceUrl": "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb"
+      },
+      {
+        "name": "Klopio",
+        "version": "1.2",
+        "sourceUrl": "https://chromewebstore.google.com/detail/klopio-%E2%80%94-detect-block-ema/miimnkifiafpokikjifihkfkhbmlbpha"
+      },
+      {
+        "name": "cloudHQ Email Privacy Protector",
+        "version": "1.0.2.3",
+        "sourceUrl": "https://chromewebstore.google.com/detail/email-privacy-protector-i/ocodabmcnjfjeioonacpommjjlmhbccg"
+      },
+      {
+        "name": "GMass Tracker Blocker",
+        "version": "2.0.1",
+        "note": "Gmail-only reference focused on GMass tracking pixels.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/tracker-blocker-stop-trac/okacfeiojkgmcaonaikblpicellplcdn"
+      },
+      {
+        "name": "XMail",
+        "version": "1.3.7",
+        "note": "Gmail-only reference.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/xmail-gmail-pixel-blocker/coddjkeoeaeacbkmnngnamcemaeclfok"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "This is a dated source review of ten products, not a performance ranking; only active multi-webmail blocker tiers can enter the category cohort, and no leader is claimed before public raw benchmark results."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade versioned source and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Trocker Chrome Web Store listing",
+        "publisher": "Trocker",
+        "url": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Email Tracker + Pixelblock Detector listing",
+        "publisher": "Email Tracker",
+        "url": "https://chromewebstore.google.com/detail/email-tracker-%2B-pixelbloc/bnompdfnhdbgdaoanapncknhmckenfog",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Email Tracker Pro feature page",
+        "publisher": "Email Tracker",
+        "url": "https://emailtracker.website/pro",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Ugly Email package version",
+        "publisher": "OneClick Lab",
+        "url": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "PixelBlock Chrome Web Store listing",
+        "publisher": "PixelBlock",
+        "url": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Gblock Chrome Web Store listing",
+        "publisher": "Gblock",
+        "url": "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Klopio Chrome Web Store listing",
+        "publisher": "Klopio",
+        "url": "https://chromewebstore.google.com/detail/klopio-%E2%80%94-detect-block-ema/miimnkifiafpokikjifihkfkhbmlbpha",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "cloudHQ Email Privacy Protector listing",
+        "publisher": "cloudHQ",
+        "url": "https://chromewebstore.google.com/detail/email-privacy-protector-i/ocodabmcnjfjeioonacpommjjlmhbccg",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "GMass Tracker Blocker listing",
+        "publisher": "GMass",
+        "url": "https://chromewebstore.google.com/detail/tracker-blocker-stop-trac/okacfeiojkgmcaonaikblpicellplcdn",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "XMail Gmail Pixel Blocker listing",
+        "publisher": "XMail",
+        "url": "https://chromewebstore.google.com/detail/xmail-gmail-pixel-blocker/coddjkeoeaeacbkmnngnamcemaeclfok",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Ten currently sourced products advertise a receiving-side email tracker detection or blocking feature for Chrome.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+          "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+          "https://chromewebstore.google.com/detail/email-tracker-%2B-pixelbloc/bnompdfnhdbgdaoanapncknhmckenfog",
+          "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+          "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem",
+          "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb",
+          "https://chromewebstore.google.com/detail/klopio-%E2%80%94-detect-block-ema/miimnkifiafpokikjifihkfkhbmlbpha",
+          "https://chromewebstore.google.com/detail/email-privacy-protector-i/ocodabmcnjfjeioonacpommjjlmhbccg",
+          "https://chromewebstore.google.com/detail/tracker-blocker-stop-trac/okacfeiojkgmcaonaikblpicellplcdn",
+          "https://chromewebstore.google.com/detail/xmail-gmail-pixel-blocker/coddjkeoeaeacbkmnngnamcemaeclfok"
+        ]
+      },
+      {
+        "claim": "Email Tracker + Pixelblock Detector 5.0.58 lists active blocking as a paid Pro feature; its free/default tier is detector-only and cannot be ranked as an active blocker.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/email-tracker-%2B-pixelbloc/bnompdfnhdbgdaoanapncknhmckenfog",
+          "https://emailtracker.website/pro"
+        ]
+      },
+      {
+        "claim": "A category-wide performance result remains pending until all eligible pinned builds complete the shared corpus.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "mailshade-vs-trocker",
+      "title": "Mailshade and Trocker compared",
+      "kind": "compare"
+    },
+    {
+      "slug": "email-tracker-blocker-open-source",
+      "title": "Open-source blocker options",
+      "kind": "compare"
+    }
+  ]
+}

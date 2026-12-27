@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/pixel-quality-corpus.schema.json",
+  "schemaVersion": "2.0.0",
+  "corpusId": "email-tracker-blocker-ranking-patterns-v1",
+  "publishedDate": "2026-08-16",
+  "evidenceKind": "independently-sourced-pattern-ranking",
+  "rankingEligible": true,
+  "aggregationUnit": "independent-family-macro-average",
+  "sourceFormat": "documented-pattern-ranking-corpus",
+  "probeSemantics": "independently-documented-sanitized-patterns-client-scoped-gmail-proxy-derivatives-and-known-benign-controls-intercepted-before-dispatch",
+  "source": {
+    "path": "benchmarks/email-tracker-blockers/corpus/ranking-patterns.v1.json",
+    "sha256": "ce8700f4bf9ae0b308edc3e438ae332f1db3ba6cfdc0cc35434605d895604e12"
+  },
+  "provenancePolicy": "Tracker probes are sanitized HTTPS patterns derived from public sources independent of the extensions under test. Gmail proxy-form rows deterministically wrap locked independent tracker or ordinary-image URLs and run only for their declared client. Benign rows are ordinary assets observed in publisher-controlled pages, proxy-form derivatives of those assets, or fixed benchmark-owned .invalid controls. Every source/evidence file is locked, generated product rules are excluded, and scoring macro-averages independent families so aliases cannot dominate.",
+  "protocol": {
+    "resourceType": "image",
+    "clients": [
+      { "id": "gmail", "familyId": "google", "origins": ["https://mail.google.com"] },
+      {
+        "id": "outlook",
+        "familyId": "microsoft",
+        "origins": ["https://outlook.live.com"]
+      },
+      {
+        "id": "microsoft365",
+        "familyId": "microsoft",
+        "origins": ["https://outlook.office.com", "https://outlook.office365.com"]
+      },
+      {
+        "id": "superhuman",
+        "familyId": "superhuman",
+        "origins": ["https://mail.superhuman.com"]
+      },
+      { "id": "yahoo", "familyId": "yahoo", "origins": ["https://mail.yahoo.com"] },
+      {
+        "id": "protonmail",
+        "familyId": "proton",
+        "origins": ["https://mail.proton.me"]
+      }
+    ],
+    "networkSafety": "Every target and control is intercepted before dispatch; no probe is intentionally sent to the listed third-party host"
+  }
+}

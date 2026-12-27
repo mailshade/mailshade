@@ -1,0 +1,159 @@
+{
+  "slug": "email-tracker-blocker-open-source",
+  "vsName": "open-source tracker blockers",
+  "vsTagline": "Mailshade, Trocker and Ugly Email with distinct licenses and scope",
+  "title": "Open-source email tracker blockers for Chrome",
+  "description": "Compare three open-source Chrome email tracker blockers: Mailshade, Trocker and Ugly Email. Licenses and stated scope are sourced; performance testing is pending.",
+  "h1": "Open-source email tracker blockers",
+  "lead": "Three current receiving-side Chrome blockers provide a public audit surface. Ugly Email 4.1.2 is a Gmail-focused blocker whose repository includes an MIT license. Trocker 3.4.1 uses Apache-2.0 and documents known-tracker blocking across webmails with enhanced handling in Gmail, Yahoo Mail and Outlook.com. Mailshade 1.1.0 is the current public Chrome Web Store version and declares six opt-in webmail integrations, reviewed endpoint DNR blocking, local sender-level history and supported tracking-link warnings. Mailshade also makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version. Source availability lets a reviewer inspect permissions, storage and network paths; it does not by itself establish blocking recall or benign-message precision. Licenses also answer different reuse and distribution questions and should not be converted into an efficacy score. This page therefore records the source and version evidence while leaving the comparative result pending until all three pinned builds complete the same controlled corpus and the raw observations are public.",
+  "body": "<h2>Ugly Email 4.1.2</h2><p>Ugly Email's official site and repository describe a Gmail extension that identifies and blocks tracking pixels, marks tracked messages and stores its data locally. The repository includes an MIT license.</p><h2>Trocker 3.4.1</h2><p>Trocker's listing and Apache-2.0 repository document broad known-tracker blocking, enhanced Gmail, Yahoo and Outlook.com behavior, tracked-link handling and configurable tracker lists. Its Manifest V3 notes explain that unknown-tracker behavior can differ by webmail proxy.</p><h2>Mailshade 1.1.0</h2><p>The official Chrome Web Store listing records Mailshade 1.1.0 as the current public version, confirmed on 2026-08-19, and documents opt-in access for six webmail integrations, reviewed endpoint DNR rules, local event history and supported tracking-link handling. Mailshade separately makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version before treating it as package evidence.</p><h2>What source review can and cannot show</h2><p>A reviewer can inspect declared permissions, rules, client adapters, storage and outbound calls. A source review can also reveal implementation limits worth testing. It cannot replace an executed network test of packaged builds, and license choice is not a performance result.</p><h2>Current conclusion</h2><p>All three provide a public code path for review, with different scope and licenses. Relative blocking efficacy, false positives and reliability remain pending under the shared method.</p>",
+  "faq": [
+    {
+      "q": "Which open-source blockers are covered here?",
+      "a": "Mailshade 1.1.0, Trocker 3.4.1 and Ugly Email 4.1.2. Each has a public source location linked in the comparison record; source archives must be matched to the exact tested package version."
+    },
+    {
+      "q": "Which licenses do they use?",
+      "a": "Mailshade makes AGPL-3.0-or-later source archives and checksums available, Trocker's repository is Apache-2.0, and Ugly Email's repository includes an MIT license. A Mailshade archive must be matched to the exact tested package version."
+    },
+    {
+      "q": "Does open source prove that a blocker is more private?",
+      "a": "No. It makes relevant code inspectable. Privacy conclusions still require reviewing the packaged version, permissions, storage and observed network behavior."
+    },
+    {
+      "q": "Does open source prove stronger blocking?",
+      "a": "No. Blocking efficacy and false positives require the same executed fixtures. Those comparative results are pending."
+    },
+    {
+      "q": "Why are license and product scope reported separately?",
+      "a": "A license governs reuse and distribution, while scope describes where the product claims to work. Neither is a substitute for measured protection."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "8792ac6ced9a786355fe88a0ec95c3c5930f3ec73d7155ea02785549d929d9c4",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Trocker",
+        "version": "3.4.1",
+        "sourceUrl": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+      },
+      {
+        "name": "Ugly Email",
+        "version": "4.1.2",
+        "note": "Version recorded from the official source repository.",
+        "sourceUrl": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "License, version and publisher-stated scope are verified from public sources; no performance ranking is claimed until raw shared-corpus results exist."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Trocker Chrome Web Store listing",
+        "publisher": "Trocker",
+        "url": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Trocker source repository and license",
+        "publisher": "Trocker",
+        "url": "https://github.com/trockerapp/trocker",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Ugly Email package version",
+        "publisher": "OneClick Lab",
+        "url": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Ugly Email MIT license",
+        "publisher": "OneClick Lab",
+        "url": "https://github.com/OneClickLab/ugly-email-extension/blob/master/LICENSE",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Mailshade 1.1.0 is the current public Chrome Web Store version, confirmed on 2026-08-19.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+        ]
+      },
+      {
+        "claim": "Mailshade makes AGPL-3.0-or-later source archives and checksums available; an archive must be matched to the exact tested package version before it is package evidence.",
+        "status": "verified",
+        "sourceUrls": ["https://mailshade.org/source/"]
+      },
+      {
+        "claim": "Trocker 3.4.1 publishes source under Apache-2.0 and documents multi-webmail blocker behavior.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://github.com/trockerapp/trocker",
+          "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+        ]
+      },
+      {
+        "claim": "Ugly Email 4.1.2 has a public repository whose LICENSE file contains the MIT license.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+          "https://github.com/OneClickLab/ugly-email-extension/blob/master/LICENSE"
+        ]
+      },
+      {
+        "claim": "Relative protection efficacy and false-positive rates for the three pinned builds remain unmeasured.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "mailshade-vs-trocker",
+      "title": "Mailshade and Trocker compared",
+      "kind": "compare"
+    },
+    {
+      "slug": "mailshade-vs-ugly-email",
+      "title": "Mailshade and Ugly Email compared",
+      "kind": "compare"
+    }
+  ]
+}

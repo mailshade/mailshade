@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "本地检测 · 示例数据"
+  },
+  "screenshot_popup_headline": {
+    "message": "发现邮件中的追踪器"
+  },
+  "screenshot_popup_subhead": {
+    "message": "在 Mailshade 弹窗中查看检测到的追踪像素和链接。"
+  },
+  "screenshot_report_eyebrow": {
+    "message": "本地报告 · 示例数据"
+  },
+  "screenshot_report_headline": {
+    "message": "了解邮件追踪情况"
+  },
+  "screenshot_report_subhead": {
+    "message": "按日期和发件人筛选。Free：7天；Pro：全部保留的历史记录。"
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "由你选择"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "只启用你使用的邮箱"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "选择邮件服务。仅对你选择的网站请求访问权限。"
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "收件箱保护 · 示例邮件"
+  },
+  "screenshot_inbox_headline": {
+    "message": "在收件箱中发现跟踪器"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "邮件列表中的标记，以及打开邮件后显示的摘要。"
+  },
+  "screenshot_link_eyebrow": {
+    "message": "更安全的链接 · 示例"
+  },
+  "screenshot_link_headline": {
+    "message": "自行选择链接的目的地"
+  },
+  "screenshot_link_subhead": {
+    "message": "对于已识别的跟踪链接，可在继续之前查看直接访问地址。"
+  },
+  "preview_search": {
+    "message": "搜索邮件"
+  },
+  "preview_compose": {
+    "message": "写邮件"
+  },
+  "preview_inbox": {
+    "message": "收件箱"
+  },
+  "preview_starred": {
+    "message": "已加星标"
+  },
+  "preview_snoozed": {
+    "message": "已延后"
+  },
+  "preview_sent": {
+    "message": "已发送"
+  },
+  "preview_drafts": {
+    "message": "草稿"
+  },
+  "preview_primary": {
+    "message": "主要"
+  },
+  "preview_subject": {
+    "message": "隐私指南"
+  },
+  "preview_sample": {
+    "message": "示例邮件"
+  },
+  "preview_cta": {
+    "message": "打开指南"
+  },
+  "preview_hello": {
+    "message": "您好！"
+  },
+  "preview_body": {
+    "message": "这是您需要的隐私指南。请打开下方链接阅读。"
+  },
+  "storeDesc": {
+    "message": "你可以选择在 Proton Mail、Gmail、Outlook 或 Yahoo Mail 的网页版中启用 Mailshade。扩展会拦截发往已知追踪像素的请求，并标记疑似追踪的像素。检测报告保存在设备上。如果邮件服务通过自己的代理加载图片，Mailshade 只能报告在浏览器中能检测到的信号。\n\n主要功能\n\n- 使用 Chrome Manifest V3 规则拦截与经审核的已知跟踪像素端点目录相匹配的请求。\n- 可选择启用 Mailshade Shield，仅在已启用的网页邮箱来源内，拦截发往扩展内置且版本固定的已知广告服务器域名列表的网络请求。\n- 未知像素默认仅检测；也可单独选择，仅中和直接传送、极小或隐藏且置信度最高的可疑图片。\n- 在已打开的邮件中查看检测到的像素和已识别的跟踪链接。\n- 可按日期、发件人域名、邮箱客户端、传送方式，以及可疑像素是仅被检测还是已在邮件中被中和来查看活动。\n- 打开已识别的跟踪重定向前收到警告；当真实目标可安全解析时，可以直接打开。\n- 可调整检测灵敏度、允许选定域名、清除历史记录，或将 Mailshade 自有数据导出为 JSON。\n- 当网页邮箱提供稳定的邮件标识时，在收件箱中标记对应的邮件行。\n- 支持十种界面语言，可选择浅色、深色或自动主题。\n\n兼容性与权限\n\n只启用你实际使用的收件箱。每个受支持的服务都要单独启用。Mailshade 从不请求 <all_urls> 访问权限；只有在你授权访问特定网页邮箱站点后，才会检查该收件箱。\n\nMailshade Shield 默认关闭，并且独立于邮件跟踪保护。它只使用扩展内置规则，运行时不会下载远程过滤列表。Shield 会拦截匹配的网络请求，但不会对页面进行外观清理，因此邮箱服务自身提供的广告行或空白占位区域可能仍然可见。\n\n未知像素默认仅检测。单独的中和选项只适用于直接传送、极小或隐藏且疑似信号最强的图片。通过网页邮箱服务商代理传送的图片仍然只检测。由于 DOM 操作可能在图片请求已经开始后才执行，图片被中和并不能证明首次网络请求已被阻止。\n\n查看最新兼容性列表：https://mailshade.org/platform/\n\n隐私保护融入设计\n\n检测历史记录保存在本地 IndexedDB 中，不会发送给 Mailshade。邮件正文不会被保存。为了检测并关联跟踪器，扩展会处理发件人元数据、网页邮箱服务提供的不透明邮件或会话 ID，以及相关图片和链接地址。启用浏览器同步后，Chrome Sync 可能会同步偏好设置。付费激活和可选崩溃报告是由用户主动发起的独立功能，详情请参阅隐私政策。\n\nFREE 与 PRO\n\n每次新安装均包含无需信用卡的 14 天 Pro 试用。\n\n- Free 包含核心像素保护、仅限网页邮箱的可选 Shield 广告拦截、未知像素控制、滚动 7 天报告、邮件提示、带本地解析的跟踪链接警告，以及跟踪器域名允许规则。\n- Pro 增加全部保留历史、前 30 个发件人域名、可筛选的 CSV 导出，以及按发件人静音和严格扫描控制。\n\n可选择面向前 1,000 名支持者的 $19 Founders Lifetime、$59 Lifetime、$29 Annual 或 $3.99 Monthly。所有付费选项均解锁相同的 Pro 功能。付款由 Lemon Squeezy 作为 Merchant of Record 处理，每项方案均提供 30 天退款。\n\nMailshade 是采用 AGPL-3.0-or-later 许可证的开源软件。\n\n- 网站：https://mailshade.org\n- 隐私政策：https://mailshade.org/privacy/\n- 服务条款：https://mailshade.org/terms/\n- 退款政策：https://mailshade.org/refund/\n- 源代码：https://mailshade.org/source/\n- 支持：support@mailshade.org",
+    "description": "Chrome 应用商店详细说明"
+  }
+}

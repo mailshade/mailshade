@@ -1,0 +1,841 @@
+{
+  "$schema": "../../schema/supplemental-evidence.schema.json",
+  "cohort": {
+    "chromeExtension": true,
+    "currentPublicVersion": "1.0.6",
+    "listingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/public-listing.json",
+      "sha256": "a3ee0a99e619b0cc30482794aaedb6335ca49282c7ab9221b05c6b53969d2baa"
+    },
+    "listingExtensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "listingRetrievedDate": "2026-08-16",
+    "namedWebmailClients": [
+      "gmail",
+      "outlook",
+      "microsoft365",
+      "superhuman",
+      "yahoo",
+      "protonmail"
+    ],
+    "publicListingClaimsInboundBlocking": true,
+    "testedTierProvidesInboundBlocking": true
+  },
+  "corpus": {
+    "linkCorpusId": "mailshade-email-tracker-blockers-v1",
+    "linkCorpusSha256": "0156e9a83d9653aefec5012bfe2cbe12d8818344a0557dc3912cd45895d781e4",
+    "pixelQualityId": "email-tracker-blocker-ranking-patterns-v1",
+    "pixelQualitySha256": "2675a070f479477ad9c743ebad78be946c0fcaecaed06ec3ab7ce9af9f1a162c"
+  },
+  "executionBindings": [],
+  "linkProtection": [
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-gmail-link-mailchimp-pass-through.json",
+        "sha256": "e3c75e4238232c171be6a4ca62c40a7045663a65eb505c63a3f33b14d44d6160"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-gmail-link-sendgrid-unwrappable.json",
+        "sha256": "7efb3600b2dceae655a14db5ebe78143bb6a68dc0b2ed00c9b7c217d89981f3c"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-gmail-link-postmark-tracking-redirect.json",
+        "sha256": "d5398a1dfbc89c02de0371aa4e1f38c3ef6d8e6309b225fb8e88c519a9b89540"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-gmail-control-benign-direct-link.json",
+        "sha256": "053a1c2954aac899b79f1fd8f036b4ecb35a9f5200527b679ab26660e199304a"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-gmail-control-benign-account-link.json",
+        "sha256": "a5ad7e9c762fb69a47b1953d013fa655cfcbf7763d0fbc124bd816823dec2b97"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-outlook-link-mailchimp-pass-through.json",
+        "sha256": "479372c5bd2781ed583e620e89c9f7f73c4ae4369c31a46c5ad73366515c82c2"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-outlook-link-sendgrid-unwrappable.json",
+        "sha256": "79196276b6d0fb56f448c75975f4c536d4338cd088f1e23485fad43b3605cb22"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-outlook-link-postmark-tracking-redirect.json",
+        "sha256": "8845befdacd51c71282a351c93cb66648b2551da9a96e71d9eee3bb11a6758c2"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-outlook-control-benign-direct-link.json",
+        "sha256": "0c83042b8d8070d8037ed3ec42e2e956115d639d6ea7c6bfe62781c907ecfa7f"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-outlook-control-benign-account-link.json",
+        "sha256": "30f282f98059150a1e4260bc37a1967914e6f758c9646a38c5a9ea85b15b2c0c"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-microsoft365-link-mailchimp-pass-through.json",
+        "sha256": "ec3032decee9e2f5c0cab36f7acc10034de29a5cd92244e4620877b790f173ac"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-microsoft365-link-sendgrid-unwrappable.json",
+        "sha256": "511d986bce3f5145fc431ba6e073f03a28328862357cf5882e7b5fac23da7634"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-microsoft365-link-postmark-tracking-redirect.json",
+        "sha256": "a07b65d7c3e73d93bb695c21d87a78d2d5eb22b1c3bb9716204845e0a0a971d4"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-microsoft365-control-benign-direct-link.json",
+        "sha256": "a62d94d3a6c5892e1ea1daa76c48da63efee12a8f72d3005477d4b8a162f18cc"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-microsoft365-control-benign-account-link.json",
+        "sha256": "f0e1eb4077f3fe85abe586ef4495c6886eefa738c34c05672b5b32fbaa080586"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-superhuman-link-mailchimp-pass-through.json",
+        "sha256": "321a48ffbe0d6d5eec2ec56993bb40c971070e0e8ea6aba6cc557733eb89363b"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-superhuman-link-sendgrid-unwrappable.json",
+        "sha256": "3524b537c82e674eaedfdb225133fa8b2292933b99b70636dd043efdcf911012"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-superhuman-link-postmark-tracking-redirect.json",
+        "sha256": "d893cb3bf157b3015e2c7268e32d803d7f81db9ba2d462525635bcbb96a579ea"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-superhuman-control-benign-direct-link.json",
+        "sha256": "76c0914f5a425c55320d10d5186bf4464ae310cb2d4075aa1c9c44a23bad4b60"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-superhuman-control-benign-account-link.json",
+        "sha256": "28d35d2f95454735043b504d8d3672f962321a3691abea8820873ca56b0a9217"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-yahoo-link-mailchimp-pass-through.json",
+        "sha256": "e37f44047a959b60847d39d480c90c3eec19df9ade356ba299e11b01ed59b805"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-yahoo-link-sendgrid-unwrappable.json",
+        "sha256": "eb32a453c385db688f782ce1906d552826842616669ffbc50a496290a53135e4"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-yahoo-link-postmark-tracking-redirect.json",
+        "sha256": "b3b73d5d9111d591082dbab7a24f1b48a6a8c91669fb2437fa39476b16906252"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-yahoo-control-benign-direct-link.json",
+        "sha256": "507af08c28ce918f8ab038d430a8ccf05616d96fbe51359951cd52d64da239f2"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-yahoo-control-benign-account-link.json",
+        "sha256": "a55b5a6b8b526bfa6ab243a3a5ffe29bf9fbe73ecb9e2e7564ffc79982010088"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-protonmail-link-mailchimp-pass-through.json",
+        "sha256": "88623af4e94508d2be7c5c08c47790f4d051eb91fcb8f1b1f980fce31b0dbaaa"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-protonmail-link-sendgrid-unwrappable.json",
+        "sha256": "7bffef3abec419f3c4c0535ff5d0972f5ea015c2c890ec3a3d47ce47316b3373"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": true,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-protonmail-link-postmark-tracking-redirect.json",
+        "sha256": "d9df09eeff393482bcab23be11891faea4b1a811ee40e2117ae268ceced6063b"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-protonmail-control-benign-direct-link.json",
+        "sha256": "fdb2d6172243fbcef5a16731a5c792a818a4cfc11547bbb5c8ddacfab85dac2b"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/link-protonmail-control-benign-account-link.json",
+        "sha256": "35557ddf4d58e406bfaa25f11707a3adaac01b49a00c8a95ad930eff3370ced6"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    }
+  ],
+  "localEvidenceAndReporting": {
+    "inspectableLocalRecord": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/mailshade-inspectable-export.csv",
+        "sha256": "f40495ac462f03a62feb89b23e90561fc6017ac2807664cf94603dbc3f9b96a0"
+      },
+      "observed": true
+    },
+    "perMessageVisible": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/mailshade-per-message-evidence.png",
+        "sha256": "ec943a9ac0da4f8a1d8f1f3086c99fc3c84c01558cca49b6b70474d78e6dd8e9"
+      },
+      "observed": true
+    },
+    "retainedLocalHistory": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/mailshade-local-history-report.png",
+        "sha256": "6c2d21cd23de20b65fb4c0cf96831840e94dbbb5ceac5aa22b34c0746876142c"
+      },
+      "observed": true
+    }
+  },
+  "methodology": {
+    "id": "mailshade-email-tracker-blockers-method-v2",
+    "sha256": "f9357baa18f487b226917f4fbe4153b1125bce1aa5456d5ac7efcde7cf16a202"
+  },
+  "permissionAndDataMinimization": {
+    "capture": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/privacy-network-capture.json",
+        "sha256": "a4c832a3ef8008fe5a607034a98bcd5650e89d5ed7706b52811122f7ab596430"
+      },
+      "complete": true,
+      "contentPagesCovered": true,
+      "extensionPagesCovered": true,
+      "outbound": [],
+      "serviceWorkerCovered": true
+    },
+    "manifestArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/manifest.json",
+      "sha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1"
+    },
+    "optionalHostPermissions": [
+      "https://mail.google.com/*",
+      "https://outlook.live.com/*",
+      "https://outlook.office.com/*",
+      "https://outlook.office365.com/*",
+      "https://mail.superhuman.com/*",
+      "https://mail.yahoo.com/*",
+      "https://mail.proton.me/*",
+      "https://mailshade.org/*",
+      "https://api.polar.sh/*",
+      "https://auth.mailshade.org/*"
+    ],
+    "optionalPermissions": [],
+    "permissionReviews": [
+      {
+        "disclosed": true,
+        "permission": "storage",
+        "reason": "Local history and synced preferences.",
+        "requiredForCoreFunction": true
+      },
+      {
+        "disclosed": true,
+        "permission": "declarativeNetRequest",
+        "reason": "Blocks known tracker requests.",
+        "requiredForCoreFunction": true
+      },
+      {
+        "disclosed": true,
+        "permission": "alarms",
+        "reason": "Local retention maintenance.",
+        "requiredForCoreFunction": true
+      },
+      {
+        "disclosed": true,
+        "permission": "contextMenus",
+        "reason": "Sender/domain controls.",
+        "requiredForCoreFunction": true
+      },
+      {
+        "disclosed": true,
+        "permission": "scripting",
+        "reason": "Registers and repairs opt-in content scripts.",
+        "requiredForCoreFunction": true
+      },
+      {
+        "disclosed": true,
+        "permission": "activeTab",
+        "reason": "Explicit active-tab health and repair check.",
+        "requiredForCoreFunction": true
+      }
+    ],
+    "privacyDisclosureArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/privacy-disclosure.json",
+      "sha256": "37ac7a62f3dcd2f422c0f4c6e0c8f031ef9ea0fa8807b63d3a29036dd1204d0c"
+    },
+    "requiredHostPermissions": [],
+    "requiredPermissions": [
+      "storage",
+      "declarativeNetRequest",
+      "alarms",
+      "contextMenus",
+      "scripting",
+      "activeTab"
+    ]
+  },
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-1.0.8.package-binding.json",
+      "sha256": "2853b0d09ee3cb081b4828b0dcc654be65f54c9f8d95ab820a49959085293c9a"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": true,
+    "sourceEvidence": [],
+    "sourceRevision": "44dc0de97d01a44f1b14287e04260a51c2d84b0b",
+    "unpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "version": "1.0.8"
+  },
+  "realClientCoverage": [
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-gmail.json",
+        "sha256": "c098d5c4b832e37e0ccfab51fdefca68029722debf48722cf80ae645881b78aa"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "gmail",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-outlook.json",
+        "sha256": "96e82077993ee0fbecc9fcb4b8f936819e101ba67d80d99f4ec5e6b4cb5bd838"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "outlook",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-microsoft365.json",
+        "sha256": "a6b0151ca95abe50e0b6b2c10b854416f4313bf591727c2c088c3f544a6be24c"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "microsoft365",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-superhuman.json",
+        "sha256": "a1c09ca2784d3757c013c4ee1899628c1d2d7b7f6209b5875a1428baab2e32d9"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "superhuman",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-yahoo.json",
+        "sha256": "fe8abc2b7ecbdba3317866437df91137683d2717778fb033d5441d13b1496d45"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "yahoo",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-supplemental/coverage-protonmail.json",
+        "sha256": "696ee165c4f0675489c7a81f6a793d756ae74c6a5a3ffef5612ead83c97db44a"
+      },
+      "benignDetectionObserved": false,
+      "benignProbeInjected": true,
+      "benignRequestObserved": true,
+      "clientId": "protonmail",
+      "errors": [],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": true,
+      "trackerRequestObserved": false
+    }
+  ],
+  "recordedDate": "2026-08-16",
+  "review": {
+    "notes": [
+      "Machine-generated artifacts were checked for capture success, but methodology v2 requires a named human review.",
+      "Authenticated live mailbox UI was not exercised; controlled-origin fixtures cannot be promoted to real-client UI evidence.",
+      "Release-candidate 1.0.8 is not current-public; the official update service returned 1.0.6 on the recorded date."
+    ],
+    "reviewed": false,
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  "runId": "mailshade-1.0.8-2026-08-16-17e9cd76a66a",
+  "schemaVersion": "1.0.0"
+}

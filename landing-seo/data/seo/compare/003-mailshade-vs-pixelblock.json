@@ -1,0 +1,123 @@
+{
+  "slug": "mailshade-vs-pixelblock",
+  "vsName": "PixelBlock",
+  "vsTagline": "Gmail-focused simplicity versus opt-in multi-webmail scope",
+  "title": "Mailshade and PixelBlock: sourced comparison",
+  "description": "Compare Mailshade 1.1.0 and PixelBlock 2025.12.01 using current first-party sources. Product scope is documented; comparative test results are pending.",
+  "h1": "Mailshade and PixelBlock compared",
+  "lead": "PixelBlock's current Chrome Web Store listing describes a focused Gmail extension that blocks email tracking attempts and shows a red eye when it finds and blocks one. The listing records version 2025.12.01, updated December 1, 2025. Mailshade 1.1.0 targets a broader workflow: six opt-in webmail integrations, declarativeNetRequest rules for reviewed tracker endpoints, in-inbox detection, supported tracking-link warnings and local sender-level history. The PixelBlock listing does not link to a public source repository, while Mailshade makes source archives and checksums available; reviewers must match an archive to the exact tested package version. That is an auditability distinction, not efficacy evidence. Ratings and user counts change frequently and are deliberately excluded from the conclusion. The two pinned builds have not yet completed the same controlled fixtures, so claims about protection rate, link behavior, benign-image breakage or overall superiority remain pending. Gmail-only users may value PixelBlock's narrow interface, while people who use several webmail services may value Mailshade's declared scope.",
+  "body": "<h2>What PixelBlock documents</h2><p>The official listing is concise: PixelBlock is for Gmail, blocks email tracking attempts and displays a red eye when it finds and blocks one. This page no longer describes PixelBlock as warning-only or repeats an outdated rating.</p><h2>What Mailshade documents</h2><p>Mailshade declares six opt-in webmail integrations, reviewed endpoint DNR blocking, local detection history by sender and a choice before following supported tracking redirects. Mailshade separately makes source archives and checksums available; reviewers must match an archive to the exact tested package version.</p><h2>Differences a source review can establish</h2><ul><li><strong>Scope:</strong> PixelBlock names Gmail; Mailshade names six webmail integrations.</li><li><strong>Audit surface:</strong> Mailshade publishes source archives and checksums; PixelBlock's current store listing does not link a public repository.</li><li><strong>Reporting:</strong> PixelBlock advertises a red-eye marker; Mailshade additionally advertises local sender-level history.</li></ul><h2>What still needs measurement</h2><p>A store description cannot prove tracker recall, request cancellation or false-positive behavior. Those outcomes stay pending until both versions run against the same network-observed corpus.</p>",
+  "faq": [
+    {
+      "q": "Does PixelBlock block or only mark tracking attempts?",
+      "a": "Its current Chrome Web Store listing says it blocks email tracking attempts and displays a red eye when it finds and blocks one."
+    },
+    {
+      "q": "Does PixelBlock support webmail outside Gmail?",
+      "a": "The official listing describes PixelBlock as a Gmail extension. Mailshade declares opt-in integrations for six webmail surfaces, but benchmarked multi-client behavior is still pending."
+    },
+    {
+      "q": "Is PixelBlock source code publicly linked?",
+      "a": "The current Chrome Web Store listing does not link to a public source repository. Mailshade makes source archives and checksums available; reviewers must match an archive to the exact tested package version. This page does not infer behavior from that difference."
+    },
+    {
+      "q": "Which product blocks more Gmail trackers?",
+      "a": "There is no shared-corpus result yet. That question requires network observations from the same fixtures, Chrome version and comparable settings."
+    },
+    {
+      "q": "Why are store ratings omitted from the conclusion?",
+      "a": "Ratings and user counts change daily and measure user sentiment rather than blocking efficacy. The dated source record can still be checked directly through the listing."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "b10a06e6ad4a1d79c6eb711de18cd965d3e6124e9a86cb6a9528f060919619aa",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "PixelBlock",
+        "version": "2025.12.01",
+        "sourceUrl": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "Current versions and publisher-stated scope are sourced, but no blocking-rate, false-positive or overall comparative result is claimed before the shared run."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "PixelBlock Chrome Web Store listing",
+        "publisher": "PixelBlock",
+        "url": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "PixelBlock 2025.12.01 is described by its publisher as a Gmail extension that finds and blocks tracking attempts.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+        ]
+      },
+      {
+        "claim": "Mailshade 1.1.0 is the current public Chrome Web Store version. Mailshade also makes source archives and checksums available, which must be matched to the exact tested package version; PixelBlock's listing does not link a source repository.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+          "https://mailshade.org/source/",
+          "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+        ]
+      },
+      {
+        "claim": "Relative Gmail blocking recall and false-positive behavior remain unmeasured under the shared methodology.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-gmail",
+      "title": "Email tracker blocker for Gmail",
+      "kind": "platform"
+    },
+    {
+      "slug": "email-tracker-blocker-open-source",
+      "title": "Open-source blocker options",
+      "kind": "compare"
+    }
+  ]
+}

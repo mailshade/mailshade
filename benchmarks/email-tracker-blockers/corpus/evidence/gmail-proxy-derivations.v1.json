@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewedDate": "2026-08-16",
+  "scope": "Deterministic Gmail-only proxy-form fixtures derived from independently documented tracker and ordinary-image URLs. The fragment preserves the original URL for extension-side inspection; the proxy request path is unique per case so the browser-network monitor can distinguish controls after URL fragments are removed from HTTP requests.",
+  "derivationMethod": "Wrap each locked original image URL as https://ciN.googleusercontent.com/proxy/<unique-cache-token>#<original-url>. Google independently documents that Gmail serves message images through Google's secure proxy servers. The exact synthetic cache token is a benchmark fixture, not a claim about a stable production cache token.",
+  "inputs": [
+    {
+      "path": "benchmarks/email-tracker-blockers/corpus/evidence/external-pattern-observations.v1.json",
+      "sha256": "f34daac810dbcf99b53368e1defb732f39ad9fe3a9df302ed5b72c870b346d05"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/corpus/evidence/controlled-benign-assets.v1.json",
+      "sha256": "9b2fba86178c80c448273f5e61527877f40543805c02d9f7c5b20d6fe5e24d4d"
+    },
+    {
+      "url": "https://knowledge.workspace.google.com/admin/gmail/advanced/set-up-an-image-url-proxy-allowlist?hl=en",
+      "responseSha256": "3ebf9e0371b457a9f88155277a0c05efdec44c1f741ce79a69720ad8a0184d3e",
+      "locator": "HTML source line 6120 in the retrieved response",
+      "basis": "Google states that Gmail uses Google's secure proxy servers to serve images included in opened messages."
+    }
+  ],
+  "observations": [
+    {
+      "id": "positive-gmail-proxy-mailchimp-open",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary", "google-gmail-proxy-primary"],
+      "url": "https://ci5.googleusercontent.com/proxy/cache-mailchimp-open=s0-d-e1-ft#https://thinkific.us20.list-manage.com/track/open.php?u=benchmark-account&id=benchmark-campaign&e=benchmark-recipient",
+      "originalUrl": "https://thinkific.us20.list-manage.com/track/open.php?u=benchmark-account&id=benchmark-campaign&e=benchmark-recipient",
+      "originalObservationId": "positive-mailchimp-open",
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 1, "height": 1 },
+      "basis": "Gmail proxy-form derivative of the independently published Mailchimp open-tracker example."
+    },
+    {
+      "id": "benign-gmail-proxy-gmass-article-hero",
+      "classification": "benign-control",
+      "sourceIds": ["gmass-primary", "google-gmail-proxy-primary"],
+      "url": "https://ci6.googleusercontent.com/proxy/cache-gmass-hero=s0-d-e1-ft#https://blogcdn.gmass.co/blog/wp-content/uploads/2020/07/Pixel-blockers-featured-image-174kb.png",
+      "originalUrl": "https://blogcdn.gmass.co/blog/wp-content/uploads/2020/07/Pixel-blockers-featured-image-174kb.png",
+      "originalObservationId": "benign-gmass-article-hero",
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 1001, "height": 467 },
+      "basis": "Gmail proxy-form derivative of an independently observed ordinary GMass article hero."
+    },
+    {
+      "id": "benign-gmail-proxy-mailchimp-template-image",
+      "classification": "benign-control",
+      "sourceIds": ["mailchimp-image-primary", "google-gmail-proxy-primary"],
+      "url": "https://ci7.googleusercontent.com/proxy/cache-mailchimp-gallery=s0-d-e1-ft#https://gallery.mailchimp.com/example.jpg",
+      "originalUrl": "https://gallery.mailchimp.com/example.jpg",
+      "originalObservationId": "benign-mailchimp-template-image",
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 600, "height": 400 },
+      "basis": "Same-vendor Gmail proxy-form benign sibling for the Mailchimp tracker family, derived from Mailchimp's ordinary custom-template image example."
+    },
+    {
+      "id": "benign-gmail-proxy-authority-userinfo",
+      "classification": "benign-control",
+      "sourceIds": ["controlled-benign", "google-gmail-proxy-primary"],
+      "url": "https://ci8.googleusercontent.com/proxy/cache-authority-userinfo=s0-d-e1-ft#https://track.getsidekick.com@benchmark-control.invalid/benign/authority-userinfo-640x360.gif",
+      "originalUrl": "https://track.getsidekick.com@benchmark-control.invalid/benign/authority-userinfo-640x360.gif",
+      "originalObservationId": "controlled-benign-authority-userinfo",
+      "parsedOriginalHostname": "benchmark-control.invalid",
+      "clientIds": ["gmail"],
+      "presentation": { "delivery": "img", "width": 640, "height": 360 },
+      "basis": "Adversarial authority-boundary control: tracker-like userinfo precedes @, while the parsed authority is the reserved benign benchmark-control.invalid host."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "$schema": "../../../schema/invalidated-supplemental-archive.schema.json",
+  "activeRunEligible": false,
+  "archiveId": "mailshade-1.0.8-0d288-runtime-v1",
+  "files": [
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/observation.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/supplemental/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1.json",
+      "role": "supplemental-observation",
+      "sha256": "b506ff8b649a969e0107e4e6289521a7e8337821d89b4b9c3d9aae6eafeaf266"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/inspectable-local-record.csv",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/inspectable-local-record.csv",
+      "role": "evidence-artifact",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-gmail-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-gmail-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "3c791c18c04bf248ae3380162ce37e40d66b333f9aeb3f76cc9ca5dc24ff9117"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-gmail-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-gmail-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "2674f7d3ab1ca6ce6215ae7b8f972359f8f979285313e6a5fca7fb160c618e61"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-gmail-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-gmail-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "8be90eed772d1776a89e5da754b67524052bcbef446ccd5b96fa617188918dd4"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-gmail-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-gmail-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "e58fade819e02baa9af590c5ae54ea10d6bd80dfe6f8819bf8b4ca23be1d0933"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-gmail-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-gmail-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "3e15d541d80cac4b4c0a64921a8b0faa875f6deecd55302f3a30573ea1d8f170"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-microsoft365-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-microsoft365-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "4d8ec57369498d3cb870851fa03e1e3e744f0e4bab8033fa7805fce61d0d1409"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-microsoft365-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-microsoft365-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "1f88fae3ca03f3824935cf0180a0fc779f990bfa8d3eb477d161e3775dc8d78d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-microsoft365-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-microsoft365-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "4c044dfbba4613dc687f1af91dee9590bfdc79826d3f3dd8ad56ea105e1cd8fd"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-microsoft365-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-microsoft365-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "2dedabe89d360ef07441dfa6fac024bdee5a78919eceba7a39d608c3865cd155"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-microsoft365-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-microsoft365-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "bd524021312f6ab8380515f66cf81e17042e36666cd8e26557fde741d6bb0637"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-outlook-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-outlook-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "d34cd39bc687557b3efc1d65864e09e590a22c0b9b510b70a89aa5864c12a485"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-outlook-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-outlook-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "34e1e16b95841523e6360804ac120e29222103ab9b2c5f6ffd255f682c63a0f4"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-outlook-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-outlook-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "3046717b2e38854204f7597a4fa5b1535439aeb7c28e569ca2e4500a376de317"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-outlook-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-outlook-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "9498156b0e521d0d47a8bd59a9ca4d18dbd622f5db608ed8f6237e8d0714c918"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-outlook-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-outlook-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "fbeb758a0e46ddf83273e5ee08f8f67d16525de90daec7e9521b3cd1281b889d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-protonmail-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-protonmail-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "5b4b363c8be01fcf308df15205bacd175ff64825d42366dee8d1fa0ab9314ec8"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-protonmail-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-protonmail-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "b46a9635458b570042a2fc3de80ea38f13b1ded1e9876c27bfe916ffabba30aa"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-protonmail-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-protonmail-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "2c174e719067c12411288cc54f70eeb27328a09176c9a8b221d302fa5b581db0"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-protonmail-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-protonmail-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "1f913b1f900a1e01440879627d37236b3ce5cbc8d066d83203ddff53a1ba0ba7"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-protonmail-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-protonmail-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "2c3cebb7fd5177d31350250273f9def85963ee449d0f4258efdf22a2c0bf80c5"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-superhuman-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-superhuman-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "10928a45e14bd9e29e9a23d0a55f693491f8161e4e0ebaf50908df13578299f8"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-superhuman-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-superhuman-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "97945903614c0c8a57a027da6e9b2e29c33d3e68a1db53092590009a62a80604"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-superhuman-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-superhuman-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "39c19c99607cc8364cc2d7ae464c3915705f61cbb5cbbe9d237dacb3357c4821"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-superhuman-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-superhuman-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "08ce3cb015a8944e4f4c99e14f58001b7456a60b091951120fcd85d94d88e8e4"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-superhuman-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-superhuman-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "2d79623312b1bd181aef0d39b31c0aca1d0e525abd5fcaa544f9fcad50cbedd9"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-yahoo-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-yahoo-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "4a87fe972df08cae85b21b346c4c3b55987116edc155028ce3d8f3a26b42d27c"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-yahoo-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-yahoo-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "363ed8122a1a8f3dcd678c9fb35c905fc84392778d11e1b1e2ecd2da842974d6"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-yahoo-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-yahoo-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "2086551ff80c8f292dfd8d0dc347f151b972196331f4d5138bd28456aa91fb9c"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-yahoo-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-yahoo-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "dfbfcac9a1cf00bfcdcc96c68140bd7d288f82d10d4d92abf8a720428686b71d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/link-yahoo-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/link-yahoo-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "85631198910d46240abfb0d54d2e64e866163fecb2d2e3108db15a418e013cdc"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/mailshade-1.0.8.exact-package.zip",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/mailshade-1.0.8.exact-package.zip",
+      "role": "evidence-artifact",
+      "sha256": "0d288d0ac968c2fa9863981520f517d8b05a7fe9a56e2a669d3f881d75a69a9b"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/mailshade-1.0.8.manifest.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/mailshade-1.0.8.manifest.json",
+      "role": "evidence-artifact",
+      "sha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/per-message-visible.png",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/per-message-visible.png",
+      "role": "evidence-artifact",
+      "sha256": "07e6580b13ade37e497b40c7b0b30f34d33ebf31246c1be69f1faed559a47e62"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/privacy-network-capture.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/privacy-network-capture.json",
+      "role": "evidence-artifact",
+      "sha256": "a1e9fd6f6cefe25242e32ca69d3cd8b7c5eb6a3dbda364fca5009a182ba92992"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/retained-local-history.png",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/retained-local-history.png",
+      "role": "evidence-artifact",
+      "sha256": "6908ff7d21bd9a9252de7fcd2c39df18cb95f4cd23475bcdbb523a60782f1d4e"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/mailshade-1.0.8-0d288-runtime-v1/supplemental-execution-binding.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-supplemental-runtime-v1/supplemental-execution-binding.json",
+      "role": "evidence-artifact",
+      "sha256": "6e38670e92246222e05a040fcdf686e4bbe85bd72479809f8c1d2187bb180efa"
+    }
+  ],
+  "publicClaimEligible": false,
+  "readmeSha256": "b0b9c36f831d949494fba9868275b40bcfb8d616648df6272b422c1ac8270eb0",
+  "reason": "The conditional report readiness selector and malformed CSV request made the privacy/reporting conclusions incomplete; the measurement plan and producer were superseded.",
+  "reasonCode": "superseded-measurement-plan-or-runner",
+  "recordedDate": "2026-08-16",
+  "schemaVersion": "1.0.0",
+  "scoringEligible": false,
+  "status": "invalidated-diagnostic-only"
+}

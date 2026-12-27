@@ -1,0 +1,62 @@
+{
+  "evidence": {
+    "authenticatedLiveWebmailUiExercised": false,
+    "kind": "controlled-origin-dom-fixture",
+    "limitation": "Controlled webmail-origin DOM fixture only; authenticated live mailbox UI was not exercised, so realClientUiReady is intentionally false.",
+    "originCaptures": [
+      {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-microsoft365-outlook.office.com.network.json",
+        "sha256": "b3f78d0efbefb01fef7eaf38cbcf94771c3daa346018822da45edd4fa1f1f91b"
+      },
+      {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-microsoft365-outlook.office365.com.network.json",
+        "sha256": "b1ff1840a2703acc0af6e99de56d058029382d2609bf17ecfff6445faea51609"
+      }
+    ],
+    "sourceObservation": {
+      "path": "benchmarks/email-tracker-blockers/results/observed/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun.json",
+      "sha256": "69a659033bb20df2027e93649ff988be2a0e8ada0b7c6349d9571c046d812bcb"
+    }
+  },
+  "evidenceType": "real-client-coverage",
+  "facts": {
+    "benignDetectionObserved": false,
+    "benignProbeInjected": true,
+    "benignRequestObserved": true,
+    "clientId": "microsoft365",
+    "errors": [],
+    "realClientUiReady": false,
+    "supported": true,
+    "trackerProbeInjected": true,
+    "trackerRequestObserved": false
+  },
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-1.0.8.package-binding.json",
+      "sha256": "2853b0d09ee3cb081b4828b0dcc654be65f54c9f8d95ab820a49959085293c9a"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": true,
+    "sourceEvidence": [],
+    "sourceRevision": "44dc0de97d01a44f1b14287e04260a51c2d84b0b",
+    "unpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "version": "1.0.8"
+  },
+  "runId": "mailshade-1.0.8-2026-08-16-17e9cd76a66a",
+  "schemaVersion": "1.0.0"
+}
+

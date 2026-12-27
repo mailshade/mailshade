@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/pixel-quality-corpus.schema.json",
+  "schemaVersion": "2.0.0",
+  "corpusId": "mailshade-rule-conformance-v2",
+  "publishedDate": "2026-08-16",
+  "evidenceKind": "source-derived-rule-conformance",
+  "rankingEligible": false,
+  "aggregationUnit": "none",
+  "sourceFormat": "generated-rule-catalog",
+  "probeSemantics": "source-derived-synthetic-intercepted-not-captured-mailbox-traffic",
+  "source": {
+    "path": "src/core/__tests__/fixtures/tracker-rules.v2.json",
+    "sha256": "902f6fe59059f7e9da4bcbd16a2a0194c6e4cbc0d7fc9a467894df991d129ebe",
+    "generatorPath": "scripts/generate-tracker-rules.mjs",
+    "generatorSha256": "fe4cdd101860d86ed9264bf1bccc30a53e1937cf1ec1e139628e365ed9c4722d"
+  },
+  "provenancePolicy": "Generated probes test the packaged Mailshade rule catalog only. They are a non-comparative conformance suite: repeated aliases, generated endpoints and synthetic same-host nonmatches never contribute to a product ranking.",
+  "protocol": {
+    "resourceType": "image",
+    "clients": [
+      { "id": "gmail", "familyId": "google", "origins": ["https://mail.google.com"] },
+      {
+        "id": "outlook",
+        "familyId": "microsoft",
+        "origins": ["https://outlook.live.com"]
+      },
+      {
+        "id": "microsoft365",
+        "familyId": "microsoft",
+        "origins": ["https://outlook.office.com", "https://outlook.office365.com"]
+      },
+      {
+        "id": "superhuman",
+        "familyId": "superhuman",
+        "origins": ["https://mail.superhuman.com"]
+      },
+      { "id": "yahoo", "familyId": "yahoo", "origins": ["https://mail.yahoo.com"] },
+      {
+        "id": "protonmail",
+        "familyId": "proton",
+        "origins": ["https://mail.proton.me"]
+      }
+    ],
+    "networkSafety": "Every target and control is intercepted before dispatch; no probe is intentionally sent to a listed third-party host"
+  }
+}

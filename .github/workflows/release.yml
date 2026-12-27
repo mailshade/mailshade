@@ -1,0 +1,249 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: read
+
+concurrency:
+  # Shared with cws-publish.yml. This serializes active production mutations.
+  # It cannot reserve the CWS draft after this workflow has completed, so the
+  # runbook forbids another release upload until this receipt is resolved.
+  group: mailshade-production-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: verify and package immutable release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (with full history for tag context)
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+        with:
+          version: 9.15.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify immutable tag/version/changelog contract
+        run: pnpm check:release-tag
+
+      - name: Extension quality gates
+        run: |
+          pnpm format:check
+          pnpm lint
+          pnpm compile
+          pnpm check:rules
+          pnpm check:inbox-ads
+          pnpm check:i18n
+          pnpm check:hawk
+          pnpm test:coverage
+
+      - name: Verify webhook service
+        run: |
+          pnpm --dir apps/webhook install --frozen-lockfile
+          pnpm --dir apps/webhook typecheck
+          pnpm --dir apps/webhook test:coverage
+          pnpm --dir apps/webhook build
+
+      - name: Verify SEO source build
+        run: |
+          pnpm --dir landing-seo install --frozen-lockfile
+          pnpm --dir landing-seo seo:validate
+          pnpm --dir landing-seo exec tsc --noEmit
+          pnpm --dir landing-seo build
+
+      - name: Build extension
+        run: pnpm build
+
+      - name: Verify extension bundle and CWS metadata contracts
+        run: |
+          pnpm check:bundle
+          pnpm check:cws-metadata
+
+      - name: Install Chromium for packed and end-to-end smoke tests
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run extension end-to-end suite
+        run: xvfb-run -a pnpm test:e2e
+
+      - name: Zip extension
+        run: pnpm zip
+
+      - name: Smoke-test packed extension
+        run: xvfb-run -a pnpm check:zip
+
+      - name: Verify store assets and copy
+        run: pnpm store:check
+
+      - name: Write artifact checksums
+        run: cd .output && shasum -a 256 *-chrome.zip > SHA256SUMS
+
+      - name: Verify immutable CWS package provenance
+        run: |
+          VERSION="$(node -p "JSON.parse(require('fs').readFileSync('package.json','utf8')).version")"
+          node --experimental-strip-types scripts/release/cws-submit.ts \
+            --dry-run \
+            --tag "${{ github.ref_name }}" \
+            ".output/mailshade-${VERSION}-chrome.zip"
+
+      - name: Build corresponding AGPL source archive
+        run: pnpm build:source-archive -- "${{ github.ref_name }}"
+
+      - name: Upload immutable release artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mailshade-${{ github.ref_name }}-chrome
+          path: |
+            .output/*-chrome.zip
+            .output/SHA256SUMS
+            .output/cws-submit-dry-run.json
+            .output/cws-metadata-contract.json
+            site/downloads/mailshade-source.tar.gz
+            site/downloads/mailshade-source.tar.gz.sha256
+            site/downloads/mailshade-v*-source.tar.gz
+            site/downloads/mailshade-v*-source.tar.gz.sha256
+          retention-days: 90
+          if-no-files-found: error
+          include-hidden-files: true
+
+  publish_source:
+    name: publish corresponding AGPL source
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Checkout release tag
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Download immutable release artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: mailshade-${{ github.ref_name }}-chrome
+          path: .
+
+      - name: Configure corresponding-source publication key
+        env:
+          DEPLOY_PRIVATE_KEY: ${{ secrets.VPS_DEPLOY_KEY }}
+          DEPLOY_HOST: ${{ secrets.VPS_HOST }}
+          DEPLOY_IP: ${{ secrets.VPS_IP }}
+          DEPLOY_USER: ${{ secrets.VPS_USER }}
+          DEPLOY_PATH: ${{ secrets.VPS_DEPLOY_PATH }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          test -n "$DEPLOY_PRIVATE_KEY"
+          test -n "$DEPLOY_USER"
+          test -n "$DEPLOY_PATH"
+          test -n "$DEPLOY_HOST$DEPLOY_IP"
+          test -n "$DEPLOY_KNOWN_HOSTS"
+          KEY_PATH="$RUNNER_TEMP/mailshade-source-deploy-key"
+          KNOWN_HOSTS_PATH="$RUNNER_TEMP/mailshade-source-known-hosts"
+          install -m 600 /dev/null "$KEY_PATH"
+          install -m 600 /dev/null "$KNOWN_HOSTS_PATH"
+          printf '%s\n' "$DEPLOY_PRIVATE_KEY" > "$KEY_PATH"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$KNOWN_HOSTS_PATH"
+          ssh-keygen -l -f "$KNOWN_HOSTS_PATH" >/dev/null
+          echo "VPS_DEPLOY_KEY=$KEY_PATH" >> "$GITHUB_ENV"
+          echo "VPS_KNOWN_HOSTS_FILE=$KNOWN_HOSTS_PATH" >> "$GITHUB_ENV"
+
+      - name: Publish and verify immutable corresponding source
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_IP: ${{ secrets.VPS_IP }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+          VPS_DEPLOY_PATH: ${{ secrets.VPS_DEPLOY_PATH }}
+        run: bash scripts/deploy-source.sh "${{ github.ref_name }}"
+
+  cws_upload:
+    name: upload CWS package without publishing
+    needs: [build, publish_source]
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Checkout release tag
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+        with:
+          version: 9.15.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Download immutable release artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: mailshade-${{ github.ref_name }}-chrome
+          path: .
+
+      - name: Upload package and create immutable receipt
+        env:
+          CWS_EXTENSION_ID: opdjbaphkkfkngiaafcdaommanebfamn
+          CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
+          CWS_CLIENT_ID: ${{ secrets.CWS_CLIENT_ID }}
+          CWS_CLIENT_SECRET: ${{ secrets.CWS_CLIENT_SECRET }}
+          CWS_REFRESH_TOKEN: ${{ secrets.CWS_REFRESH_TOKEN }}
+        run: |
+          VERSION="$(node -p "JSON.parse(require('fs').readFileSync('package.json','utf8')).version")"
+          node --experimental-strip-types scripts/release/cws-submit.ts \
+            --upload-only \
+            --receipt .output/cws-upload-receipt.json \
+            --tag "${{ github.ref_name }}" \
+            ".output/mailshade-${VERSION}-chrome.zip"
+
+      - name: Upload CWS phase receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mailshade-${{ github.ref_name }}-cws-receipt
+          path: .output/cws-upload-receipt.json
+          retention-days: 90
+          if-no-files-found: error
+          include-hidden-files: true
+
+      - name: Write Dashboard approval checklist
+        run: |
+          cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          ## Package uploaded; it has not been submitted for review
+
+          Before manually running the **CWS publish** workflow:
+
+          1. Open the existing item `opdjbaphkkfkngiaafcdaommanebfamn`.
+          2. Save Listing, Privacy practices, and Distribution.
+          3. Confirm every permission/host justification, 8 data types YES,
+             Health NO, all three Limited Use certifications, privacy URL,
+             Public/Free/All regions, and Contains in-app purchases.
+          4. Confirm the Dashboard package version matches `${{ github.ref_name }}`
+             without the leading `v`.
+          5. Dispatch **CWS publish** with release tag `${{ github.ref_name }}`,
+             release run ID `${{ github.run_id }}`, and the version shown in
+             the Dashboard.
+
+          Do not push another release tag before this upload is submitted or
+          deliberately abandoned. The CWS item has one mutable draft and the
+          API cannot prove its ZIP hash during the manual gap.
+          EOF

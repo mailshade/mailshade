@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/invalidated-run-archive.schema.json",
+  "schemaVersion": "1.0.0",
+  "archiveId": "mailshade-1.0.8-post-freeze-holdout-v1-invalidated",
+  "recordedDate": "2026-08-16",
+  "status": "invalidated-diagnostic-only",
+  "reasonCode": "missing-product-setup-driver-readiness-calibration",
+  "reason": "The v1 runner did not execute the product setup driver, verify permissions, prove runtime readiness or calibrate product-visible detection before recording rows.",
+  "scoringEligible": false,
+  "activeRunEligible": false,
+  "publicClaimEligible": false,
+  "readmeSha256": "c185b37b616e085a6369d3c33a5d2130ba9a77111df584ddc34b7c779f0a5dbf",
+  "files": [
+    {
+      "role": "observation",
+      "originalPath": "benchmarks/email-tracker-blockers/results/observed/mailshade-1.0.8-post-freeze-holdout.json",
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-holdout-runs/2026-08-16/mailshade-1.0.8-post-freeze-holdout.observation.json",
+      "sha256": "05f90a0e0e637fd24f0f1083dc65ce779fe24677fbcc03597a565f3ae2d7f7b1"
+    },
+    {
+      "role": "derived-report",
+      "originalPath": "benchmarks/email-tracker-blockers/results/reports/mailshade-1.0.8-post-freeze-holdout.report.json",
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-holdout-runs/2026-08-16/mailshade-1.0.8-post-freeze-holdout.report.json",
+      "sha256": "7dcfb1355147a61507a843658bbff052d5e2f06386156036763f66248d269bfb"
+    }
+  ]
+}

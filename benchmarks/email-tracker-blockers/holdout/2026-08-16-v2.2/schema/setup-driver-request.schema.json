@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mailshade.setup-driver-request.v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "nonce", "fresh_profile", "cdp_endpoint", "run_workspace", "candidate_extension", "candidate_package_sha256", "candidate_extension_tree_sha256", "setup_driver_sha256", "browser_executable_sha256", "browser_bundle_sha256", "permitted_clients"],
+  "properties": {
+    "schema_version": {"const": "mailshade.setup-driver-request.v2"},
+    "nonce": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "fresh_profile": {"type": "string"},
+    "cdp_endpoint": {"type": "string", "pattern": "^http://127\\.0\\.0\\.1:[0-9]+$"},
+    "run_workspace": {"type": "string"},
+    "candidate_extension": {"type": "string"},
+    "candidate_package_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "candidate_extension_tree_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "setup_driver_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "browser_executable_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "browser_bundle_sha256": {"const": "537e47468144e4df77eefeaea6e54f23f0959ba4f572efe845857e4022bbfc77"},
+    "permitted_clients": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "oneOf": [
+          {"const": {"id": "gmail-web", "origin": "https://mail.google.com"}},
+          {"const": {"id": "outlook-consumer-web", "origin": "https://outlook.live.com"}},
+          {"const": {"id": "m365-outlook-web", "origin": "https://outlook.office.com"}},
+          {"const": {"id": "superhuman-web", "origin": "https://mail.superhuman.com"}},
+          {"const": {"id": "yahoo-mail-web", "origin": "https://mail.yahoo.com"}},
+          {"const": {"id": "proton-mail-web", "origin": "https://mail.proton.me"}}
+        ]
+      }
+    }
+  }
+}

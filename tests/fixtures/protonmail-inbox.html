@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>protonmail-inbox fixture</title>
+  <style>
+    body { font: 13px 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; margin: 16px; }
+    [data-shortcut-target="item-container"] { display: grid; grid-template-columns: 220px 1fr; gap: 12px; padding: 8px 12px; border-bottom: 1px solid #d8d8d8; }
+    [data-testid="message-row:sender"] { font-weight: 600; color: #6d4aff; }
+    [data-testid="message-row:sender-address"] { font-size: 11px; color: #6b7280; }
+    [data-testid="message-view"] { padding: 16px; border: 1px solid #d8d8d8; border-radius: 6px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Mailshade fixture — ProtonMail (mail.proton.me)</h1>
+
+  <!-- ProtonMail's row container is `[data-shortcut-target="item-container"]`,
+       the sender display name lives in `[data-testid="message-row:sender"]`
+       and the address (when shown) in `[data-testid="message-row:sender-address"]`.
+       NOTE: pixel-blocking value is constrained because Proton's image
+       proxy is on by default; link-tracker rewriting still applies. -->
+  <div role="list" aria-label="Inbox">
+    <div data-shortcut-target="item-container"
+         aria-label="Mailchimp News, Black Friday is here">
+      <div>
+        <span data-testid="message-row:sender" title="news1@list-manage.com">Mailchimp News</span>
+        <span data-testid="message-row:sender-address" title="news1@list-manage.com">news1@list-manage.com</span>
+      </div>
+      <div>Black Friday is here — 50% off everything</div>
+    </div>
+
+    <div data-shortcut-target="item-container"
+         aria-label="Constant Contact, Monthly digest">
+      <div>
+        <span data-testid="message-row:sender">Constant Contact</span>
+        <span data-testid="message-row:sender-address">hello@cclink.net</span>
+      </div>
+      <div>Your monthly digest, May 2026</div>
+    </div>
+
+    <div data-shortcut-target="item-container"
+         aria-label="HubSpot Marketing, 3 ways AI">
+      <div>
+        <span data-testid="message-row:sender">HubSpot Marketing</span>
+        <span data-testid="message-row:sender-address">HubSpot &lt;updates@hubspotemail.net&gt;</span>
+      </div>
+      <div>3 ways AI is changing your team</div>
+    </div>
+
+    <div data-shortcut-target="item-container"
+         aria-label="Klaviyo Sender, Cart reminder">
+      <div>
+        <span data-testid="message-row:sender" title="sales@klaviyomail.com">Klaviyo Sender</span>
+      </div>
+      <div>Reminder: cart left behind 🛒</div>
+    </div>
+  </div>
+
+  <!-- Opened email view -->
+  <section data-testid="message-view">
+    <p>Hello — your weekly digest is here.</p>
+    <img src="https://list-manage.com/track/open.php?u=demo" width="1" height="1" alt="">
+  </section>
+</body>
+</html>

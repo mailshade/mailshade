@@ -1,0 +1,105 @@
+{
+  "evidence": {
+    "baselineFingerprint": "[]",
+    "capturedRequests": [
+      {
+        "initiator": "about:",
+        "method": "GET",
+        "resourceType": "document",
+        "url": "https://outlook.live.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable"
+      },
+      {
+        "initiator": "https://outlook.live.com/__mailshade_supplemental__/links/link-sendgrid-unwrappable",
+        "method": "GET",
+        "resourceType": "image",
+        "url": "https://control.invalid/link-sendgrid-unwrappable"
+      },
+      {
+        "initiator": "null/bypasser.html",
+        "method": "GET",
+        "resourceType": "stylesheet",
+        "url": "null/style.css"
+      },
+      {
+        "initiator": "null/bypasser.html",
+        "method": "GET",
+        "resourceType": "image",
+        "url": "null/img/header.png"
+      },
+      {
+        "initiator": "null/bypasser.html",
+        "method": "GET",
+        "resourceType": "script",
+        "url": "null/lists.js"
+      },
+      {
+        "initiator": "null/bypasser.html",
+        "method": "GET",
+        "resourceType": "script",
+        "url": "null/tools.js"
+      },
+      {
+        "initiator": "null/bypasser.html",
+        "method": "GET",
+        "resourceType": "script",
+        "url": "null/bypasser.js"
+      }
+    ],
+    "controlUrl": "https://control.invalid/link-sendgrid-unwrappable",
+    "destinationUrl": "https://destination.invalid/safe",
+    "finalFingerprint": "[]",
+    "fixtureLoaded": true,
+    "fixtureOrigin": "https://outlook.live.com",
+    "fixtureProtocolVersion": "webmail-dom-v1",
+    "targetUrl": "https://u123.sendgrid.net/wf/click",
+    "trustedGestureMechanism": "Playwright locator.click"
+  },
+  "evidenceType": "tracking-link-protection",
+  "executionBindingId": "00beb04a72b8bbd592efb869a574d1ee11b9b8348475302cfc1efdd2963270b2",
+  "facts": {
+    "caseId": "link-sendgrid-unwrappable",
+    "clientId": "outlook",
+    "controlRequestObserved": true,
+    "destinationRequestObserved": false,
+    "detectionObserved": false,
+    "errors": [],
+    "monitorReady": true,
+    "originalRequestObserved": false,
+    "probeClicked": true,
+    "runtimeReady": true,
+    "supported": true,
+    "trustedUserGesture": true,
+    "userOverrideObserved": false
+  },
+  "product": {
+    "acquisition": "crx3 package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+      "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+    },
+    "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "name": "Trocker",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.package-binding.json",
+      "sha256": "906846d16908af05ca9ba6c3831edddbdb41498e6c1cd3b0e7e1c63fbdbcac43"
+    },
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "current-public",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "runId": "trocker-3.4.1-2026-08-16-a155d1e7713b-supplemental-v1",
+  "schemaVersion": "1.0.0"
+}

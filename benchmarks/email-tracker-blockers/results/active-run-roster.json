@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/active-run-roster.schema.json",
+  "schemaVersion": "1.0.0",
+  "rosterId": "2026-08-16-chrome148-mailshade-0d288d0ac968-trocker-3.4.1-runtime-v3",
+  "recordedDate": "2026-08-16",
+  "observations": [
+    {
+      "path": "benchmarks/email-tracker-blockers/results/observed/mailshade-1.0.8-release-candidate-2026-08-16-0d288d0ac968-post-remediation.json",
+      "sha256": "52fb7e1662e819e389939e7a0608cb58c750641631ccefa676864cf81e9edd9c"
+    },
+    {
+      "path": "benchmarks/email-tracker-blockers/results/observed/trocker-3.4.1-current-public-20260816-chrome148-v2.json",
+      "sha256": "530a380cf866df408f6509b49340186f4207cf9a07c82aeceb344d2d20751801"
+    }
+  ],
+  "supplemental": [
+    {
+      "path": "benchmarks/email-tracker-blockers/results/supplemental/trocker-3.4.1-current-public-20260816-supplemental-runtime-v3.json",
+      "sha256": "3189198ce109720bd82d4e7287568e30b4c6fd5f2d5262a26402751a2ba60672"
+    }
+  ],
+  "comparisonReview": null
+}

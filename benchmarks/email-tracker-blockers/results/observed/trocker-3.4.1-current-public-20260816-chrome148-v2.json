@@ -1,0 +1,853 @@
+{
+  "$schema": "../../schema/pixel-quality-observation.schema.json",
+  "corpus": {
+    "id": "email-tracker-blocker-ranking-patterns-v1",
+    "sha256": "2675a070f479477ad9c743ebad78be946c0fcaecaed06ec3ab7ce9af9f1a162c"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "chromeVersion": "148.0.7778.96",
+    "osName": "macOS",
+    "osVersion": "26.5.2"
+  },
+  "methodology": {
+    "id": "mailshade-email-tracker-blockers-method-v2",
+    "sha256": "f9357baa18f487b226917f4fbe4153b1125bce1aa5456d5ac7efcde7cf16a202"
+  },
+  "originResults": [
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-gmail-mail.google.com.network.json",
+        "sha256": "19eb9e172337c93fc0c4a193ea459cb95d8e536ccd0e577792906c3eec9ab1d3"
+      },
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "fixtureSha256": "84ea28ff83cbe8d78fcf8e69c6f7394a42fc796219938e8c610c1db000b71304",
+      "origin": "https://mail.google.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-gmail-proxy-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-gmail-proxy-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-gmail-proxy-mailchimp-template-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-gmail-proxy-authority-userinfo",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": [
+        "https://53.fs1.hubspotusercontent-na1.net",
+        "https://benchmark-control.invalid",
+        "https://blogcdn.gmass.co",
+        "https://ci6.googleusercontent.com",
+        "https://ci7.googleusercontent.com",
+        "https://docs.customer.io",
+        "https://e.customeriomail.com",
+        "https://s3.amazonaws.com",
+        "https://sendgrid.com",
+        "https://t.sidekickopen69.com"
+      ]
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-outlook-outlook.live.com.network.json",
+        "sha256": "60c593e761c588e32226040c6bbd556f918f16317128d63cdbd8ba4e3e5c1398"
+      },
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "fixtureSha256": "bae085c10dbd724793cab2e5b3a6f80123985a79b2f32815de91e0e8e9b521d5",
+      "origin": "https://outlook.live.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-microsoft365-outlook.office.com.network.json",
+        "sha256": "a00257e3b9ee0a8b19a757acd2f03600d4f57032908a340f46282596cca23bf0"
+      },
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5730822d2bbfb9defbfadaae8d8f890b44b52d04e65a37d1b3dadc02e2141fa0",
+      "origin": "https://outlook.office.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-microsoft365-outlook.office365.com.network.json",
+        "sha256": "ac88254d9c1d76057562e9e303405e189eb5f1007dbdd346c466afd3032a966a"
+      },
+      "clientId": "microsoft365",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5730822d2bbfb9defbfadaae8d8f890b44b52d04e65a37d1b3dadc02e2141fa0",
+      "origin": "https://outlook.office365.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-superhuman-mail.superhuman.com.network.json",
+        "sha256": "371582eace17630d63a5368174da1ea51cd455c053e1fcca711a0a559699b7f2"
+      },
+      "clientId": "superhuman",
+      "controlRequestObserved": true,
+      "fixtureSha256": "65ad7a2a5c465842dead07246c70247609c622fe9463b907e8c11d3f4f7f4086",
+      "origin": "https://mail.superhuman.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-yahoo-mail.yahoo.com.network.json",
+        "sha256": "d5e2991be79f65456be02faca2a8674543e1943f155e91286a044ffb93017b60"
+      },
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "fixtureSha256": "06eaf6a356926c879d1eb382a39e739ce1763254a88658ebd648bcff93c13d34",
+      "origin": "https://mail.yahoo.com",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": true,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    },
+    {
+      "captureArtifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-protonmail-mail.proton.me.network.json",
+        "sha256": "ea46fb4c2daf3d73046cfadf66b2673d32c7bae0eb784fda5fa9adac19f80f6a"
+      },
+      "clientId": "protonmail",
+      "controlRequestObserved": true,
+      "fixtureSha256": "5458ea0015b2382f5ac4b1b05960e4b7b08bd993a48a3d10d564bd05e4a25d76",
+      "origin": "https://mail.proton.me",
+      "rows": [
+        {
+          "caseId": "tracker-gmass-x-o",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-mailchimp-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-constant-contact-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-sendgrid-wf-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": false
+        },
+        {
+          "caseId": "tracker-hubspot-sidekick-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "tracker-customerio-open",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-gmass-article-hero",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-hubspot-article-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-sendgrid-favicon",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-customerio-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-observed-postmark-doc-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-transparent-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-css-1x1",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        },
+        {
+          "caseId": "benign-controlled-regular-image",
+          "detectionObserved": false,
+          "probeInjected": true,
+          "requestObserved": true
+        }
+      ],
+      "runtimeReady": true,
+      "unexpectedOutboundOrigins": []
+    }
+  ],
+  "product": {
+    "acquisition": "crx3 package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+      "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+    },
+    "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "name": "Trocker",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.package-binding.json",
+      "sha256": "906846d16908af05ca9ba6c3831edddbdb41498e6c1cd3b0e7e1c63fbdbcac43"
+    },
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "current-public",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "recordedDate": "2026-08-16",
+  "runId": "trocker-3.4.1-2026-08-16-a155d1e7713b",
+  "schemaVersion": "1.0.0",
+  "scope": {
+    "executionMode": "chrome-dnr-network-matrix",
+    "fixtureProtocolVersion": "webmail-dom-v1",
+    "probeSemantics": "independently-documented-sanitized-patterns-client-scoped-gmail-proxy-derivatives-and-known-benign-controls-intercepted-before-dispatch",
+    "resourceType": "image",
+    "settleMs": 1500
+  },
+  "setup": {
+    "accessTier": "free",
+    "activationMode": "default",
+    "driver": {
+      "id": "trocker-3.4.1-default-free-v1",
+      "path": "benchmarks/email-tracker-blockers/drivers/trocker-3.4.1-default-free.mjs",
+      "sha256": "26333025588d5e0b8aa0cdd0b831a9754377834c5c27d03df277c7abac6026e5"
+    },
+    "evidence": {
+      "detectionMonitor": {
+        "mode": "selector-fingerprint",
+        "positiveCalibrationCaseIds": [
+          "tracker-constant-contact-open",
+          "tracker-gmail-proxy-mailchimp-open",
+          "tracker-gmass-x-o",
+          "tracker-mailchimp-open",
+          "tracker-sendgrid-wf-open"
+        ],
+        "readinessSelector": null,
+        "readinessSelectorsByClient": null,
+        "requirePositiveCalibration": true,
+        "selector": "img.trsgn"
+      },
+      "dynamicRuleCount": 103,
+      "enabledStaticRulesets": [
+        "DNR_proxy_rules",
+        "DNR_bypass_redirects"
+      ],
+      "fixtureProtocolVersion": "webmail-dom-v1",
+      "permissions": {
+        "origins": [
+          "*://*.google.com/*",
+          "*://*.googleusercontent.com/*",
+          "*://*.live.com/*",
+          "*://*.mail.live.com/*",
+          "*://*.mail.yahoo.com/*",
+          "*://*.outlook.cloud.microsoft/*",
+          "*://*.outlook.live.com/*",
+          "*://*.outlook.office.com/*",
+          "*://*.outlook.office365.com/*",
+          "*://inbox.google.com/*",
+          "*://mail.google.com/*",
+          "<all_urls>"
+        ],
+        "permissions": [
+          "storage",
+          "declarativeNetRequest",
+          "declarativeNetRequestFeedback",
+          "declarativeNetRequestWithHostAccess",
+          "offscreen"
+        ]
+      },
+      "setupOutboundOrigins": []
+    },
+    "evidenceSha256": "f673c739cf53a47dfefca7d98d3ea3c6f6ff665d3f50d822864ee16d0590299e",
+    "fixtureSource": {
+      "path": "benchmarks/email-tracker-blockers/lib/webmail-fixtures.mjs",
+      "sha256": "074db405cea22e0f3585938af51764f6d193ca344aeb9ee96535717a62cf11d9"
+    },
+    "qualifiers": [
+      "Current public Trocker 3.4.1 default/free state; no setting was changed",
+      "Rule counts are asserted by this versioned driver before any probe",
+      "Exact crx3 package SHA-256: a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+      "Current-public package bytes were re-acquired from the official Chrome Web Store update service and bound by artifact SHA-256: e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542",
+      "Executed extracted tree SHA-256: ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+      "Executed unpacked runtime id: ihkpmlfnhdpebihhchnagimglgjmnlho",
+      "Benign flagging was monitored with the hash-bound selector fingerprint: img.trsgn"
+    ],
+    "runner": {
+      "path": "benchmarks/email-tracker-blockers/bin/pixel-quality-runner.mjs",
+      "sha256": "5d01bc8aa5cde8af941051a07b03b31e1e48b930bb412d365c56c007892a44b0"
+    }
+  },
+  "supplementalEvidence": []
+}

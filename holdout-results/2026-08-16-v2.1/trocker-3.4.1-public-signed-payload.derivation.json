@@ -1,0 +1,63 @@
+{
+  "schema_version": "mailshade.holdout-derived-crx3-payload.v1",
+  "created_at": "2026-08-16T23:37:00Z",
+  "purpose": "Preserve the cryptographic derivation of the ZIP-only v2.1 holdout candidate from the exact signed Chrome Web Store CRX3 bytes.",
+  "caveat": "The sealed v2.1 runner accepts ZIP input only. Its candidate binding is therefore the derived ZIP payload SHA-256, not the full signed CRX SHA-256. This sidecar proves that the supplied ZIP bytes are exactly the payload authenticated by the verified CRX3 proofs; it does not replace the full-CRX package identity.",
+  "source_crx": {
+    "path": "/tmp/mailshade-trocker-3.4.1-current-public.crx",
+    "format": "crx3",
+    "size_bytes": 87947,
+    "sha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "header_size_bytes": 1309,
+    "header_sha256": "595b0053d4cae9cf74a7894ffb57f674ad64546b7ff394a4318bb4d67859410f",
+    "payload_offset_bytes": 1321
+  },
+  "signed_identity": {
+    "extension_id": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "crx_id_hex": "19e9548bbcce4036e112ada63ad61231",
+    "crx_id_sha256": "5df57ed39dbe570fd82280009c31e12b5cb7c1ead223275363438d84a5d50800",
+    "signed_header_data_size_bytes": 18,
+    "signed_header_data_sha256": "d53a888a49d42cb705dd28c158ae9101931cbd86f9ba83add4cfd32ec76becf3"
+  },
+  "developer_signature": {
+    "verified": true,
+    "algorithm": "rsa-pkcs1-sha256",
+    "proof_message_size_bytes": 556,
+    "proof_message_sha256": "b83b0da4c00b950c476ca9bddaa6e4799dc1ca5d2d379f532217217cc856559d",
+    "public_key_size_bytes": 294,
+    "public_key_sha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+    "signature_size_bytes": 256,
+    "signature_sha256": "1a64a330da4ed022b24b1705710b6c9324c2e2d9553dc5b8853e6d5e7c1a1d96"
+  },
+  "additional_verified_proofs": [
+    {
+      "algorithm": "rsa-pkcs1-sha256",
+      "proof_message_size_bytes": 556,
+      "proof_message_sha256": "db3b40f4bbcebd4b495039d83e8d9c997d3a0314111bebd69747dc47bdef097e",
+      "public_key_size_bytes": 294,
+      "public_key_sha256": "b5e4096227b83f82101fc2aa49f2a251accde3d98471464dd17d1819b43786b0",
+      "signature_size_bytes": 256,
+      "signature_sha256": "b84b165e5492597b180c72e64210d930bd653f7b0a265397e5a3c866cc3c2afd"
+    },
+    {
+      "algorithm": "ecdsa-p256-sha256",
+      "proof_message_size_bytes": 166,
+      "proof_message_sha256": "20c27c68399a3856084e8cfa03c7181ae9fd54b4f3570f7f5e15a78d8a8b8881",
+      "public_key_size_bytes": 91,
+      "public_key_sha256": "61f7f2a6bfcf74cd0bc1fe2497cc9b04254c658f79f2145392867ea8366367cf",
+      "signature_size_bytes": 71,
+      "signature_sha256": "0b989e1a60a57b507686d844473f0cc096e554029e09555ed6f8a565574f7635"
+    }
+  ],
+  "derived_zip_payload": {
+    "path": "/Users/local-user/development/mailshade-benchmark/holdout-results/2026-08-16-v2.1/trocker-3.4.1-public-signed-payload.zip",
+    "size_bytes": 86626,
+    "sha256": "2da4c92180129e5e6f795dd4983d41b58094a9df21a088e90dcb2c43d1a0baaa",
+    "exactly_equals_verified_crx3_payload": true
+  },
+  "verification_implementation": {
+    "path": "benchmarks/email-tracker-blockers/lib/browser-package.mjs",
+    "sha256": "fb6e2d8536428d813ec637416482aa03c0c4ca67982a80f191e4d775f9c31eed",
+    "function": "inspectExtensionPackageBytes"
+  }
+}

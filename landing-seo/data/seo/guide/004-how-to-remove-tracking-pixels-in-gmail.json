@@ -1,0 +1,43 @@
+{
+  "slug": "how-to-remove-tracking-pixels-in-gmail",
+  "title": "How to handle tracking pixels safely in Gmail",
+  "description": "Learn how Mailshade cancels receiver-side Gmail browser requests matching reviewed tracker-pixel endpoints without disabling every image.",
+  "h1": "How to remove tracking pixels in Gmail",
+  "lead": "Gmail routes remote images through Google's proxy, which can mask your browser's raw IP. Google may fetch and cache a remote image server-side before Chrome later requests a supported Gmail proxy URL. After you opt into mail.google.com, Mailshade uses Chrome's declarativeNetRequest to cancel receiver-side browser requests that match its reviewed tracker-pixel endpoint catalog, including supported Gmail proxy URL forms. This browser-side result does not establish whether Google fetched the remote image earlier. Mailshade's local DOM scan separately detects pixels and supported click-tracking redirect patterns; for a recognized link, you choose the direct destination or original URL. A local dashboard records detected tracker occurrences.",
+  "body": "<h2>What Gmail's image proxy changes</h2><p>Google can fetch remote images through its own infrastructure and serve cached content to the browser, reducing direct exposure of the browser's network address. A later receiver-side Chrome cancellation does not establish whether Google's server-side fetch already occurred.</p><h2>Blocking reviewed tracker endpoints in Gmail</h2><ol><li>Install Mailshade and opt into Gmail.</li><li>Open Gmail at mail.google.com; the content script activates after permission is granted.</li><li>Open a controlled test message; browser requests matching reviewed tracker-pixel endpoints, including supported Gmail proxy URL forms, are cancelled via DNR.</li><li>Check the red-eye overlay for the tracker endpoint detected by the separate DOM scan.</li></ol><h2>Keep non-matching images</h2><p>Mailshade targets reviewed tracker-pixel endpoints rather than disabling all images. Non-matching images can continue to load.</p><h2>See what the local scan detected</h2><p>Detected tracker occurrences are recorded in local IndexedDB and charted per sender. This history reports local detections; it is not by itself proof of a network cancellation or a sender-side outcome.</p>",
+  "faq": [
+    {
+      "q": "What does Gmail's image proxy do?",
+      "a": "Google can fetch remote images through its own infrastructure and serve cached content to the browser, reducing direct exposure of the browser's network address. That server-side fetch can occur before a receiver-side Chrome request is evaluated."
+    },
+    {
+      "q": "Do I have to turn off images in Gmail to stop tracking?",
+      "a": "Mailshade uses declarativeNetRequest to target reviewed tracker-pixel endpoints, including supported Gmail proxy URL forms, while non-matching images can continue to load."
+    },
+    {
+      "q": "Does this work in the Gmail mobile app?",
+      "a": "Mailshade is a Chrome MV3 extension for the Gmail web client at mail.google.com. It does not run inside the native mobile app, which does not support browser extensions."
+    },
+    {
+      "q": "What does Mailshade's Gmail cancellation prove?",
+      "a": "It proves that the tested receiver-side Chrome request matching a reviewed endpoint was cancelled. It does not prove that Google had not fetched or cached the remote image earlier, and it does not establish every sender-side outcome."
+    },
+    {
+      "q": "How much does Mailshade cost for Gmail?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime. Mailshade source code is published under AGPL-3.0-or-later at mailshade.org/source/."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "email-tracker-blocker-for-gmail",
+      "title": "Email tracker blocker for Gmail",
+      "kind": "platform"
+    },
+    {
+      "slug": "how-to-block-email-tracking",
+      "title": "How to block email tracking",
+      "kind": "guide"
+    },
+    { "slug": "mailshade-vs-pixelblock", "title": "Mailshade vs PixelBlock", "kind": "compare" }
+  ]
+}

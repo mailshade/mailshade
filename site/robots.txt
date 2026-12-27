@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /upgrade-success/
+
+Sitemap: https://mailshade.org/sitemap.xml

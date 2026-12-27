@@ -1,0 +1,34 @@
+{
+  "name": "landing-seo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/seo-merge.mjs && node scripts/generate-og-images.mjs",
+    "build": "next build",
+    "start": "next start",
+    "seo:validate": "node scripts/seo-merge.mjs --validate",
+    "test:seo-schema": "node --test scripts/seo-merge.test.mjs",
+    "seo:merge": "node scripts/seo-merge.mjs",
+    "seo:og": "node scripts/generate-og-images.mjs",
+    "seo:publish": "node scripts/seo-publish.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "satori": "^0.26.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

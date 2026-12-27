@@ -1,0 +1,36 @@
+name: pr-bug-test-gate
+
+on:
+  pull_request:
+    types: [opened, labeled, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  bug-test-gate:
+    name: hotfix PR must add a bug-reproducing test
+    runs-on: ubuntu-latest
+    if: contains(github.event.pull_request.labels.*.name, 'hotfix')
+    steps:
+      - name: Checkout (full history for diff against base)
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+        with:
+          version: 9.15.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: pnpm
+
+      - name: Verify hotfix PR adds a new bug-reproducing test
+        env:
+          GITHUB_BASE_REF: ${{ github.base_ref }}
+          GITHUB_HEAD_REF: ${{ github.head_ref }}
+        run: node scripts/check-hotfix-pr.mjs

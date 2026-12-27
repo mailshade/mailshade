@@ -1,0 +1,23 @@
+{
+  "name": "email-tracker-blocker-independent-holdout-2026-08-16-v2-2",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Scored-corpus-blind Chrome email-tracker-blocker holdout with disclosed non-scored setup compatibility corrections",
+  "scripts": {
+    "test": "node tests/selftest.mjs",
+    "test:runtime": "node tests/runtime-isolation-selftest.mjs",
+    "capture:runtime": "node scripts/capture-runtime-selftest.mjs",
+    "seal": "node scripts/seal.mjs",
+    "verify": "node scripts/verify-seal.mjs",
+    "run": "node runner/run.mjs",
+    "evaluate": "node evaluator/evaluate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "vendoredDependencies": {
+    "ajv": "8.17.1",
+    "playwright-core": "1.60.0"
+  }
+}

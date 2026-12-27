@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>outlook-inbox fixture</title>
+  <style>
+    body { font: 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; margin: 16px; }
+    [role="listbox"] { border: 1px solid #d0d0d0; }
+    [role="option"] { padding: 8px 12px; border-bottom: 1px solid #eee; display: flex; gap: 12px; }
+    [role="option"] > div { display: flex; flex-direction: column; }
+    [data-testid="sender-name"] { font-weight: 600; color: #1f3a93; }
+    [role="document"] { padding: 16px; border-top: 2px solid #d0d0d0; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Mailshade fixture — Outlook-like inbox (live + office365 shapes side-by-side)</h1>
+
+  <!-- Outlook unified web client wraps the mail list in a [role=listbox]
+       and each row in [role=option][aria-label]. The first two rows below
+       reproduce the outlook.live.com shape (data-testid="sender-name"),
+       the next two reproduce the outlook.office365.com OWA shape
+       (no data-testid; sender lives in span[title]). -->
+  <div role="listbox" aria-label="Message list">
+    <div role="option" aria-label="Mailchimp News, Black Friday is here — 50% off everything, 12:01 PM">
+      <div>
+        <span data-testid="sender-name" data-email="news1@list-manage.com" title="news1@list-manage.com">Mailchimp News</span>
+        <span>Black Friday is here — 50% off everything</span>
+      </div>
+    </div>
+
+    <div role="option" aria-label="Constant Contact, Your monthly digest, May 2026, 11:42 AM">
+      <div>
+        <span data-testid="sender-name" data-email="hello@cclink.net" title="hello@cclink.net">Constant Contact</span>
+        <span>Your monthly digest, May 2026</span>
+      </div>
+    </div>
+
+    <div role="option" aria-label="HubSpot Marketing &lt;updates@hubspotemail.net&gt;, 3 ways AI is changing your team, 10:15 AM">
+      <div>
+        <span title="updates@hubspotemail.net">HubSpot Marketing</span>
+        <span>3 ways AI is changing your team</span>
+      </div>
+    </div>
+
+    <div role="option" aria-label="Klaviyo Sender &lt;sales@klaviyomail.com&gt;, Reminder: cart left behind, 9:47 AM">
+      <div>
+        <span title="sales@klaviyomail.com">Klaviyo Sender</span>
+        <span>Reminder: cart left behind 🛒</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- An opened email body, OWA "role=document" shape. The live.com shape
+       (aria-label*="Message body") is also exercised in the unit test. -->
+  <div role="main">
+    <div role="document">
+      <p>Hello — your weekly digest is here.</p>
+      <img src="https://list-manage.com/track/open.php?u=demo" width="1" height="1" alt="">
+    </div>
+  </div>
+</body>
+</html>

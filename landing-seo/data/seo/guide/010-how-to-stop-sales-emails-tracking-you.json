@@ -1,0 +1,47 @@
+{
+  "slug": "how-to-stop-sales-emails-tracking-you",
+  "title": "How to stop sales and recruiter emails tracking you",
+  "description": "Sales tools can use pixels and redirect links. Learn how Mailshade cancels matching browser requests and handles supported redirects.",
+  "h1": "How to stop sales emails tracking you",
+  "lead": "A sales or recruiting email can contain a unique remote image whose fetch creates a signal, and it can use an intermediary link to record or correlate a click. The metadata available to an endpoint depends on the client or proxy path. Mailshade uses declarativeNetRequest to cancel receiver-side browser requests matching reviewed tracker-pixel endpoints. Its local DOM scan detects supported tracking-link patterns and, when a direct destination can be verified from the URL, offers that destination or the original URL. Recognized opaque redirects remain warnings without a guessed destination. Mailshade works across opted-in Gmail, Outlook, Office 365, Superhuman, Yahoo Mail and ProtonMail, and keeps a local detection history by sender.",
+  "body": "<h2>What a tracking request can expose</h2><p>A unique pixel request can create an open signal, while contacting an intermediary redirect can create a click signal. The endpoint may observe request timing and network or client metadata, depending on the delivery path.</p><h2>Handling supported signals</h2><ol><li>Install Mailshade and opt into your mail client.</li><li>Open a controlled sales or recruiting message — receiver-side browser requests matching reviewed tracker-pixel endpoints are cancelled via DNR.</li><li>For a supported tracking link, review the direct destination when one can be verified and the original choice; an opaque route remains clearly labelled.</li><li>Review the dashboard to see which senders produced detections.</li></ol><h2>What cancellation proves</h2><p>A cancelled matching request does not reach the reviewed endpoint from the tested page. It does not establish every upstream or sender-side outcome; in Gmail, Google may have fetched or cached an image earlier.</p><h2>You stay reachable</h2><p>Tracker-request filtering does not block message delivery. Non-matching message content can continue to load, and the original link remains available when you want it.</p>",
+  "faq": [
+    {
+      "q": "Do sales emails really track when I open them?",
+      "a": "Sales engagement and recruiting tools can embed tracking pixels and rewrite links to create open or click signals. Mailshade cancels browser requests matching reviewed tracker-pixel endpoints and warns on supported redirect patterns, offering a verified direct destination when one is available."
+    },
+    {
+      "q": "Will the sender know I blocked their tracking?",
+      "a": "Mailshade does not send a separate block notification. A cancelled matching browser request does not reach the reviewed endpoint from the tested page, but this does not establish every provider-side event; in Gmail, Google may have fetched or cached the image earlier."
+    },
+    {
+      "q": "Does blocking stop me receiving the emails?",
+      "a": "Mailshade does not block message delivery. It cancels browser requests matching reviewed tracker-pixel endpoints and warns on supported tracking links; non-matching content can continue to load."
+    },
+    {
+      "q": "Does this work in Outlook and Superhuman, where sales reps often send?",
+      "a": "Yes. After opt-in, Mailshade applies the same reviewed endpoint catalog across Gmail, Outlook, Office 365, Superhuman, Yahoo Mail and ProtonMail. This is receiver-side browser protection; Gmail may have fetched or cached an image server-side before Chrome evaluates a supported proxy request."
+    },
+    {
+      "q": "How much does Mailshade cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime, capped at the first 1000 seats."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "how-to-block-click-tracking-links",
+      "title": "How to block click-tracking links",
+      "kind": "guide"
+    },
+    {
+      "slug": "how-to-know-if-someone-read-your-email",
+      "title": "How to know if someone read your email",
+      "kind": "guide"
+    },
+    {
+      "slug": "best-email-tracker-blocker",
+      "title": "Evidence-led blocker overview",
+      "kind": "compare"
+    }
+  ]
+}

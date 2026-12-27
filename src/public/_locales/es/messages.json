@@ -1,0 +1,1051 @@
+{
+  "onboarding_first_action_inactive_title": {
+    "message": "Todavía no hay ningún correo activado"
+  },
+  "onboarding_first_action_inactive_body": {
+    "message": "Sin acceso a un correo seleccionado, Mailshade no puede revisar mensajes. Elige tus servicios de correo ahora o actívalos más tarde en Ajustes."
+  },
+  "onboarding_first_step_inbox": {
+    "message": "Abre tu correo y recarga las pestañas de correo que ya estaban abiertas."
+  },
+  "onboarding_first_step_popup": {
+    "message": "Abre un mensaje y consulta su estado con el icono de Mailshade en la barra del navegador. No detectar rastreadores no garantiza que no haya rastreo."
+  },
+  "onboarding_first_step_report": {
+    "message": "Consulta la actividad detectada en el informe local. Estará vacío hasta que Mailshade detecte rastreo."
+  },
+  "popup_shield_title": { "message": "Mailshade Shield" },
+  "popup_shield_manage": { "message": "Configurar el bloqueo de anuncios" },
+  "popup_shield_checking": { "message": "Comprobando el bloqueo de anuncios…" },
+  "popup_shield_off": { "message": "El bloqueo de anuncios está desactivado. La protección contra rastreadores es independiente." },
+  "popup_shield_enabled": { "message": "Las reglas de bloqueo de anuncios están activadas para este servicio de correo." },
+  "popup_shield_inactive": { "message": "El bloqueo de anuncios no está activo para este servicio de correo." },
+  "popup_shield_other_tab": { "message": "Abre un servicio de correo habilitado para comprobar el bloqueo de anuncios." },
+  "popup_shield_unavailable": { "message": "No se pudo comprobar el estado del bloqueo de anuncios." },
+  "appName": {
+    "message": "Mailshade",
+    "description": "Extension name."
+  },
+  "extName": {
+    "message": "Mailshade — bloqueador de rastreadores de correo",
+    "description": "Nombre de la extensión en Chrome Web Store."
+  },
+  "extDescription": {
+    "message": "Bloquea píxeles de rastreo conocidos. Recibe avisos sobre enlaces de rastreo detectados y revisa el informe local.",
+    "description": "Descripción breve de Chrome Web Store."
+  },
+  "commandOpenPopup": {
+    "message": "Abrir la ventana emergente de Mailshade"
+  },
+  "commandOpenReport": {
+    "message": "Abrir el informe completo"
+  },
+  "loading": {
+    "message": "Cargando…"
+  },
+  "settings_label": {
+    "message": "Ajustes"
+  },
+  "review_prompt_title": {
+    "message": "Comparte tu experiencia"
+  },
+  "review_prompt_body": {
+    "message": "¿Qué tal te funciona Mailshade? Comparte una opinión sincera para ayudar a otros a decidir."
+  },
+  "review_prompt_leave": {
+    "message": "Dejar una reseña"
+  },
+  "review_prompt_later": {
+    "message": "Ahora no"
+  },
+  "review_prompt_never": {
+    "message": "No volver a mostrar"
+  },
+  "today_label": {
+    "message": "HOY"
+  },
+  "this_week_top_trackers": {
+    "message": "HOY · PRINCIPALES RASTREADORES"
+  },
+  "kpi_trackers_blocked": {
+    "message": "RASTREADORES CONFIRMADOS"
+  },
+  "kpi_senders_tracked": {
+    "message": "REMITENTES CONFIRMADOS"
+  },
+  "kpi_links_stripped": {
+    "message": "ENLACES DE RASTREO CONFIRMADOS"
+  },
+  "cta_open_full_report": {
+    "message": "Abrir informe completo ↗"
+  },
+  "empty_today_message": {
+    "message": "No hay atribución de remitente para los eventos confirmados."
+  },
+  "last_detection_with_value": {
+    "message": "Última señal: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "report_title": {
+    "message": "Mailshade — Informe de rastreadores"
+  },
+  "range_last_7_days": {
+    "message": "Últimos 7 días"
+  },
+  "range_last_30_days": {
+    "message": "Últimos 30 días"
+  },
+  "range_last_90_days": {
+    "message": "Últimos 90 días"
+  },
+  "export_csv": {
+    "message": "Exportar CSV"
+  },
+  "export_csv_pro": {
+    "message": "Exportar CSV — Pro"
+  },
+  "exporting_csv": {
+    "message": "Exportando…"
+  },
+  "export_csv_error": {
+    "message": "No se pudo exportar el informe. Inténtalo de nuevo."
+  },
+  "kpi_tracker_events": {
+    "message": "EVENTOS DE RASTREO CONFIRMADOS"
+  },
+  "kpi_senders_unique": {
+    "message": "REMITENTES CON EVENTOS CONFIRMADOS"
+  },
+  "kpi_link_trackers": {
+    "message": "ENLACES RASTREADORES CONFIRMADOS"
+  },
+  "kpi_vs_prev_period": {
+    "message": "VS. PERÍODO ANTERIOR"
+  },
+  "kpi_no_prior_data": {
+    "message": "SIN DATOS ANTERIORES"
+  },
+  "top_senders": {
+    "message": "REMITENTES CON EVENTOS CONFIRMADOS"
+  },
+  "table_sender": {
+    "message": "REMITENTE"
+  },
+  "table_trackers": {
+    "message": "EVENTOS CONFIRMADOS"
+  },
+  "table_last_seen": {
+    "message": "ÚLT. VISTO"
+  },
+  "empty_no_trackers_yet": {
+    "message": "Todavía no hay remitentes con rastreadores confirmados. Las señales sospechosas aparecen en Actividad reciente."
+  },
+  "empty_today_title": {
+    "message": "Hoy no hay eventos de rastreo confirmados"
+  },
+  "empty_today_body": {
+    "message": "Mailshade no ha registrado actividad de rastreo confirmada en tus bandejas conectadas hoy."
+  },
+  "empty_proton_caveat": {
+    "message": "Proton puede eliminar píxeles de seguimiento o cargar imágenes remotas mediante un proxy antes de que Mailshade pueda inspeccionarlos. Un contador en cero no demuestra que el correo original no tuviera rastreadores."
+  },
+  "tab_health_ready": { "message": "Conectado a esta pestaña de correo." },
+  "tab_health_repaired": {
+    "message": "Se restableció la conexión con esta pestaña de correo."
+  },
+  "tab_health_disabled": { "message": "Mailshade está desactivado para este buzón." },
+  "tab_health_permission_required": {
+    "message": "Este buzón requiere acceso al sitio."
+  },
+  "tab_health_unavailable": {
+    "message": "No se pudo conectar. Vuelve a intentarlo o recarga la pestaña de correo."
+  },
+  "tab_health_unavailable_generic": {
+    "message": "No se pudo comprobar esta pestaña. Vuelve a intentarlo."
+  },
+  "tab_health_unsupported": {
+    "message": "Abre un buzón compatible para comprobar la conexión."
+  },
+  "tab_health_manage": { "message": "Configurar" },
+  "tab_health_retry": { "message": "Reintentar" },
+  "empty_last_detection_with_vendor": {
+    "message": "Última señal: $1 de $2",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 days ago"
+      },
+      "2": {
+        "content": "$2",
+        "example": "MailChimp"
+      }
+    }
+  },
+  "empty_no_activity_yet": {
+    "message": "Aún no hay actividad reciente."
+  },
+  "empty_no_events_7d_title": {
+    "message": "Nada en los últimos 7 días"
+  },
+  "empty_no_events_7d_body": {
+    "message": "Abre un correo de marketing en cualquier cliente habilitado y el gráfico se llenará."
+  },
+  "empty_no_senders_title": {
+    "message": "Aún sin entradas"
+  },
+  "empty_no_senders_whitelist_body": {
+    "message": "Los remitentes silenciados aparecerán aquí. Las solicitudes a endpoints conocidos de píxeles de rastreo siguen bloqueadas en la red."
+  },
+  "empty_no_senders_blocked_body": {
+    "message": "Los remitentes con análisis estricto aparecerán aquí. Toda imagen externa se trata como posible rastreador."
+  },
+  "upgrade_label": {
+    "message": "Actualizar"
+  },
+  "free_tier_senders_truncated": {
+    "message": "El plan gratuito muestra los $1 principales remitentes. Pro muestra los 30 principales.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "free_tier_activity_window": {
+    "message": "Plan gratuito — actividad de los últimos 7 días. Pro muestra todo el historial conservado."
+  },
+  "filter_range_label": {
+    "message": "Rango:"
+  },
+  "filter_clients_label": {
+    "message": "Eventos de:"
+  },
+  "range_today": {
+    "message": "Hoy"
+  },
+  "range_all": {
+    "message": "Todo el tiempo"
+  },
+  "range_custom": {
+    "message": "Personalizado"
+  },
+  "custom_from_label": {
+    "message": "Desde"
+  },
+  "custom_to_label": {
+    "message": "Hasta"
+  },
+  "client_gmail": {
+    "message": "Gmail"
+  },
+  "client_outlook": {
+    "message": "Outlook"
+  },
+  "client_office365": {
+    "message": "Microsoft 365"
+  },
+  "client_superhuman": {
+    "message": "Superhuman Mail"
+  },
+  "client_yahoo": {
+    "message": "Yahoo Mail"
+  },
+  "client_protonmail": {
+    "message": "Proton Mail"
+  },
+  "activity_over_time": {
+    "message": "ACTIVIDAD A LO LARGO DEL TIEMPO"
+  },
+  "recent_activity_title": {
+    "message": "ACTIVIDAD RECIENTE (ÚLTIMOS 50)"
+  },
+  "log_time": {
+    "message": "HORA"
+  },
+  "log_sender": {
+    "message": "REMITENTE"
+  },
+  "log_tracker": {
+    "message": "SEÑAL"
+  },
+  "log_client": {
+    "message": "CLIENTE"
+  },
+  "log_sender_unknown": {
+    "message": "Remitente desconocido"
+  },
+  "table_action": {
+    "message": "ACCIÓN"
+  },
+  "action_block": {
+    "message": "Análisis estricto"
+  },
+  "action_blocked": {
+    "message": "Estricto"
+  },
+  "kpi_delta_with_value": {
+    "message": "$1 vs ant.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "▲ 24%"
+      }
+    }
+  },
+  "tooltip_kpi_blocked": {
+    "message": "Recursos de rastreo confirmados detectados por Mailshade; los endpoints conocidos de píxeles se bloquean en la red."
+  },
+  "tooltip_kpi_senders": {
+    "message": "Dominios de remitentes distintos asociados a eventos de rastreo confirmados."
+  },
+  "tooltip_kpi_link_trackers": {
+    "message": "Redirecciones de rastreo confirmadas que Mailshade encontró antes de que hicieras clic."
+  },
+  "tooltip_kpi_vs_prev": {
+    "message": "Cambio frente a la misma ventana del periodo anterior. Menos es mejor."
+  },
+  "skeleton_kpi_loading": {
+    "message": "Cargando tarjeta KPI"
+  },
+  "skeleton_chart_loading": {
+    "message": "Cargando gráfico de actividad"
+  },
+  "skeleton_table_loading": {
+    "message": "Cargando tabla de remitentes"
+  },
+  "toast_dismiss_label": {
+    "message": "Descartar notificación"
+  },
+  "toast_region_label": {
+    "message": "Notificaciones"
+  },
+  "toast_wipe_error": {
+    "message": "No se pudieron borrar los datos. Inténtalo de nuevo."
+  },
+  "toast_clear_history_success": {
+    "message": "Historial de rastreadores borrado."
+  },
+  "toast_clear_all_success": {
+    "message": "Todos los datos de Mailshade se borraron."
+  },
+  "toast_export_success": {
+    "message": "Exportación JSON descargada."
+  },
+  "toast_export_error": {
+    "message": "No se pudieron exportar los datos. Inténtalo de nuevo."
+  },
+  "toast_sender_whitelisted": {
+    "message": "Se silenciaron las detecciones de $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_sender_blocked": {
+    "message": "Análisis estricto activado para $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_onboarding_clients_enabled": {
+    "message": "Clientes de correo habilitados: $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "toast_onboarding_finish_error": {
+    "message": "No se pudo terminar el onboarding. Revisa la consola y reintenta."
+  },
+  "confirm_wipe_title": {
+    "message": "¿Borrar todos los datos de Mailshade?"
+  },
+  "confirm_wipe_body": {
+    "message": "Se borrarán el historial, los ajustes, el estado de incorporación y la licencia local. Chrome conserva el control de los permisos de sitios."
+  },
+  "confirm_clear_history_title": {
+    "message": "¿Borrar el historial de rastreadores?"
+  },
+  "confirm_clear_history_body": {
+    "message": "Se borrarán todos los eventos y estadísticas de remitentes. Los ajustes y la licencia se conservan."
+  },
+  "confirm_sender_remove_title": {
+    "message": "¿Eliminar este dominio?"
+  },
+  "confirm_sender_remove_body": {
+    "message": "$1 ya no estará en esta lista.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "confirm_cancel_label": {
+    "message": "Cancelar"
+  },
+  "settings_title": {
+    "message": "Mailshade — Ajustes"
+  },
+  "settings_subtitle": {
+    "message": "Configura los clientes de correo, Mailshade Shield, las listas de permitidos y las funciones Pro."
+  },
+  "section_clients": {
+    "message": "Clientes de correo"
+  },
+  "clients_intro": {
+    "message": "Mailshade solo opera en los clientes de correo que habilitas aquí. Nunca pedimos permisos amplios."
+  },
+  "onboarding_welcome_title": {
+    "message": "Bienvenido a Mailshade"
+  },
+  "onboarding_welcome_subtitle": {
+    "message": "Detén los píxeles de rastreo y descubre quién intentó seguirte."
+  },
+  "onboarding_get_started": {
+    "message": "Empezar →"
+  },
+  "onboarding_progress_label": {
+    "message": "Progreso del onboarding"
+  },
+  "onboarding_step_back": {
+    "message": "Atrás"
+  },
+  "onboarding_step_continue": {
+    "message": "Continuar →"
+  },
+  "onboarding_step_waiting_permission": {
+    "message": "Esperando…"
+  },
+  "onboarding_clients_title": {
+    "message": "Elige tus clientes de correo"
+  },
+  "onboarding_clients_subtitle": {
+    "message": "Elige los clientes que quieres que Mailshade proteja. Solo pediremos acceso a los sitios que selecciones, nada más."
+  },
+  "onboarding_clients_data_disclosure": {
+    "message": "En los sitios habilitados, Mailshade procesa nombre/dirección del remitente, IDs opacos de mensaje o hilo y URL de imágenes/enlaces para detectar rastreadores. El asunto y el cuerpo no se extraen para atribución, ni se almacenan ni se transmiten. En Outlook, Superhuman y Yahoo puede analizarse localmente una etiqueta de accesibilidad de la fila que contiene al remitente y que también puede incluir el asunto. Los adjuntos y las listas de destinatarios no se leen ni almacenan. El historial queda local; la intención de habilitar clientes puede usar Chrome Sync, mientras que los permisos de host activos permanecen locales en este perfil del navegador. Tras finalizar una prueba o plan de pago, el historial fuera del informe Free visible de 7 días puede permanecer localmente durante un período fijo de 14 días para recuperación/exportación."
+  },
+  "history_retention_disclosure_title": {
+    "message": "Actualización de conservación del historial"
+  },
+  "history_retention_disclosure_body": {
+    "message": "Tras finalizar una prueba o plan de pago, el historial de rastreadores fuera del informe Free visible de 7 días puede permanecer en este dispositivo durante un período fijo de 14 días para recuperación/exportación. Este historial local no se envía a Mailshade."
+  },
+  "history_retention_disclosure_dismiss": {
+    "message": "Entendido"
+  },
+  "history_retention_disclosure_error": {
+    "message": "No se pudo guardar la confirmación. Inténtalo de nuevo."
+  },
+  "onboarding_clients_permission_waiting": {
+    "message": "Aprueba el permiso de Chrome para continuar."
+  },
+  "onboarding_clients_permission_denied": {
+    "message": "No se concedió permiso para algunos clientes. Puedes habilitarlos más tarde en Ajustes."
+  },
+  "onboarding_trial_title": {
+    "message": "Tu prueba Pro de 14 días está activa"
+  },
+  "onboarding_trial_body": {
+    "message": "Todo el historial conservado, los 30 remitentes principales, exportación CSV y controles de remitente durante 14 días — sin tarjeta."
+  },
+  "onboarding_first_action_title": {
+    "message": "¡Listo!"
+  },
+  "onboarding_first_action_subtitle": {
+    "message": "Abre tu bandeja para ver a Mailshade en acción, o ve directo al panel."
+  },
+  "onboarding_open_inbox_cta": {
+    "message": "Abrir bandeja"
+  },
+  "onboarding_view_dashboard_cta": {
+    "message": "Ver el panel"
+  },
+  "gmail_banner_sender_prefix": {
+    "message": "Remitente:"
+  },
+  "gmail_banner_details": {
+    "message": "Detalles"
+  },
+  "gmail_banner_dismiss": {
+    "message": "Descartar"
+  },
+  "outlook_banner_sender_prefix": {
+    "message": "Remitente:"
+  },
+  "outlook_banner_details": {
+    "message": "Detalles"
+  },
+  "outlook_banner_dismiss": {
+    "message": "Descartar"
+  },
+  "superhuman_banner_sender_prefix": {
+    "message": "Remitente:"
+  },
+  "superhuman_banner_details": {
+    "message": "Detalles"
+  },
+  "superhuman_banner_dismiss": {
+    "message": "Descartar"
+  },
+  "yahoo_banner_sender_prefix": {
+    "message": "Remitente:"
+  },
+  "yahoo_banner_details": {
+    "message": "Detalles"
+  },
+  "yahoo_banner_dismiss": {
+    "message": "Descartar"
+  },
+  "protonmail_banner_sender_prefix": {
+    "message": "Remitente:"
+  },
+  "protonmail_banner_details": {
+    "message": "Detalles"
+  },
+  "protonmail_banner_dismiss": {
+    "message": "Descartar"
+  },
+  "link_warning_title": {
+    "message": "Este enlace es un rastreador"
+  },
+  "link_warning_body": {
+    "message": "Mailshade puede abrir el destino directamente sin visitar la redirección de rastreo reconocida."
+  },
+  "link_warning_opaque_title": {
+    "message": "Redirección de rastreo"
+  },
+  "link_warning_opaque_body": {
+    "message": "Mailshade reconoce esta redirección de rastreo, pero su destino está oculto. Si continúas, se abrirá el enlace rastreado."
+  },
+  "link_warning_continue_tracked": {
+    "message": "Continuar mediante el enlace rastreado"
+  },
+  "link_warning_possible_title": {
+    "message": "Posible redirección de rastreo"
+  },
+  "link_warning_possible_body": {
+    "message": "Este enlace parece una redirección de rastreo, pero Mailshade no puede verificar su destino. Revisa la URL antes de continuar."
+  },
+  "link_warning_continue_possible": {
+    "message": "Continuar al enlace"
+  },
+  "link_warning_allow_domain": {
+    "message": "Permitir este dominio"
+  },
+  "link_warning_original_label": {
+    "message": "URL original"
+  },
+  "link_warning_real_label": {
+    "message": "Destino real"
+  },
+  "link_warning_open_directly": {
+    "message": "Abrir directamente"
+  },
+  "link_warning_open_original": {
+    "message": "Abrir original"
+  },
+  "link_warning_whitelist": {
+    "message": "Permitir este dominio de rastreo"
+  },
+  "link_warning_whitelist_error": {
+    "message": "No se pudo guardar este dominio. Inténtalo de nuevo."
+  },
+  "link_warning_cancel": {
+    "message": "Cancelar"
+  },
+  "trial_active_n_days": {
+    "message": "✦ PRUEBA — termina $1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "11"
+      }
+    }
+  },
+  "trial_3_days_left_cta": {
+    "message": "✦ La prueba termina $1 — asegura el precio de fundador ahora",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "trial_expired_cta": {
+    "message": "La prueba terminó — actualiza para conservar el historial más allá de 7 días"
+  },
+  "section_general": {
+    "message": "General"
+  },
+  "section_blocking": {
+    "message": "Mailshade Shield"
+  },
+  "section_senders": {
+    "message": "Remitentes"
+  },
+  "section_domains": {
+    "message": "Dominios"
+  },
+  "section_reports": {
+    "message": "Informes"
+  },
+  "section_privacy": {
+    "message": "Privacidad"
+  },
+  "section_upgrade": {
+    "message": "Actualizar"
+  },
+  "section_about": {
+    "message": "Acerca de"
+  },
+  "section_general_intro": {
+    "message": "Tema, idioma y preferencias de notificación."
+  },
+  "blocking_intro": {
+    "message": "La protección contra el rastreo funciona de forma independiente. El bloqueo opcional de anuncios en el webmail bloquea solicitudes a servidores publicitarios conocidos solo dentro de los clientes de correo habilitados."
+  },
+  "shield_tracker_title": {
+    "message": "Protección contra el rastreo en el correo"
+  },
+  "shield_tracker_description": {
+    "message": "Bloquea solicitudes conocidas de píxeles de rastreo y detecta otros píxeles de rastreo en los clientes de correo habilitados."
+  },
+  "shield_unknown_pixel_action_title": {
+    "message": "Acción para píxeles desconocidos"
+  },
+  "shield_unknown_pixel_action_description": {
+    "message": "Elige si Mailshade solo registra los píxeles desconocidos sospechosos o también neutraliza las imágenes directas de mayor confianza en el mensaje abierto."
+  },
+  "shield_unknown_pixel_detect_only": {
+    "message": "Solo detectar (recomendado)"
+  },
+  "shield_unknown_pixel_detect_only_description": {
+    "message": "Registrar los píxeles desconocidos sospechosos sin cambiar la imagen."
+  },
+  "shield_unknown_pixel_neutralize": {
+    "message": "Neutralizar imágenes directas de alta confianza"
+  },
+  "shield_unknown_pixel_neutralize_description": {
+    "message": "Activa la sustitución únicamente de imágenes directas sospechosas que coincidan con las señales más claras de tamaño y URL. Las imágenes servidas mediante el proxy del proveedor de correo solo se detectan."
+  },
+  "shield_unknown_pixel_limitations": {
+    "message": "La neutralización en el DOM no garantiza detener una solicitud de red ya iniciada. Si la desactivas, las imágenes ya neutralizadas seguirán así hasta que se recargue la página."
+  },
+  "shield_ad_blocking_title": {
+    "message": "Bloqueo de anuncios en el webmail"
+  },
+  "shield_ad_blocking_description": {
+    "message": "Bloquea solicitudes a servidores publicitarios conocidos solo dentro de los clientes de correo habilitados. Los anuncios servidos directamente por tu proveedor de correo pueden seguir apareciendo."
+  },
+  "shield_ad_blocking_off": {
+    "message": "Desactivado"
+  },
+  "shield_ad_blocking_off_description": {
+    "message": "No bloquear solicitudes publicitarias. La protección contra el rastreo en el correo no cambia."
+  },
+  "shield_ad_blocking_webmail": {
+    "message": "En los clientes de correo habilitados"
+  },
+  "shield_ad_blocking_webmail_description": {
+    "message": "Bloquear solicitudes a servidores publicitarios conocidos solo al usar los clientes de correo habilitados arriba."
+  },
+  "shield_ad_blocking_independent": {
+    "message": "El bloqueo de anuncios es independiente de la protección contra el rastreo en el correo."
+  },
+  "senders_intro": {
+    "message": "Silencia detecciones y avisos de enlaces por remitente o aplica detección estricta. Los endpoints conocidos de píxeles de rastreo siguen bloqueados."
+  },
+  "domains_intro": {
+    "message": "Dominios de rastreo cuyas solicitudes de píxel debe permitir Mailshade."
+  },
+  "reports_intro": {
+    "message": "Elige el rango de fechas predeterminado al abrir el informe."
+  },
+  "privacy_intro": {
+    "message": "El historial de rastreadores permanece en este dispositivo. Chrome puede sincronizar ajustes; las funciones de pago y los informes de fallos opcionales usan los servicios indicados en la política de privacidad."
+  },
+  "upgrade_intro": {
+    "message": "Desbloquea todo el historial conservado, los 30 remitentes principales, la exportación CSV y los controles de remitente."
+  },
+  "about_intro": {
+    "message": "Versión y cómo contactar con nosotros."
+  },
+  "pro_badge_label": {
+    "message": "PRO"
+  },
+  "settings_theme": {
+    "message": "Tema"
+  },
+  "settings_language": {
+    "message": "Idioma"
+  },
+  "settings_language_description": {
+    "message": "Elige el idioma para todas las pantallas de Mailshade."
+  },
+  "language_auto": {
+    "message": "Usar el idioma del navegador"
+  },
+  "theme_auto": {
+    "message": "Automático"
+  },
+  "theme_light": {
+    "message": "Claro"
+  },
+  "theme_dark": {
+    "message": "Oscuro"
+  },
+  "settings_reduce_motion": {
+    "message": "Reducir movimiento"
+  },
+  "settings_show_toasts": {
+    "message": "Mostrar confirmaciones en Ajustes"
+  },
+  "settings_aggressiveness": {
+    "message": "Sensibilidad para píxeles desconocidos"
+  },
+  "settings_agg_strict": {
+    "message": "Estricto"
+  },
+  "settings_agg_balanced": {
+    "message": "Equilibrado (recomendado)"
+  },
+  "settings_agg_permissive": {
+    "message": "Permisivo"
+  },
+  "settings_block_link_trackers": {
+    "message": "Detectar y desenvolver enlaces de rastreo compatibles"
+  },
+  "settings_show_indicator": {
+    "message": "Mostrar el indicador del ojo en las filas del correo"
+  },
+  "settings_show_link_warning": {
+    "message": "Avisarme antes de abrir un enlace de rastreo envuelto"
+  },
+  "settings_default_range": {
+    "message": "Rango de fechas predeterminado"
+  },
+  "settings_telemetry": {
+    "message": "Enviar informes de fallos filtrados por privacidad (opcional, desactivado por defecto)"
+  },
+  "senders_whitelist_title": {
+    "message": "Remitentes silenciados (ocultar detecciones y avisos)"
+  },
+  "senders_blocked_title": {
+    "message": "Remitentes con análisis estricto"
+  },
+  "senders_domain_placeholder": {
+    "message": "p. ej. example.com"
+  },
+  "senders_add": {
+    "message": "Añadir"
+  },
+  "senders_remove": {
+    "message": "Quitar"
+  },
+  "senders_invalid_domain": {
+    "message": "Introduce un dominio válido como example.com"
+  },
+  "domains_placeholder": {
+    "message": "p. ej., images.example.com"
+  },
+  "domains_empty": {
+    "message": "Aún no se permiten dominios de rastreo."
+  },
+  "upsell_senders_body": {
+    "message": "Pro habilita silencio y análisis estricto por remitente. Solo lectura en Free."
+  },
+  "upsell_cta_upgrade": {
+    "message": "Ir a Actualizar"
+  },
+  "privacy_local_only": {
+    "message": "Historial de rastreadores: IndexedDB local. Preferencias: Chrome Sync. Informes de fallos: opcionales y desactivados por defecto."
+  },
+  "privacy_export_title": {
+    "message": "Exportar todos los datos"
+  },
+  "privacy_export_explainer": {
+    "message": "Descarga todos los datos de Mailshade como JSON, incluidos el historial de rastreadores, ajustes, incorporación y estado de pago. El archivo puede contener la clave de licencia."
+  },
+  "privacy_export_button": {
+    "message": "Exportar JSON"
+  },
+  "privacy_clear_history_title": {
+    "message": "Borrar historial de rastreadores"
+  },
+  "privacy_clear_history_explainer": {
+    "message": "Borra eventos y estadísticas, pero conserva los ajustes y la licencia."
+  },
+  "privacy_clear_history_button": {
+    "message": "Borrar historial"
+  },
+  "privacy_clear_all_title": {
+    "message": "Borrar todos los datos de Mailshade"
+  },
+  "privacy_clear_all_explainer": {
+    "message": "Borra historial, ajustes, incorporación y licencia local. Los permisos de sitios de Chrome no cambian."
+  },
+  "privacy_clear_all_button": {
+    "message": "Borrar todos los datos"
+  },
+  "pricing_founders_title": {
+    "message": "Founders Lifetime"
+  },
+  "pricing_lifetime_title": {
+    "message": "Lifetime"
+  },
+  "pricing_annual_title": {
+    "message": "Anual"
+  },
+  "pricing_monthly_title": {
+    "message": "Mensual"
+  },
+  "pricing_badge_founder": {
+    "message": "Solo los primeros 1.000"
+  },
+  "pricing_cta_buy": {
+    "message": "Empezar"
+  },
+  "pricing_cta_loading": {
+    "message": "Abriendo el pago…"
+  },
+  "pricing_checkout_error": {
+    "message": "No se pudo iniciar el pago. Inténtalo de nuevo."
+  },
+  "pricing_billing_country": { "message": "País o región de facturación" },
+  "pricing_billing_country_other": { "message": "Otro país o región (USD)" },
+  "pricing_billing_country_resume": { "message": "Esta selección se aplica a los nuevos pagos. Un pago ya iniciado conserva su moneda original." },
+  "pricing_checkout_local_unavailable": {
+    "message": "Este precio regional no está disponible en este momento."
+  },
+  "pricing_checkout_partial_unavailable": {
+    "message": "Puedes elegir un plan que muestre un precio. Selecciona Reintentar para cargar los precios que faltan."
+  },
+  "pricing_checkout_price_changed": {
+    "message": "El precio ha cambiado. Revisa el nuevo precio de $PRICE$ antes de continuar.",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_use_usd": {
+    "message": "Continuar por $PRICE$",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_tab_choice": {
+    "message": "Si la página de pago sigue abierta, vuelve a la pestaña original. Si saliste de esa página, vuelve a abrir la misma sesión de pago."
+  },
+  "pricing_checkout_use_original_tab": {
+    "message": "Usar la pestaña original"
+  },
+  "pricing_checkout_open_new_tab": {
+    "message": "Reabrir el pago"
+  },
+  "pricing_checkout_resume_price": {
+    "message": "Vuelve a abrir la página de pago para ver el precio de esta compra."
+  },
+  "pricing_coming_soon": {
+    "message": "Próximamente"
+  },
+  "upgrade_feature_unlimited_history": {
+    "message": "Todo el historial de rastreadores conservado"
+  },
+  "upgrade_feature_full_sender_list": {
+    "message": "Lista completa con los 30 principales remitentes"
+  },
+  "upgrade_feature_link_unwrap": {
+    "message": "Exportación de informes CSV"
+  },
+  "upgrade_feature_custom_domains": {
+    "message": "Silencio y análisis estricto por remitente"
+  },
+  "upgrade_already_pro": {
+    "message": "Pro está activo en este perfil. Gracias por el apoyo."
+  },
+  "upgrade_paid_account_note": {
+    "message": "Mailshade no tiene una cuenta separada. El proveedor de pagos gestiona las compras con el email del checkout."
+  },
+  "billing_manage_button": {
+    "message": "Gestionar compra"
+  },
+  "billing_manage_loading": {
+    "message": "Abriendo la gestión de compras…"
+  },
+  "billing_manage_success": {
+    "message": "El portal de compras se abrió en una pestaña nueva."
+  },
+  "billing_manage_fallback": {
+    "message": "Abriendo el portal de compras. Usa el email del recibo."
+  },
+  "upgrade_restore_title": {
+    "message": "Restaurar en otro navegador"
+  },
+  "upgrade_restore_body": {
+    "message": "Usa la clave de licencia de tu recibo o del portal de cliente para activar Mailshade Pro en otro perfil de Chrome. Selecciona el vendedor que figura en tu recibo."
+  },
+  "license_seller_label": {
+    "message": "Vendedor de tu recibo"
+  },
+  "license_seller_placeholder": {
+    "message": "Selecciona el vendedor"
+  },
+  "license_key_helper": {
+    "message": "¿Tienes una clave de licencia? Pégala aquí:"
+  },
+  "license_key_placeholder": {
+    "message": "XXXX-XXXX-XXXX-XXXX"
+  },
+  "license_activate_button": {
+    "message": "Activar"
+  },
+  "license_state_loading": {
+    "message": "Validando la licencia…"
+  },
+  "license_state_valid": {
+    "message": "Activado — funciones Pro desbloqueadas"
+  },
+  "license_state_invalid": {
+    "message": "Clave de licencia no válida"
+  },
+  "license_state_revoked": {
+    "message": "La licencia no está activa. Comprueba el vendedor y la clave de tu recibo."
+  },
+  "license_state_network_error": {
+    "message": "Error de red — no se pudo validar la licencia"
+  },
+  "about_version_label": {
+    "message": "Versión:"
+  },
+  "about_storage_label": {
+    "message": "Almacenamiento de datos:"
+  },
+  "about_local_only": {
+    "message": "Historial de rastreadores local; las preferencias pueden sincronizarse con Chrome"
+  },
+  "contextmenu_block_sender": {
+    "message": "Mailshade: análisis estricto para este remitente"
+  },
+  "contextmenu_whitelist_sender": {
+    "message": "Mailshade: silenciar detecciones de este remitente"
+  },
+  "badge_setup_incomplete_title": {
+    "message": "Mailshade — configuración incompleta. Haz clic para configurar."
+  },
+  "clients_setup_incomplete_hint": {
+    "message": "Mailshade está instalado pero aún no está activo. Marca un cliente de correo abajo para activar el bloqueo de rastreadores en tu bandeja de entrada."
+  },
+  "client_local_grant_needed": {
+    "message": "Se requiere acceso en este dispositivo"
+  },
+  "popup_setup_incomplete_cta": {
+    "message": "Configurar Mailshade →"
+  },
+  "in_page_eye_confirmed": {
+    "message": "Señal de rastreador confirmada de $SOURCE$",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "Mailchimp"
+      }
+    }
+  },
+  "in_page_eye_suspected": {
+    "message": "Posible señal de rastreo de $SOURCE$",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "unknown.example"
+      }
+    }
+  },
+  "in_page_banner_confirmed": {
+    "message": "Este correo — píxeles de rastreo confirmados: $PIXELS$; enlaces de rastreo confirmados: $LINKS$.",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "in_page_banner_suspected_only": {
+    "message": "Este correo — posibles señales de rastreo: $SUSPECTED$; señales confirmadas: 0.",
+    "placeholders": {
+      "SUSPECTED": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "in_page_banner_mixed": {
+    "message": "Este correo — píxeles de rastreo confirmados: $PIXELS$; enlaces de rastreo confirmados: $LINKS$; señales sospechosas: $SUSPECTED$.",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      },
+      "SUSPECTED": {
+        "content": "$3",
+        "example": "2"
+      }
+    }
+  },
+  "confidence_confirmed": {
+    "message": "Confirmada"
+  },
+  "confidence_suspected": {
+    "message": "Sospechosa"
+  },
+  "activity_action_dom_neutralized": {
+    "message": "Acción: neutralizada en el mensaje"
+  },
+  "activity_action_detected": {
+    "message": "Acción: solo detección"
+  },
+  "activity_delivery_direct": {
+    "message": "Entrega: directa"
+  },
+  "activity_delivery_gmail_proxy": {
+    "message": "Entrega: proxy de Gmail"
+  },
+  "activity_delivery_provider_proxy": {
+    "message": "Entrega: proxy del proveedor de correo"
+  },
+  "activity_delivery_unknown": {
+    "message": "Entrega: desconocida"
+  },
+  "suspected_signals_with_value": {
+    "message": "$COUNT$ señales sospechosas (no incluidas en los totales confirmados)",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  }
+}

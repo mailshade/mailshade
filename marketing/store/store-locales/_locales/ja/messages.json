@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "ローカル検出 · サンプルデータ"
+  },
+  "screenshot_popup_headline": {
+    "message": "メールの追跡を見つける"
+  },
+  "screenshot_popup_subhead": {
+    "message": "Mailshade のポップアップで、検出された追跡ピクセルとリンクを確認。"
+  },
+  "screenshot_report_eyebrow": {
+    "message": "ローカルレポート · サンプルデータ"
+  },
+  "screenshot_report_headline": {
+    "message": "メールの追跡状況を把握"
+  },
+  "screenshot_report_subhead": {
+    "message": "日付や送信元で絞り込み。Free は7日間、Pro は保存されている全履歴。"
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "選択はあなたに"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "使うメールサービスだけを有効に"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "メールサービスを選択。アクセス権を求めるのは、選択したサイトだけです。"
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "受信トレイの保護・サンプルメール"
+  },
+  "screenshot_inbox_headline": {
+    "message": "メール内のトラッカーを確認"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "メール一覧のマークと、開いたメッセージ内の概要で確認できます。"
+  },
+  "screenshot_link_eyebrow": {
+    "message": "リンクの確認・サンプルメール"
+  },
+  "screenshot_link_headline": {
+    "message": "リンクの移動先を選べます"
+  },
+  "screenshot_link_subhead": {
+    "message": "認識された追跡リンクは、移動前に直接のリンク先を表示できます。"
+  },
+  "preview_search": {
+    "message": "メールを検索"
+  },
+  "preview_compose": {
+    "message": "作成"
+  },
+  "preview_inbox": {
+    "message": "受信トレイ"
+  },
+  "preview_starred": {
+    "message": "スター付き"
+  },
+  "preview_snoozed": {
+    "message": "スヌーズ中"
+  },
+  "preview_sent": {
+    "message": "送信済み"
+  },
+  "preview_drafts": {
+    "message": "下書き"
+  },
+  "preview_primary": {
+    "message": "メイン"
+  },
+  "preview_subject": {
+    "message": "プライバシーガイド"
+  },
+  "preview_sample": {
+    "message": "サンプルメール"
+  },
+  "preview_cta": {
+    "message": "ガイドを開く"
+  },
+  "preview_hello": {
+    "message": "こんにちは。"
+  },
+  "preview_body": {
+    "message": "ご希望のプライバシーガイドです。下のリンクからお読みいただけます。"
+  },
+  "storeDesc": {
+    "message": "Proton Mail、Gmail、Outlook、Yahoo Mailの中から、利用するウェブメールだけを有効にできます。Mailshadeは既知の追跡ピクセルへのリクエストをブロックし、追跡の疑いがあるピクセルを表示します。検出結果は端末内のレポートで確認できます。メールサービスがプロキシ経由で画像を読み込む場合、Mailshadeが報告できるのはブラウザーから確認できる情報に限られます。\n\n主な機能\n\n- Chrome Manifest V3 ルールで、検証済みの既知のトラッキングピクセル・エンドポイント一覧に一致するリクエストをブロックします。\n- 任意で Mailshade Shield を有効にすると、拡張機能に同梱され固定された既知の広告サーバードメイン一覧へのネットワークリクエストを、有効なウェブメールのオリジン内だけでブロックします。\n- 未知のピクセルは既定で検出のみです。別途オプトインすると、直接配信された極小または非表示の疑わしい画像のうち、信頼度が最も高いものだけを無効化できます。\n- 開いたメッセージ内で、検出されたピクセルと認識済みの追跡リンクを確認できます。\n- 日付、送信者ドメイン、メールクライアント、配信方法、疑わしいピクセルが検出のみかメッセージ内で無効化されたかで履歴を確認できます。\n- 認識済みの追跡リダイレクトを開く前に警告し、実際の宛先を安全に復号できる場合は直接開けます。\n- 検出感度の変更、選択したドメインの許可、履歴の削除、Mailshade が所有するデータの JSON エクスポートができます。\n- ウェブメールが安定したメッセージ ID を提供する場合、対応する受信トレイの行に印を表示します。\n- 10 言語のインターフェースで、ライト・ダーク・自動テーマを選べます。\n\n互換性と権限\n\n使用する受信トレイだけを有効にしてください。対応サービスは個別に有効化されます。Mailshade は <all_urls> へのアクセスを要求せず、特定のウェブメールサイトへのアクセスを許可するまで受信トレイを調べません。\n\nMailshade Shield は既定でオフで、メール追跡保護とは独立して動作します。同梱ルールだけを使用し、実行時にリモートのフィルターリストをダウンロードしません。Shield は一致するネットワークリクエストをブロックしますが、ページの見た目を整える処理は行いません。そのため、メールサービス提供者自身の広告行や空のプレースホルダーが表示されたままになる場合があります。\n\n未知のピクセルは既定で検出のみです。個別の無効化オプションは、直接配信された極小または非表示の画像のうち、疑わしいシグナルが最も強いものだけに適用されます。ウェブメール提供者のプロキシ経由の画像は検出のみのままです。DOM 操作は画像リクエストの開始後に行われることがあるため、画像が無効化されたことは、最初のネットワークリクエストを防げた証明にはなりません。\n\n最新の対応状況：https://mailshade.org/platform/\n\nプライバシーを重視した設計\n\n検出履歴はローカルの IndexedDB に保存され、Mailshade には送信されません。メッセージ本文は保存されません。追跡の検出と関連付けのため、送信者メタデータ、ウェブメールから提供される不透明なメッセージまたはスレッド ID、関連する画像やリンクのアドレスを処理します。ブラウザー同期が有効な場合、Chrome Sync が設定を同期することがあります。有料機能の有効化と任意のクラッシュレポートは、ユーザーが開始する別機能であり、プライバシーポリシーに記載されています。\n\nFREE と PRO\n\n新規インストールには、カード不要の 14 日間 Pro トライアルが含まれます。\n\n- Free には、基本のピクセル保護、ウェブメール内だけで使える任意の Shield 広告ブロック、未知のピクセル設定、直近 7 日間のレポート、メッセージ表示、ローカル復号付き追跡リンク警告、トラッカードメインの許可ルールが含まれます。\n- Pro では、保持されている全履歴、上位 30 件の送信者ドメイン、絞り込み可能な CSV エクスポート、送信者ごとのミュートと厳格スキャンを利用できます。\n\n最初の 1,000 人向けの $19 Founders Lifetime、$59 Lifetime、$29 Annual、または $3.99 Monthly から選べます。すべての有料プランで同じ Pro 機能が有効になります。支払いは Merchant of Record である Lemon Squeezy が処理し、各プランに 30 日間の返金が含まれます。\n\nMailshade は AGPL-3.0-or-later のオープンソースです。\n\n- ウェブサイト：https://mailshade.org\n- プライバシーポリシー：https://mailshade.org/privacy/\n- 利用規約：https://mailshade.org/terms/\n- 返金ポリシー：https://mailshade.org/refund/\n- ソース：https://mailshade.org/source/\n- サポート：support@mailshade.org",
+    "description": "Chrome ウェブストアの詳細説明"
+  }
+}

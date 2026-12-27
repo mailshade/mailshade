@@ -1,0 +1,43 @@
+{
+  "slug": "are-email-tracking-pixels-legal",
+  "title": "Are email tracking pixels legal? Privacy and the law",
+  "description": "The legal treatment of email tracking pixels depends on jurisdiction, purpose, transparency and consent. Review the limits and receiver-side controls.",
+  "h1": "Are email tracking pixels legal?",
+  "lead": "There is no universal yes-or-no answer for email tracking pixels. Applicable rules and obligations depend on jurisdiction, purpose, parties, data flow, transparency, consent or another lawful basis, and current regulator or court guidance. Receiver-side controls do not determine whether a sender's use is lawful: after client opt-in, Mailshade uses declarativeNetRequest to cancel receiver-side browser requests matching reviewed tracker-pixel endpoints across six web clients. This page gives general technical context, not legal advice.",
+  "body": "<h2>Questions that affect the analysis</h2><p>Email tracking can engage privacy, data-protection, electronic-communications or consumer-protection rules. The answer for a specific use can depend on what data is processed, why it is processed, what was disclosed, whether consent or another lawful basis applies, and which jurisdictions govern the sender and recipient.</p><h2>Regional differences</h2><p>Rules and regulator guidance differ across countries and can change. For a legal conclusion, consult current official guidance and qualified counsel for the relevant jurisdiction rather than relying on a general product guide.</p><h2>What receiver-side blocking establishes</h2><p>Mailshade uses DNR to cancel receiver-side browser requests matching reviewed tracker-pixel endpoints and keeps its detection history in local IndexedDB; core inbox history is not transmitted to Mailshade servers. A cancelled browser request is technical evidence about that tested request, not a legal conclusion or proof of every upstream event. In Gmail, it does not establish whether Google fetched or cached the image earlier.</p><h2>This is not legal advice</h2><p>Rules change and depend on the facts and jurisdiction; treat this page as general technical background, not a legal opinion.</p>",
+  "faq": [
+    {
+      "q": "Are tracking pixels illegal under GDPR?",
+      "a": "It cannot be answered in the abstract. The analysis depends on the data flow, purpose, transparency, lawful basis and applicable EU or national rules and guidance. Consult current official guidance or qualified counsel for a specific use."
+    },
+    {
+      "q": "Is email tracking legal in the United States?",
+      "a": "The answer can depend on federal and state law, the data involved, the sender's disclosures and the context. This page does not provide a US legal conclusion; consult current official guidance or qualified counsel."
+    },
+    {
+      "q": "Does blocking a tracking pixel break any law?",
+      "a": "Mailshade cancels matching receiver-side browser requests on the user's device, but this page cannot determine the legal position for every user, organization or jurisdiction. Seek legal advice if a specific policy, contract or regulated environment applies."
+    },
+    {
+      "q": "Can I prove a sender tracked me?",
+      "a": "Mailshade records detected tracker occurrences per sender in local IndexedDB, with tracker URLs reduced to origins and opaque message context retained. It is a personal detection history, not proof that every signal was blocked or legal evidence."
+    },
+    {
+      "q": "How much does Mailshade cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time. The source is open under AGPL-3.0 at mailshade.org/source/."
+    }
+  ],
+  "relatedLinks": [
+    { "slug": "how-email-tracking-works", "title": "How email tracking works", "kind": "guide" },
+    {
+      "slug": "how-to-block-email-tracking",
+      "title": "How to block email tracking",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-open-source",
+      "title": "Open-source email tracker blocker",
+      "kind": "compare"
+    }
+  ]
+}

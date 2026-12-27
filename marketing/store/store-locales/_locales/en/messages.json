@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "Local detection · sample activity"
+  },
+  "screenshot_popup_headline": {
+    "message": "Spot email trackers"
+  },
+  "screenshot_popup_subhead": {
+    "message": "See detected pixels and tracking links in the Mailshade popup."
+  },
+  "screenshot_report_eyebrow": {
+    "message": "Local reports · sample activity"
+  },
+  "screenshot_report_headline": {
+    "message": "See the pattern behind your mail"
+  },
+  "screenshot_report_subhead": {
+    "message": "Filter by date and sender. Free: 7 days; Pro: all retained history."
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "Your choice"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "Enable only the inboxes you use"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "Start with a mail service. Site access is requested only for your selection."
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "Inbox protection · sample message"
+  },
+  "screenshot_inbox_headline": {
+    "message": "See trackers inside your inbox"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "A marker in the message list and a summary when you open the email."
+  },
+  "screenshot_link_eyebrow": {
+    "message": "Safer links · sample message"
+  },
+  "screenshot_link_headline": {
+    "message": "Choose where a link takes you"
+  },
+  "screenshot_link_subhead": {
+    "message": "Recognized tracking links can reveal a direct destination before you continue."
+  },
+  "preview_search": {
+    "message": "Search mail"
+  },
+  "preview_compose": {
+    "message": "Compose"
+  },
+  "preview_inbox": {
+    "message": "Inbox"
+  },
+  "preview_starred": {
+    "message": "Starred"
+  },
+  "preview_snoozed": {
+    "message": "Snoozed"
+  },
+  "preview_sent": {
+    "message": "Sent"
+  },
+  "preview_drafts": {
+    "message": "Drafts"
+  },
+  "preview_primary": {
+    "message": "Primary"
+  },
+  "preview_subject": {
+    "message": "Your privacy guide"
+  },
+  "preview_sample": {
+    "message": "Example message"
+  },
+  "preview_cta": {
+    "message": "Read the guide"
+  },
+  "preview_hello": {
+    "message": "Hello!"
+  },
+  "preview_body": {
+    "message": "Here is the privacy guide you requested. Open the link below to read it."
+  },
+  "storeDesc": {
+    "message": "Choose the web inboxes you want to enable in Proton Mail, Gmail, Outlook, or Yahoo Mail. Mailshade blocks requests to known tracking pixels, flags suspected pixels, and shows what it detected in a report stored on your device. When a mail provider loads an image through its own proxy, Mailshade can only report signals visible in the browser.\n\nCORE FEATURES\n\n- Block requests that match the reviewed catalog of known tracking-pixel endpoints with Chrome Manifest V3 network rules.\n- Optionally turn on Mailshade Shield to block network requests to domains in a packaged, pinned list of known ad-server domains, only inside enabled webmail origins.\n- Keep unknown pixels in detect-only mode by default, or separately opt in to neutralizing only the highest-confidence directly delivered tiny or hidden suspected pixels — a narrow high-confidence direct-image case — in an opened message.\n- See detected pixels and recognized tracking links in an opened message.\n- Mark a matching inbox row when the webmail service provides a stable message identity.\n- Review activity by date, sender domain, mail client, delivery type, and whether a suspected pixel was detected or neutralized in the message.\n- Get a warning before visiting a recognized tracking redirect. When the real destination is encoded in the address, Mailshade can open it directly.\n- Adjust detection sensitivity, allow selected domains, clear history, or export Mailshade-owned data as JSON.\n- Use light, dark, or automatic appearance in ten interface languages.\n\nCOMPATIBILITY AND PERMISSIONS\n\nEnable only the inboxes you use. Each supported client is enabled separately. Mailshade never asks for <all_urls> access, and it does not inspect an inbox until you grant access to that specific webmail site.\n\nMailshade Shield is off by default and is independent from email tracking protection. It uses only packaged rules and does not download remote filter lists at runtime. Shield blocks matching network requests; it does not perform cosmetic page cleanup, so a provider-native ad row or an empty placeholder may remain visible.\n\nUnknown pixels are detect-only by default. The separate neutralization option applies only to the highest-confidence directly delivered tiny or hidden images — a narrow high-confidence direct-image case. Images delivered through webmail-provider proxies remain detect-only. Because the DOM action may run after an image request has started, a neutralized image is not proof that its first network request was prevented.\n\nSee the current compatibility list: https://mailshade.org/platform/\n\nPRIVACY BY DESIGN\n\nDetection history is stored in local IndexedDB and is not sent to Mailshade. Message bodies are not stored. To detect and attribute known trackers, the extension processes sender metadata, opaque message or thread identifiers supplied by the webmail service, and relevant image or link addresses.\n\nChrome Sync may synchronize preferences when browser sync is enabled. Paid activation and optional crash reporting are separate, user-initiated features described in the Privacy Policy.\n\nFREE AND PRO\n\nEvery new installation includes a 14-day Pro trial with no card required.\n\n- Free includes core pixel protection, optional webmail-only Shield ad blocking, unknown-pixel controls, a rolling 7-day report, message indicators, tracking-link warnings with local decoding, and allow rules for tracker domains.\n- Pro adds all retained history, the top 30 sender domains, filtered CSV export, and per-sender mute and strict-scan controls.\n\nPaid options are $19 Founders Lifetime for the first 1,000 supporters, $59 Lifetime, $29 Annual, or $3.99 Monthly. Every paid option unlocks the same Pro features. Payments are processed by Lemon Squeezy as Merchant of Record, and each paid plan includes a 30-day refund.\n\nMailshade is open source under AGPL-3.0-or-later.\n\n- Website: https://mailshade.org\n- Privacy Policy: https://mailshade.org/privacy/\n- Terms: https://mailshade.org/terms/\n- Refund Policy: https://mailshade.org/refund/\n- Source: https://mailshade.org/source/\n- Support: support@mailshade.org",
+    "description": "Chrome Web Store detailed description"
+  }
+}

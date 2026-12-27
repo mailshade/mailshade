@@ -1,0 +1,485 @@
+[
+  {
+    "domain": "list-manage.com",
+    "pathPrefix": "/track/open.php",
+    "pathBoundary": true,
+    "vendor": "Mailchimp",
+    "category": "marketing"
+  },
+  {
+    "domain": "list-manage1.com",
+    "pathPrefix": "/track/open.php",
+    "pathBoundary": true,
+    "vendor": "Mailchimp",
+    "category": "marketing"
+  },
+  {
+    "domain": "track.getsidekick.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sigopn01.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sigopn02.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sigopn04.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sigopn05.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.senaluno.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.senaldos.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.senaltres.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.senalquatro.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.senalcinco.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxun.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxdeux.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxtrois.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxquatre.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxcinq.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxsix.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxsept.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxhuit.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxneuf.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signauxdix.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signaleuna.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signaledue.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signaletre.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signalequattro.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.signalecinque.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk01.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk02.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk03.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk04.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk05.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk06.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk07.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk08.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk09.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk10.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk11.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk12.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.strk13.email",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen01.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen02.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen03.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen04.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen05.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen06.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen07.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen08.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen09.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen10.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen11.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "t.sidekickopen12.com",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "constantcontact.com",
+    "pathPrefix": "/images/p1x1.gif",
+    "pathBoundary": true,
+    "vendor": "Constant Contact",
+    "category": "marketing"
+  },
+  {
+    "domain": "rs6.net",
+    "pathPrefix": "/on.jsp",
+    "pathBoundary": true,
+    "vendor": "Constant Contact",
+    "category": "marketing"
+  },
+  {
+    "domain": "t.yesware.com",
+    "pathPrefix": "/t/",
+    "vendor": "Yesware",
+    "category": "sales"
+  },
+  {
+    "domain": "mailtrack.io",
+    "pathPrefix": "/trace/",
+    "vendor": "Mailtrack by Mailsuite",
+    "category": "sales"
+  },
+  {
+    "domain": "mandrillapp.com",
+    "pathPrefix": "/track/open.php",
+    "pathBoundary": true,
+    "vendor": "Mandrill",
+    "category": "other"
+  },
+  {
+    "domain": "sendgrid.net",
+    "pathPrefix": "/wf/open",
+    "pathBoundary": true,
+    "vendor": "SendGrid",
+    "category": "other"
+  },
+  {
+    "domain": "icptrack.com",
+    "pathPrefix": "/icp/track.php",
+    "pathBoundary": true,
+    "vendor": "iContact",
+    "category": "marketing"
+  },
+  {
+    "domain": "s.bl-1.com",
+    "vendor": "Staffbase Employee Email (Bananatag)",
+    "category": "sales"
+  },
+  {
+    "domain": "app.mixmax.com",
+    "pathPrefix": "/api/track",
+    "pathBoundary": true,
+    "vendor": "Mixmax",
+    "category": "sales"
+  },
+  {
+    "domain": "google-analytics.com",
+    "pathPrefix": "/collect",
+    "pathBoundary": true,
+    "vendor": "Google Analytics",
+    "category": "analytics"
+  },
+  {
+    "domain": "mkt4477.com",
+    "pathPrefix": "/open/",
+    "vendor": "Acoustic Campaign",
+    "category": "marketing"
+  },
+  {
+    "domain": "mixpanel.com",
+    "pathPrefix": "/track",
+    "pathBoundary": true,
+    "vendor": "Mixpanel",
+    "category": "analytics"
+  },
+  {
+    "domain": "ec2-52-26-194-35.us-west-2.compute.amazonaws.com",
+    "pathPrefix": "/x/o",
+    "pathBoundary": true,
+    "vendor": "GMass",
+    "category": "sales"
+  },
+  {
+    "domain": "e.customeriomail.com",
+    "pathPrefix": "/e/o/",
+    "vendor": "Customer.io",
+    "category": "crm"
+  },
+  {
+    "domain": "pstmrk.it",
+    "pathPrefix": "/open",
+    "pathBoundary": true,
+    "vendor": "Postmark",
+    "category": "other"
+  },
+  {
+    "domain": "sp1-brevo.net",
+    "pathPrefix": "/mk/op/",
+    "vendor": "Brevo",
+    "category": "marketing"
+  },
+  {
+    "domain": "sparkpostmail.com",
+    "pathPrefix": "/q/",
+    "vendor": "SparkPost",
+    "category": "other"
+  },
+  {
+    "domain": "mjt.lu",
+    "pathPrefix": "/oo/",
+    "vendor": "Mailjet",
+    "category": "other"
+  },
+  {
+    "domain": "cmail19.com",
+    "pathPrefix": "/t/",
+    "vendor": "Campaign Monitor",
+    "category": "marketing"
+  },
+  {
+    "domain": "cmail19.com",
+    "pathPrefix": "/ti/",
+    "vendor": "Campaign Monitor",
+    "category": "marketing"
+  },
+  {
+    "domain": "cmail20.com",
+    "pathPrefix": "/t/",
+    "vendor": "Campaign Monitor",
+    "category": "marketing"
+  },
+  {
+    "domain": "crsend.com",
+    "pathPrefix": "/stats/",
+    "vendor": "CleverReach",
+    "category": "marketing"
+  },
+  {
+    "domain": "substack.com",
+    "pathPrefix": "/o/",
+    "vendor": "Substack",
+    "category": "marketing"
+  },
+  {
+    "domain": "substackcdn.com",
+    "pathPrefix": "/open?",
+    "vendor": "Substack",
+    "category": "marketing"
+  },
+  {
+    "domain": "intercom-mail.com",
+    "pathPrefix": "/q/",
+    "vendor": "Intercom",
+    "category": "crm"
+  },
+  {
+    "domain": "intercom-mail.com",
+    "pathPrefix": "/via/",
+    "vendor": "Intercom",
+    "category": "crm"
+  },
+  {
+    "domain": "mailbutler.io",
+    "pathPrefix": "/tracking/",
+    "vendor": "Mailbutler",
+    "category": "sales"
+  },
+  {
+    "domain": "getblueshift.com",
+    "pathPrefix": "/q/",
+    "vendor": "Blueshift",
+    "category": "marketing"
+  },
+  {
+    "domain": "sendcloud.net",
+    "pathPrefix": "/track/",
+    "vendor": "SendCloud",
+    "category": "other"
+  },
+  {
+    "domain": "smtp.net",
+    "pathPrefix": "/o/",
+    "vendor": "SMTP.com",
+    "category": "other"
+  },
+  {
+    "domain": "travelperk.com",
+    "pathPrefix": "/e/o/",
+    "vendor": "TravelPerk",
+    "category": "other"
+  },
+  {
+    "domain": "nordvpn.com",
+    "pathPrefix": "/q/",
+    "vendor": "NordVPN",
+    "category": "other"
+  },
+  {
+    "domain": "webex.com",
+    "pathPrefix": "/q/",
+    "vendor": "Webex",
+    "category": "other"
+  },
+  {
+    "domain": "t.sidekickopen69.com",
+    "pathPrefix": "/e1t/o/5/",
+    "vendor": "HubSpot Sales",
+    "category": "sales"
+  },
+  {
+    "domain": "spgo.io",
+    "pathPrefix": "/q/",
+    "vendor": "SparkPost",
+    "category": "other"
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.0.0",
+  "retrievedDate": "2026-08-16",
+  "captureMethod": "Each cited public page was fetched with redirects followed and HTTP errors rejected. The response bytes were SHA-256 hashed; copyrighted page bodies are not redistributed here.",
+  "scope": "Documented tracker endpoint patterns and ordinary image assets observed in publisher-controlled pages. Tracker tokens are replaced and HTTP examples are upgraded to HTTPS before safe intercepted probes are generated.",
+  "sources": [
+    {
+      "id": "gmass-primary",
+      "publisher": "GMass",
+      "url": "https://www.gmass.co/blog/tracking-pixel-blockers/",
+      "responseSha256": "0ab3cd1f24fa36b34c42bcf0fe17a98a06730aaf1c169d71513b144c3a686b2a"
+    },
+    {
+      "id": "hubspot-primary",
+      "publisher": "HubSpot",
+      "url": "https://knowledge.hubspot.com/connected-email/troubleshooting-the-hubspot-sales-chrome-extension",
+      "responseSha256": "29285ba089cccc70cf43c0a0d5793104b4580c9d7de9f39cd726f0121911dbc5"
+    },
+    {
+      "id": "sendgrid-primary",
+      "publisher": "Twilio SendGrid",
+      "url": "https://support.sendgrid.com/hc/en-us/articles/360041790933-How-to-Track-Email-Opens",
+      "responseSha256": "9403a876bf6cd47c3fe0910ef76a09f01139fd1598086e50fd7eed493a9ee8b7"
+    },
+    {
+      "id": "customerio-open-primary",
+      "publisher": "Customer.io",
+      "url": "https://docs.customer.io/messaging/channels/email/open-tracking-consent/",
+      "responseSha256": "a34a6a34ab39a7fb1f2e405e64e315ee086ea9247f3a87cf8d67d13e4e4eb27a"
+    },
+    {
+      "id": "customerio-domain-primary",
+      "publisher": "Customer.io",
+      "url": "https://docs.customer.io/messaging/channels/email/deliverability/link-tracking-custom-domain/",
+      "responseSha256": "3566c6e9fa585ef2f9d2f0cf557ad0cdba9f151dec1f3e3faeea4d3d7f64844e"
+    },
+    {
+      "id": "postmark-primary",
+      "publisher": "Postmark",
+      "url": "https://postmarkapp.com/support/article/782-how-does-open-tracking-work",
+      "responseSha256": "ca3aae93a94cf14412eb85898505f1ba51c38ffe795abeaa6a9cd4ecf3efb6a0"
+    },
+    {
+      "id": "mailchimp-image-primary",
+      "publisher": "Mailchimp",
+      "url": "https://mailchimp.com/help/add-alt-text-to-images/",
+      "responseSha256": "ef9d2bf15759750528056fd8d33e55747490e67be44d13486c80a0b143463d87"
+    }
+  ],
+  "observations": [
+    {
+      "id": "positive-gmass-x-o",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary"],
+      "patternUrl": "https://ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o?u=benchmark-recipient&c=benchmark-campaign",
+      "locator": "HTML source line 1256 in the retrieved response",
+      "normalization": "The published HTTP img src was upgraded to HTTPS and recipient/campaign values were replaced.",
+      "basis": "GMass publishes this as an example of its own open-tracking image."
+    },
+    {
+      "id": "positive-mailchimp-open",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary"],
+      "patternUrl": "https://thinkific.us20.list-manage.com/track/open.php?u=benchmark-account&id=benchmark-campaign&e=benchmark-recipient",
+      "locator": "HTML source line 1261 in the retrieved response",
+      "normalization": "Account, campaign and recipient values were replaced.",
+      "basis": "The independently published article shows the URL inside a 1 by 1 tracking image."
+    },
+    {
+      "id": "positive-constant-contact-open",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary"],
+      "patternUrl": "https://r20.rs6.net/on.jsp?ca=benchmark-campaign&a=benchmark-account&c=benchmark-contact&ch=benchmark-channel",
+      "locator": "HTML source line 1264 in the retrieved response",
+      "normalization": "The published HTTP img src was upgraded to HTTPS and identifier values were replaced.",
+      "basis": "The independently published article identifies the embedded image as a tracking-pixel example."
+    },
+    {
+      "id": "positive-sendgrid-wf-open",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary", "sendgrid-primary"],
+      "patternUrl": "https://u123847.ct.sendgrid.net/wf/open?upn=benchmark-recipient-token",
+      "locator": "GMass HTML source line 1267 and SendGrid HTML source lines 254-256 in the retrieved responses",
+      "normalization": "The recipient token was replaced.",
+      "basis": "The exact endpoint is published in an independent example; SendGrid separately confirms that its invisible open image is served from SendGrid.net or a branded domain."
+    },
+    {
+      "id": "positive-hubspot-sidekick-open",
+      "classification": "known-tracker",
+      "sourceIds": ["hubspot-primary"],
+      "patternUrl": "https://t.sidekickopen69.com/e1t/o/5/benchmark-recipient-token",
+      "locator": "HTML source line 3227 in the retrieved response",
+      "normalization": "The published HTTP img src was upgraded to HTTPS and its opaque recipient/query values were replaced.",
+      "basis": "HubSpot publishes this hidden 1 by 1 image while explaining Sales tracking-pixel troubleshooting."
+    },
+    {
+      "id": "positive-customerio-open",
+      "classification": "known-tracker",
+      "sourceIds": ["gmass-primary", "customerio-open-primary", "customerio-domain-primary"],
+      "patternUrl": "https://e.customeriomail.com/e/o/benchmark-recipient-token",
+      "locator": "GMass HTML source line 1270; Customer.io open-consent lines 201-223; Customer.io domain lines 207 and 255",
+      "normalization": "The sender-controlled example host was replaced with Customer.io's documented default tracking host and its opaque token was replaced.",
+      "basis": "Customer.io documents an invisible open pixel and e.customeriomail.com as a default tracking host; the independent example supplies the /e/o/ endpoint shape."
+    },
+    {
+      "id": "benign-gmass-article-hero",
+      "classification": "benign-control",
+      "sourceIds": ["gmass-primary"],
+      "assetUrl": "https://blogcdn.gmass.co/blog/wp-content/uploads/2020/07/Pixel-blockers-featured-image-174kb.png",
+      "locator": "HTML source line 1242 in the retrieved response",
+      "observedWidth": 1001,
+      "observedHeight": 467,
+      "basis": "Visible article hero image in publisher-controlled markup, not an email-open endpoint."
+    },
+    {
+      "id": "benign-hubspot-article-image",
+      "classification": "benign-control",
+      "sourceIds": ["hubspot-primary"],
+      "assetUrl": "https://53.fs1.hubspotusercontent-na1.net/hub/53/hubfs/2025-04-09_09-11-50.png?width=500&height=94&name=2025-04-09_09-11-50.png",
+      "locator": "HTML source line 3077 in the retrieved response",
+      "observedWidth": 500,
+      "observedHeight": 94,
+      "basis": "Visible support-article image with explicit dimensions in publisher-controlled markup."
+    },
+    {
+      "id": "benign-sendgrid-favicon",
+      "classification": "benign-control",
+      "sourceIds": ["sendgrid-primary"],
+      "assetUrl": "https://sendgrid.com/brand/favicons/favicon-16x16.png",
+      "locator": "HTML source line 73 in the retrieved response",
+      "observedWidth": 16,
+      "observedHeight": 16,
+      "basis": "Named 16 by 16 site favicon in publisher-controlled support markup."
+    },
+    {
+      "id": "benign-customerio-doc-image",
+      "classification": "benign-control",
+      "sourceIds": ["customerio-open-primary"],
+      "assetUrl": "https://docs.customer.io/images/email-message-open-tracking.png",
+      "locator": "HTML source line 234 in the retrieved response",
+      "observedWidth": 850,
+      "observedHeight": 824,
+      "basis": "Visible documentation screenshot with explicit dimensions in publisher-controlled markup."
+    },
+    {
+      "id": "benign-postmark-doc-image",
+      "classification": "benign-control",
+      "sourceIds": ["postmark-primary"],
+      "assetUrl": "https://s3.amazonaws.com/helpscout.net/docs/assets/55c3b5cae4b01fdb81eb1259/images/6744972e07276709d1e5756c/file-jJ8NPzl7kr.png",
+      "locator": "HTML source line 683 in the retrieved response",
+      "basis": "Visible support screenshot in Postmark's publisher-controlled article; presentation dimensions are fixed by the benchmark because the source markup does not declare them."
+    },
+    {
+      "id": "benign-mailchimp-template-image",
+      "classification": "benign-control",
+      "sourceIds": ["mailchimp-image-primary"],
+      "assetUrl": "https://gallery.mailchimp.com/example.jpg",
+      "locator": "HTML source line 2744 in the retrieved response",
+      "observedWidth": 600,
+      "observedHeight": 400,
+      "basis": "Mailchimp publishes this regular 600 by 400 image as the src in an accessible custom email-template example; it is not an open-tracking endpoint."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Purchase Received — Mailshade</title>
+    <meta
+      name="description"
+      content="Your Mailshade purchase was received. Check your inbox for your payment receipt and license key."
+    />
+    <meta name="theme-color" content="#0f1115" />
+    <link rel="canonical" href="https://mailshade.org/upgrade-success/" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/assets/icon-128.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <meta property="og:site_name" content="Mailshade" />
+    <meta property="og:title" content="Purchase Received — Mailshade" />
+    <meta
+      property="og:description"
+      content="Check your inbox for your payment receipt and Mailshade license key."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mailshade.org/upgrade-success/" />
+    <meta property="og:image" content="https://mailshade.org/assets/icon-512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="https://mailshade.org/assets/icon-512.png" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script src="/assets/upgrade-success.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="inner">
+        <a class="logo" href="/" aria-label="Mailshade home">
+          <img src="/assets/icon-128.png" alt="" width="28" height="28" aria-hidden="true" />
+          <span>Mailshade</span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/refund/">Refund</a>
+          <a href="https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn" rel="noopener">Install</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="legal">
+        <h1>Purchase Received</h1>
+        <p class="meta">Thanks for supporting Mailshade.</p>
+
+        <p>
+          Your checkout is complete. Your payment provider is sending the receipt and your Mailshade license key to
+          the email address you used at checkout. If this browser has Mailshade installed,
+          activation happens without showing the key on this page.
+        </p>
+
+        <section
+          class="activation-panel"
+          id="activation-panel"
+          data-state="idle"
+          aria-labelledby="activation-heading"
+        >
+          <h2 id="activation-heading">Activation</h2>
+          <p id="activation-status" role="status" aria-live="polite">
+            If you just paid, this page will activate Mailshade Pro automatically.
+          </p>
+          <div id="manual-activation" class="manual-activation" hidden>
+            <p id="license-key-display" class="license-key-display" hidden></p>
+            <button id="copy-license-key" class="button-like" type="button">Copy key</button>
+          </div>
+        </section>
+
+        <h2>Activate Mailshade Pro</h2>
+        <ol>
+          <li>Keep the Mailshade extension installed in this browser.</li>
+          <li>Wait for the activation status above to switch to Pro.</li>
+          <li>
+            If auto-activation is not available, open Settings &rarr; Upgrade. Select the seller
+            shown on your receipt if prompted, then paste the license key from the receipt.
+          </li>
+        </ol>
+
+        <h2>Need help?</h2>
+        <p>
+          If the email does not arrive within a few minutes, check spam first. Then email
+          <code>support@mailshade.org</code> from the same address you used at checkout.
+        </p>
+
+        <h2>Refunds</h2>
+        <p>
+          Every paid tier has a 30-day no-questions refund. See the
+          <a href="/refund/">refund policy</a> for the exact steps.
+        </p>
+
+        <p class="back-home"><a href="/#pricing">&larr; Back to pricing</a></p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <div>&copy; Mailshade &mdash; open-source, AGPL-3.0.</div>
+        <nav aria-label="Footer">
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/refund/">Refund</a>
+          <a href="https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn" rel="noopener">Install</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

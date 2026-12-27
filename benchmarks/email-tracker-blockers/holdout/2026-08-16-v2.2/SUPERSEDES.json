@@ -1,0 +1,44 @@
+{
+  "schema_version": "mailshade.holdout-supersession.v2",
+  "package_id": "email-tracker-blockers-holdout-2026-08-16-v2.2",
+  "supersedes": [
+    {
+      "path_basename": "2026-08-16-v2",
+      "package_sha256": "70e7a2c554660a8281a568f7459a3999588ea1645fc07c854150c201f9306f9e",
+      "manifest_file_sha256": "191f51c589432f2713dbca9729a21a61b1d56d248b34fbf18dbbc4f7081330ee",
+      "full_tree_sha256": "9a769261dd78e50f665e55edd1aec3e9f449b23ef49dd84f7b4c89188863a6b8",
+      "status": "superseded-before-activation",
+      "preservation": "The original sealed directory remains unchanged and independently verifiable.",
+      "reasons": [
+        "The v2 browser arguments included the exact --disable-extensions flag alongside extension-load flags.",
+        "The v2 setup driver was not staged under a benchmark-read-denying boundary and could use CDP as a sealed-file read proxy.",
+        "The v2 contract required a full driver package but did not ship a neutral package template for an existing standalone driver integration.",
+        "The v2 browser environment differed from the common exact Chrome for Testing 148 ranking environment."
+      ]
+    },
+    {
+      "path_basename": "2026-08-16-v2.1",
+      "package_sha256": "8ea8ad4795351d2678628be8272290c6073edac4fabdbea02d492014574d2eb3",
+      "manifest_file_sha256": "dbae26ae8a794090ab59d21a5dd4385581ecd3ccb9c21d81bd0cc820650d1ffe",
+      "full_tree_sha256": "1c8ce1f5d55c38625b72c6e3cedb9fc7d7f6687309d5c139b394b9e5fa2d5574",
+      "status": "superseded-before-valid-efficacy-observation",
+      "preservation": "The original sealed directory remains unchanged and independently verifiable.",
+      "reasons": [
+        "The v2.1 runner hardcoded --headless=new without a browser-owned pregrant path, so an optional host-permission request could wait on an invisible native prompt.",
+        "The v2.1 package did not include a passing product-neutral correct external setup-driver resource/time end-to-end test, so setup-driver compatibility could not be established independently before candidate observations.",
+        "The fail-closed contract classifies setup-incomplete executions as no_observation with zero rows and null scores; such records are never efficacy or ranking evidence."
+      ]
+    }
+  ],
+  "v2_2_corrections": [
+    "The common real-candidate browser launch is headed and unattended, with no --headless flag.",
+    "Before the external setup driver, the runner grants only the declared subset of a sealed seven-origin setup union through Chrome's browser-owned runtime grant followed by the public chrome.permissions.request API; the six scored clients remain unchanged.",
+    "The sealed synthetic MV3 self-test proves request-only negative, private-API-only negative, exact seven-origin combined grant including the non-scored M365 companion, and independently observed permission delta in the same headed mode.",
+    "The same 90000 ms external-driver process contract is exercised by a correct neutral staged driver that produces valid extension-bound readiness evidence well within the limit."
+  ],
+  "activation_rule": "Only observations produced and accepted by the exact sealed v2.2 runner/evaluator may enter efficacy or ranking outputs.",
+  "prohibited_uses": [
+    {"path_basename": "2026-08-16-v2", "uses": ["efficacy", "ranking", "cross-product comparison"]},
+    {"path_basename": "2026-08-16-v2.1", "uses": ["efficacy", "ranking", "cross-product comparison"]}
+  ]
+}

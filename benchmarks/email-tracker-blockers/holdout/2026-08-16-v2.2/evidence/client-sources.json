@@ -1,0 +1,98 @@
+{
+  "schema_version": "mailshade.client-origin-evidence.v2",
+  "retrieved_on": "2026-08-16",
+  "retrieved_on_basis": "local research snapshot date",
+  "research_timezone": "America/Montevideo",
+  "utc_rollover_note": "The HTTPS receipts captured at 2026-08-17T00:48Z correspond to 2026-08-16T21:48-03:00 in America/Montevideo.",
+  "clients": [
+    {
+      "id": "gmail-web",
+      "origin": "https://mail.google.com",
+      "source": "https://support.google.com/mail/answer/8494"
+    },
+    {
+      "id": "outlook-consumer-web",
+      "origin": "https://outlook.live.com",
+      "source": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have"
+    },
+    {
+      "id": "m365-outlook-web",
+      "origin": "https://outlook.office.com",
+      "source": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have"
+    },
+    {
+      "id": "superhuman-web",
+      "origin": "https://mail.superhuman.com",
+      "source": "https://superhuman.com/email"
+    },
+    {
+      "id": "yahoo-mail-web",
+      "origin": "https://mail.yahoo.com",
+      "source": "https://help.yahoo.com/kb/mail"
+    },
+    {
+      "id": "proton-mail-web",
+      "origin": "https://mail.proton.me",
+      "source": "https://proton.me/support/mail-desktop-app"
+    }
+  ],
+  "setup_origins": [
+    {
+      "id": "gmail-web-primary",
+      "scored_client_id": "gmail-web",
+      "role": "primary",
+      "origin": "https://mail.google.com",
+      "source": "https://support.google.com/mail/answer/8494",
+      "receipt_id": "gmail-web-primary"
+    },
+    {
+      "id": "outlook-consumer-web-primary",
+      "scored_client_id": "outlook-consumer-web",
+      "role": "primary",
+      "origin": "https://outlook.live.com",
+      "source": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "receipt_id": "outlook-consumer-web-primary"
+    },
+    {
+      "id": "m365-outlook-web-primary",
+      "scored_client_id": "m365-outlook-web",
+      "role": "primary",
+      "origin": "https://outlook.office.com",
+      "source": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "receipt_id": "m365-outlook-web-primary"
+    },
+    {
+      "id": "m365-outlook-web-office365-companion",
+      "scored_client_id": "m365-outlook-web",
+      "role": "companion",
+      "origin": "https://outlook.office365.com",
+      "source": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "receipt_id": "m365-outlook-web-office365-companion"
+    },
+    {
+      "id": "superhuman-web-primary",
+      "scored_client_id": "superhuman-web",
+      "role": "primary",
+      "origin": "https://mail.superhuman.com",
+      "source": "https://superhuman.com/email",
+      "receipt_id": "superhuman-web-primary"
+    },
+    {
+      "id": "yahoo-mail-web-primary",
+      "scored_client_id": "yahoo-mail-web",
+      "role": "primary",
+      "origin": "https://mail.yahoo.com",
+      "source": "https://help.yahoo.com/kb/mail",
+      "receipt_id": "yahoo-mail-web-primary"
+    },
+    {
+      "id": "proton-mail-web-primary",
+      "scored_client_id": "proton-mail-web",
+      "role": "primary",
+      "origin": "https://mail.proton.me",
+      "source": "https://proton.me/support/mail-desktop-app",
+      "receipt_id": "proton-mail-web-primary"
+    }
+  ],
+  "scope_note": "The six scored clients use minimal local message-body emulations. The seven setup origins are a separately locked host-permission union: one primary per scored client plus documented non-scored companion aliases. Setup companions add no rows or score weight. No claim is made that the emulated class names exhaust current production DOMs."
+}

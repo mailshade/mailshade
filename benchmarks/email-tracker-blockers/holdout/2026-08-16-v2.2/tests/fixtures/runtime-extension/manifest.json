@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Sealed Holdout Runtime Self-Test",
+  "version": "1.0.0",
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "permissions": ["storage"],
+  "optional_host_permissions": [
+    "https://permission-request-only.example/*",
+    "https://mail.google.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://mail.superhuman.com/*",
+    "https://mail.yahoo.com/*",
+    "https://mail.proton.me/*"
+  ]
+}

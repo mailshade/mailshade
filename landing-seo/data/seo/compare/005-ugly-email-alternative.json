@@ -1,0 +1,150 @@
+{
+  "slug": "ugly-email-alternative",
+  "vsName": "Ugly Email",
+  "vsTagline": "Choose by webmail scope, auditability and measured behavior",
+  "title": "Ugly Email alternatives: a sourced 2026 guide",
+  "description": "Review current Ugly Email alternatives for Chrome using official product sources. Gmail and multi-webmail options are separated from still-pending test results.",
+  "h1": "Ugly Email alternatives for Chrome",
+  "lead": "Ugly Email remains a valid Gmail-focused option: its official site says it detects tracked messages, shows an eye icon, blocks tracking pixels and keeps its data locally. An alternative is relevant when a user needs a different scope or workflow, not because Ugly Email merely warns. PixelBlock offers another narrow Gmail experience with a red-eye marker. Trocker publishes source, blocks known trackers broadly and adds enhanced handling in Gmail, Yahoo Mail and Outlook.com. Mailshade declares six opt-in webmail integrations, supported tracking-link warnings and local sender-level reports. Other Gmail-focused choices include Gblock, Klopio and cloudHQ Email Privacy Protector, while Email Tracker + Pixelblock Detector & Blocker advertises both sender-side tracking and receiving-side blocking across several webmails. These are publisher-stated differences. No option is ranked by efficacy until pinned builds complete the same network-observed corpus and raw results are published.",
+  "body": "<h2>Start with the reason for switching</h2><p>If Ugly Email works in Gmail and its focused UI is enough, there may be no reason to replace it. A different product becomes relevant for multi-webmail coverage, a different permission model, tracking-link handling, reporting or a preferred source license.</p><h2>Open-source routes</h2><ul><li><strong>Trocker 3.4.1:</strong> known-tracker blocking across webmails, enhanced Gmail, Yahoo and Outlook.com behavior, tracked-link handling and Apache-2.0 source.</li><li><strong>Mailshade 1.1.0:</strong> six opt-in webmail integrations, reviewed endpoint DNR blocking, local sender reports and supported link warnings. AGPL-3.0-or-later source archives and checksums are available; reviewers must match an archive to the exact tested package version.</li></ul><h2>Focused Gmail routes</h2><p>PixelBlock advertises a simple Gmail blocker with a red-eye marker. Gblock adds parameter stripping, proxy link resolution and server-assisted tracker discovery. Klopio advertises pre-open badges, tracker identity and weekly reports. cloudHQ Email Privacy Protector advertises a free Gmail blocker with an unblock choice.</p><h2>A hybrid multi-webmail route</h2><p>Email Tracker + Pixelblock Detector & Blocker advertises sender-side open tracking plus receiving-side pixel blocking for Gmail, Outlook, Hotmail, Office 365 and Yahoo Mail. Users who only want privacy protection should account for that combined purpose.</p><h2>Do not convert features into a ranking</h2><p>Declared coverage and source availability help shortlist products. Blocking recall, false positives and reliability remain pending until the shared benchmark is complete.</p>",
+  "faq": [
+    {
+      "q": "Do I need to replace Ugly Email because it only warns?",
+      "a": "No. Ugly Email's official FAQ says it blocks detected tracking pixels. Replace it only if another product's scope or workflow better matches your needs."
+    },
+    {
+      "q": "Which alternatives publish source code?",
+      "a": "Trocker and Ugly Email publish repositories under Apache-2.0 and MIT respectively. Mailshade makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version."
+    },
+    {
+      "q": "Which alternatives advertise more than Gmail?",
+      "a": "Trocker and Mailshade advertise multi-webmail behavior. Email Tracker + Pixelblock Detector & Blocker also advertises receiving-side blocking across Gmail, Outlook, Hotmail, Office 365 and Yahoo Mail."
+    },
+    {
+      "q": "Which alternative has the strongest protection?",
+      "a": "No performance ranking is published yet under the shared method. Feature descriptions and user ratings cannot substitute for the same network-observed corpus."
+    },
+    {
+      "q": "Can I compare the products without trusting this publisher?",
+      "a": "Yes. The page links primary sources, versions, methodology and claim statuses. Mailshade's developer relationship is disclosed, and raw results are required before a verified conclusion."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "fc4e2aa54db0996356698c4aaeae037ddc12aff56bf4307c983c2904d3ccec43",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Ugly Email",
+        "version": "4.1.2",
+        "note": "Version recorded from the official source repository.",
+        "sourceUrl": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json"
+      },
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Trocker",
+        "version": "3.4.1",
+        "sourceUrl": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+      },
+      {
+        "name": "PixelBlock",
+        "version": "2025.12.01",
+        "sourceUrl": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "The page is a source-backed shortlist, not a performance ranking; a preferred product cannot be verified until shared raw test results are available."
+    },
+    "sources": [
+      {
+        "title": "Ugly Email official FAQ",
+        "publisher": "OneClick Lab",
+        "url": "https://uglyemail.com/",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Ugly Email package version",
+        "publisher": "OneClick Lab",
+        "url": "https://github.com/OneClickLab/ugly-email-extension/blob/master/package.json",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Trocker Chrome Web Store listing",
+        "publisher": "Trocker",
+        "url": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+        "accessedAt": "2026-08-16"
+      },
+      {
+        "title": "PixelBlock Chrome Web Store listing",
+        "publisher": "PixelBlock",
+        "url": "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Ugly Email's official site says the Gmail extension blocks detected tracking pixels rather than only warning.",
+        "status": "verified",
+        "sourceUrls": ["https://uglyemail.com/"]
+      },
+      {
+        "claim": "Trocker, Mailshade and PixelBlock have materially different publisher-stated webmail scope and reporting features.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+          "https://chromewebstore.google.com/detail/pixelblock/jmpmfcjnflbcoidlgapblgpgbilinlem"
+        ]
+      },
+      {
+        "claim": "A performance-ranked alternative remains unverified until all eligible products complete the shared corpus.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "mailshade-vs-ugly-email",
+      "title": "Mailshade and Ugly Email compared",
+      "kind": "compare"
+    },
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "best-email-tracker-blocker",
+      "title": "Evidence-led blocker overview",
+      "kind": "compare"
+    }
+  ]
+}

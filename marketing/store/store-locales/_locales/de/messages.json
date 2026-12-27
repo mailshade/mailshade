@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "Lokale Erkennung · Beispieldaten"
+  },
+  "screenshot_popup_headline": {
+    "message": "E-Mail-Tracker erkennen"
+  },
+  "screenshot_popup_subhead": {
+    "message": "Erkannte Pixel und Tracking-Links direkt im Mailshade-Fenster sehen."
+  },
+  "screenshot_report_eyebrow": {
+    "message": "Lokale Berichte · Beispieldaten"
+  },
+  "screenshot_report_headline": {
+    "message": "Tracking-Aktivitäten verstehen"
+  },
+  "screenshot_report_subhead": {
+    "message": "Nach Datum und Absender filtern. Free: 7 Tage; Pro: gesamter gespeicherter Verlauf."
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "Ihre Entscheidung"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "Nur gewünschte Postfächer aktivieren"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "Wählen Sie einen E-Mail-Dienst. Zugriff wird nur für ausgewählte Websites angefragt."
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "Postfachschutz · Beispielnachricht"
+  },
+  "screenshot_inbox_headline": {
+    "message": "Tracker direkt im Postfach erkennen"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "Eine Markierung in der Liste und eine Übersicht in der geöffneten Nachricht."
+  },
+  "screenshot_link_eyebrow": {
+    "message": "Sicherere Links · Beispiel"
+  },
+  "screenshot_link_headline": {
+    "message": "Wählen Sie das Ziel eines Links"
+  },
+  "screenshot_link_subhead": {
+    "message": "Bei erkannten Tracking-Links lässt sich das direkte Ziel vor dem Öffnen anzeigen."
+  },
+  "preview_search": {
+    "message": "E-Mails durchsuchen"
+  },
+  "preview_compose": {
+    "message": "Schreiben"
+  },
+  "preview_inbox": {
+    "message": "Posteingang"
+  },
+  "preview_starred": {
+    "message": "Markiert"
+  },
+  "preview_snoozed": {
+    "message": "Zurückgestellt"
+  },
+  "preview_sent": {
+    "message": "Gesendet"
+  },
+  "preview_drafts": {
+    "message": "Entwürfe"
+  },
+  "preview_primary": {
+    "message": "Allgemein"
+  },
+  "preview_subject": {
+    "message": "Ihr Datenschutz-Ratgeber"
+  },
+  "preview_sample": {
+    "message": "Beispielnachricht"
+  },
+  "preview_cta": {
+    "message": "Ratgeber öffnen"
+  },
+  "preview_hello": {
+    "message": "Guten Tag!"
+  },
+  "preview_body": {
+    "message": "Hier ist der gewünschte Datenschutz-Ratgeber. Über den Link unten können Sie ihn lesen."
+  },
+  "storeDesc": {
+    "message": "Sie wählen, welche Postfächer bei Proton Mail, Gmail, Outlook oder Yahoo Mail geschützt werden. Mailshade blockiert Anfragen an bekannte Zählpixel und markiert verdächtige Pixel. Der Bericht mit den Funden bleibt auf Ihrem Gerät. Lädt der Anbieter ein Bild über seinen Proxy, kann Mailshade nur Signale melden, die im Browser sichtbar sind.\n\nKERNFUNKTIONEN\n\n- Blockieren Sie Anfragen an bekannte Tracking-Pixel-Endpunkte mit Chrome-Manifest-V3-Netzwerkregeln.\n- Aktivieren Sie Mailshade Shield optional, um Netzwerkanfragen an Domains aus einer mitgelieferten, fest versionierten Liste bekannter Werbeserver zu blockieren – nur innerhalb aktivierter Webmail-Ursprünge.\n- Lassen Sie unbekannte Pixel standardmäßig nur erkennen oder aktivieren Sie separat die Neutralisierung ausschließlich für direkt ausgelieferte winzige oder ausgeblendete Verdachtsbilder mit höchster Konfidenz.\n- Sehen Sie erkannte Pixel und Tracking-Links in einer geöffneten Nachricht.\n- Prüfen Sie Aktivitäten nach Datum, Absenderdomain, Mail-Client, Auslieferungsart und danach, ob ein Verdachtspixel nur erkannt oder in der Nachricht neutralisiert wurde.\n- Lassen Sie sich vor erkannten Tracking-Weiterleitungen warnen und öffnen Sie das echte Ziel direkt, wenn es sicher aus der Adresse dekodiert werden kann.\n- Passen Sie die Erkennung an, erlauben Sie ausgewählte Domains, löschen Sie den Verlauf oder exportieren Sie Mailshade-eigene Daten als JSON.\n- Markieren Sie die passende Posteingangszeile, wenn der Webmail-Dienst eine stabile Nachrichtenkennung bereitstellt.\n- Nutzen Sie ein helles, dunkles oder automatisches Design in zehn Oberflächensprachen.\n\nKOMPATIBILITÄT UND BERECHTIGUNGEN\n\nAktivieren Sie nur die Postfächer, die Sie verwenden. Jeder unterstützte Dienst wird separat aktiviert. Mailshade fordert niemals Zugriff auf <all_urls> an und prüft kein Postfach, bevor Sie den Zugriff auf die jeweilige Webmail-Website gewähren.\n\nMailshade Shield ist standardmäßig ausgeschaltet und arbeitet unabhängig vom E-Mail-Tracking-Schutz. Es nutzt ausschließlich mitgelieferte Regeln und lädt zur Laufzeit keine entfernten Filterlisten herunter. Shield blockiert passende Netzwerkanfragen, führt aber keine kosmetische Seitenbereinigung durch. Deshalb können eine vom Anbieter selbst bereitgestellte Werbezeile oder ein leerer Platzhalter sichtbar bleiben.\n\nUnbekannte Pixel werden standardmäßig nur erkannt. Die separate Neutralisierungsoption gilt ausschließlich für direkt ausgelieferte winzige oder ausgeblendete Bilder mit den stärksten Verdachtssignalen. Bilder über Proxys des Webmail-Anbieters bleiben im Modus „nur erkennen“. Da die DOM-Aktion nach Beginn einer Bildanfrage erfolgen kann, beweist ein neutralisiertes Bild nicht, dass die erste Netzwerkanfrage verhindert wurde.\n\nAktuelle Kompatibilitätsliste: https://mailshade.org/platform/\n\nDATENSCHUTZ DURCH TECHNIK\n\nDer Erkennungsverlauf bleibt im lokalen IndexedDB und wird nicht an Mailshade gesendet. Nachrichteninhalte werden nicht gespeichert. Zur Erkennung und Zuordnung verarbeitet die Erweiterung Absendermetadaten, undurchsichtige Nachrichten- oder Thread-IDs des Webmail-Dienstes sowie relevante Bild- und Linkadressen. Chrome Sync kann Einstellungen synchronisieren, wenn die Browsersynchronisierung aktiviert ist. Bezahlte Aktivierung und optionale Absturzberichte sind getrennte, vom Nutzer gestartete Funktionen der Datenschutzerklärung.\n\nFREE UND PRO\n\nJede Neuinstallation enthält eine 14-tägige Pro-Testphase ohne Kreditkarte.\n\n- Free umfasst den grundlegenden Pixelschutz, optionales webmail-spezifisches Shield-Werbeblocking, Einstellungen für unbekannte Pixel, einen rollierenden 7-Tage-Bericht, Nachrichtenindikatoren, Tracking-Link-Warnungen mit lokaler Dekodierung und Zulassungsregeln für Tracker-Domains.\n- Pro ergänzt den gesamten gespeicherten Verlauf, die 30 wichtigsten Absenderdomains, gefilterten CSV-Export sowie stummgeschaltete und strenge Prüfung je Absender.\n\nZur Auswahl stehen $19 Founders Lifetime für die ersten 1.000 Unterstützer, $59 Lifetime, $29 Annual oder $3.99 Monthly. Jede bezahlte Option schaltet dieselben Pro-Funktionen frei. Lemon Squeezy verarbeitet Zahlungen als Merchant of Record; jeder Plan enthält eine 30-tägige Rückerstattung.\n\nMailshade ist Open Source unter AGPL-3.0-or-later.\n\n- Website: https://mailshade.org\n- Datenschutzerklärung: https://mailshade.org/privacy/\n- Nutzungsbedingungen: https://mailshade.org/terms/\n- Rückerstattung: https://mailshade.org/refund/\n- Quellcode: https://mailshade.org/source/\n- Support: support@mailshade.org",
+    "description": "Detaillierte Beschreibung im Chrome Web Store"
+  }
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — Gmail install-onboarding tracker fixture</title>
+    <style>
+      body {
+        font:
+          14px / 1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial, sans-serif;
+        margin: 16px;
+        max-width: 720px;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: 18px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      tr.zA {
+        border-bottom: 1px solid #e2e8f0;
+      }
+      td {
+        padding: 8px;
+      }
+      td.yX.xY {
+        width: 240px;
+      }
+      .opened {
+        margin-top: 24px;
+        border: 1px solid #e2e8f0;
+        padding: 12px;
+        border-radius: 6px;
+      }
+      .opened h2 {
+        margin: 0 0 8px;
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Gmail fixture (install-onboarding e2e)</h1>
+
+    <!--
+      One Gmail-shaped inbox row with a known tracker vendor.
+      `tr.zA` is what gmailAdapter.findEmailRows() matches.
+      `.yX.xY .zF[name][email]` is what gmailAdapter.extractSender() pulls.
+    -->
+    <table role="presentation">
+      <tbody>
+        <tr class="zA" id="row-mailchimp">
+          <td class="yX xY">
+            <span class="zF" name="Mailchimp News" email="news@list-manage.com">
+              Mailchimp News
+            </span>
+          </td>
+          <td class="y6">Black Friday is here — 50% off everything</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!--
+      Opened-message container — `.ii.gt` is what gmailAdapter.findOpenedEmail()
+      matches. insertOpenedBanner() prepends `.mailshade-banner` inside it.
+    -->
+    <section class="opened" aria-label="opened email body">
+      <h2>Opened: Black Friday is here</h2>
+      <div class="ii gt" id="opened-message-body">
+        <p>Open the deal now — limited time.</p>
+        <img
+          alt=""
+          src="https://list-manage.com/track/open.php?u=fixture&id=fixture"
+          width="1"
+          height="1"
+        />
+      </div>
+    </section>
+  </body>
+</html>

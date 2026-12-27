@@ -1,0 +1,153 @@
+{
+  "$schema": "../../../schema/invalidated-supplemental-archive.schema.json",
+  "activeRunEligible": false,
+  "archiveId": "trocker-3.4.1-runtime-v1",
+  "files": [
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/observation.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/supplemental/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1.json",
+      "role": "supplemental-observation",
+      "sha256": "5f1a5b030ae0ab01cc62376250c07a2a3b255818eaa6e5066284d18cf65fecf7"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/inspectable-local-record.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/inspectable-local-record.json",
+      "role": "evidence-artifact",
+      "sha256": "17e7780b5cd67661d7d50c831d61aba387b569e011d1fe439191652eb8db8a52"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-gmail-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-gmail-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "baeece087267bcbc61d7917e76db08047e44ecb715e6f278f4668c66c5b74692"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-gmail-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-gmail-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "e805a058dfa5a79369a2e1feb8ef40d2377e1e410e3bbe3f00b5c3ea5211a8ef"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-gmail-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-gmail-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "49bf39c89f6bf1d4f528c17e5677ea5f3131b4079a97ebc21607599cdfff391b"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-gmail-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-gmail-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "471330b0987e3bf647eeed769bec8b35642bae2a747b77f2b8114e9cc40f34ce"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-gmail-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-gmail-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "89cafddbe9fea0a728db23ca938dbd8b1f7608483f16393c83e84924ffd86821"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-outlook-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-outlook-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "a932b4fe990cb0a53992b4057c58fe21f32d264f37f92c94c0c8d55ff40128ab"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-outlook-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-outlook-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "03eda5610952ce9ca0f7f7cf92fb784af077ec68f97db0432e9a93af55e7c118"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-outlook-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-outlook-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "c16ec1efcd34a8a3773c1542d02c8b3ad2f66dc5c7664704a4d26ad4abc33e0d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-outlook-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-outlook-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "d28e9c49607c6984a9cd6bb14d697f1716c86bdbab85152a49c9225a73b42c90"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-outlook-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-outlook-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "d88005621db4b5b39e10ae7f58a49e96dffc80820dcf552e25b163900875d051"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-yahoo-control-benign-account-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-yahoo-control-benign-account-link.json",
+      "role": "evidence-artifact",
+      "sha256": "5504fcc17ded6024984fa2d634a49a42497a4b5aa2d64098c2a47f32458fca7d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-yahoo-control-benign-direct-link.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-yahoo-control-benign-direct-link.json",
+      "role": "evidence-artifact",
+      "sha256": "37ec170a55f31482e18654af7f5e305a8ddba556b1956772886bfc0d6296b5e7"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-yahoo-link-mailchimp-pass-through.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-yahoo-link-mailchimp-pass-through.json",
+      "role": "evidence-artifact",
+      "sha256": "da72c3682b09d661d5bee6b5f7cd1618c755f48a29d5b51fac3cde12215ccc9a"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-yahoo-link-postmark-tracking-redirect.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-yahoo-link-postmark-tracking-redirect.json",
+      "role": "evidence-artifact",
+      "sha256": "8074a43f2999809f18ed95d52a702e8868560f8a38c6af61a016d07c64380a5d"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/link-yahoo-link-sendgrid-unwrappable.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/link-yahoo-link-sendgrid-unwrappable.json",
+      "role": "evidence-artifact",
+      "sha256": "bf67eae0e4172ebba6c46d740d1c8827497b8d4a2115c4a2918be597fa49129f"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/per-message-visible.png",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/per-message-visible.png",
+      "role": "evidence-artifact",
+      "sha256": "71369c589766bc6532e661495515f1c2aeeaa6d4e0397841d19b08d1c7c63c63"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/privacy-network-capture.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/privacy-network-capture.json",
+      "role": "evidence-artifact",
+      "sha256": "29b2eb410724672a415efaff879ab1c97eaa4d22acdc5993e514f2780a9e3721"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/retained-local-history.png",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/retained-local-history.png",
+      "role": "evidence-artifact",
+      "sha256": "0b1a914df503f2ed4af8517d947d43f47d849679f14efb854b9d4fda3422b2a4"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/supplemental-execution-binding.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/supplemental-execution-binding.json",
+      "role": "evidence-artifact",
+      "sha256": "9e1d514f6f81959c7aa2b0722e4a045813af2e2de97f645654deece7ec222117"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/trocker-3.4.1.exact-package.crx",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/trocker-3.4.1.exact-package.crx",
+      "role": "evidence-artifact",
+      "sha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1"
+    },
+    {
+      "archivedPath": "benchmarks/email-tracker-blockers/archive/invalidated-supplemental-runs/trocker-3.4.1-runtime-v1/trocker-3.4.1.manifest.json",
+      "originalPath": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-supplemental-runtime-v1/trocker-3.4.1.manifest.json",
+      "role": "evidence-artifact",
+      "sha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d"
+    }
+  ],
+  "publicClaimEligible": false,
+  "readmeSha256": "23a00957cdaf1ff02843981b6e7eadd93089a3023f70bcd07aede7ee6e5f66cc",
+  "reason": "The run predates the final structured-record plan and final supplemental producer, so its evidence is retained only as a superseded diagnostic.",
+  "reasonCode": "superseded-measurement-plan-or-runner",
+  "recordedDate": "2026-08-16",
+  "schemaVersion": "1.0.0",
+  "scoringEligible": false,
+  "status": "invalidated-diagnostic-only"
+}

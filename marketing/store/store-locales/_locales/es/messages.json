@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "Detección local · datos de ejemplo"
+  },
+  "screenshot_popup_headline": {
+    "message": "Identifica rastreadores de correo"
+  },
+  "screenshot_popup_subhead": {
+    "message": "Consulta los píxeles y enlaces de rastreo detectados en la ventana de Mailshade."
+  },
+  "screenshot_report_eyebrow": {
+    "message": "Informes locales · datos de ejemplo"
+  },
+  "screenshot_report_headline": {
+    "message": "Comprende el rastreo de tu correo"
+  },
+  "screenshot_report_subhead": {
+    "message": "Filtra por fecha y remitente. Free: 7 días; Pro: todo el historial conservado."
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "Tú eliges"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "Activa solo los correos que utilizas"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "Elige un servicio de correo. Solo se solicita acceso a los sitios seleccionados."
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "Protección del correo · ejemplo"
+  },
+  "screenshot_inbox_headline": {
+    "message": "Detecta rastreadores en tu correo"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "Un indicador en la lista y un resumen al abrir el mensaje."
+  },
+  "screenshot_link_eyebrow": {
+    "message": "Enlaces más seguros · ejemplo"
+  },
+  "screenshot_link_headline": {
+    "message": "Elige el destino del enlace"
+  },
+  "screenshot_link_subhead": {
+    "message": "Los enlaces de rastreo reconocidos pueden mostrar el destino directo antes de continuar."
+  },
+  "preview_search": {
+    "message": "Buscar correo"
+  },
+  "preview_compose": {
+    "message": "Redactar"
+  },
+  "preview_inbox": {
+    "message": "Recibidos"
+  },
+  "preview_starred": {
+    "message": "Destacados"
+  },
+  "preview_snoozed": {
+    "message": "Pospuestos"
+  },
+  "preview_sent": {
+    "message": "Enviados"
+  },
+  "preview_drafts": {
+    "message": "Borradores"
+  },
+  "preview_primary": {
+    "message": "Principal"
+  },
+  "preview_subject": {
+    "message": "Tu guía de privacidad"
+  },
+  "preview_sample": {
+    "message": "Mensaje de ejemplo"
+  },
+  "preview_cta": {
+    "message": "Abrir la guía"
+  },
+  "preview_hello": {
+    "message": "¡Hola!"
+  },
+  "preview_body": {
+    "message": "Aquí tienes la guía de privacidad que pediste. Abre el enlace de abajo para leerla."
+  },
+  "storeDesc": {
+    "message": "Elige los buzones web que quieres proteger en Proton Mail, Gmail, Outlook o Yahoo Mail. Mailshade bloquea solicitudes a píxeles de rastreo conocidos y señala píxeles sospechosos. El informe de detecciones se guarda en tu dispositivo. Si el proveedor carga una imagen mediante su proxy, Mailshade solo puede informar de lo que detecta en el navegador.\n\nFUNCIONES PRINCIPALES\n\n- Bloquea solicitudes que coincidan con el catálogo revisado de endpoints conocidos de píxeles de rastreo mediante reglas de Chrome Manifest V3.\n- Activa opcionalmente Mailshade Shield para bloquear solicitudes de red a dominios incluidos en una lista empaquetada y fijada de servidores de anuncios conocidos, únicamente dentro de los orígenes de webmail habilitados.\n- Mantén los píxeles desconocidos en modo de solo detección de forma predeterminada o activa por separado la neutralización únicamente de imágenes sospechosas diminutas u ocultas, entregadas directamente y con la máxima confianza.\n- Consulta los píxeles detectados y los enlaces de rastreo reconocidos dentro de un mensaje abierto.\n- Revisa la actividad por fecha, dominio del remitente, cliente de correo, tipo de entrega y si un píxel sospechoso solo se detectó o se neutralizó en el mensaje.\n- Recibe un aviso antes de abrir una redirección de rastreo reconocida y abre el destino real directamente cuando pueda descodificarse de forma segura.\n- Ajusta la sensibilidad, permite dominios seleccionados, borra el historial o exporta los datos propios de Mailshade como JSON.\n- Marca la fila correspondiente de la bandeja de entrada cuando el servicio proporciona un identificador estable del mensaje.\n- Elige apariencia clara, oscura o automática en diez idiomas de interfaz.\n\nCOMPATIBILIDAD Y PERMISOS\n\nHabilita solo las bandejas de entrada que utilices. Cada servicio compatible se activa por separado. Mailshade nunca solicita acceso a <all_urls> y no inspecciona una bandeja hasta que concedes acceso al sitio de webmail correspondiente.\n\nMailshade Shield está desactivado de forma predeterminada y es independiente de la protección contra el rastreo por correo. Solo utiliza reglas empaquetadas y no descarga listas de filtros remotas durante la ejecución. Shield bloquea solicitudes de red coincidentes, pero no realiza una limpieza visual de la página; por ello, una fila de anuncios propia del proveedor o un marcador vacío pueden seguir visibles.\n\nLos píxeles desconocidos se detectan únicamente de forma predeterminada. La opción separada de neutralización se aplica solo a imágenes diminutas u ocultas entregadas directamente y con las señales de sospecha más fuertes. Las imágenes servidas por proxies del proveedor de webmail permanecen en modo de solo detección. Como la acción en el DOM puede ejecutarse después de iniciarse una solicitud de imagen, que una imagen se haya neutralizado no demuestra que se evitara su primera solicitud de red.\n\nConsulta la lista de compatibilidad actual: https://mailshade.org/platform/\n\nPRIVACIDAD DESDE EL DISEÑO\n\nEl historial de detecciones se almacena en IndexedDB local y no se envía a Mailshade. No se guarda el cuerpo de los mensajes. Para detectar y atribuir rastreadores, la extensión procesa metadatos del remitente, identificadores opacos de mensaje o conversación proporcionados por el webmail y las direcciones de imágenes o enlaces pertinentes. Chrome Sync puede sincronizar preferencias cuando la sincronización del navegador está activada. La activación de pago y los informes opcionales de fallos son funciones separadas iniciadas por el usuario y descritas en la Política de Privacidad.\n\nFREE Y PRO\n\nCada instalación nueva incluye una prueba Pro de 14 días sin tarjeta.\n\n- Free incluye la protección básica contra píxeles, el bloqueo opcional de anuncios de Shield limitado al webmail, los controles de píxeles desconocidos, un informe de los últimos 7 días, indicadores en mensajes, avisos de enlaces de rastreo con descodificación local y reglas para permitir dominios rastreadores.\n- Pro añade todo el historial conservado, los 30 principales dominios de remitentes, exportación CSV filtrada y controles por remitente para silenciar o aplicar un análisis estricto.\n\nPuedes elegir $19 Founders Lifetime para los primeros 1.000 colaboradores, $59 Lifetime, $29 Annual o $3.99 Monthly. Todas las opciones de pago desbloquean las mismas funciones Pro. Lemon Squeezy procesa los pagos como Merchant of Record y cada plan incluye un reembolso de 30 días.\n\nMailshade es de código abierto con licencia AGPL-3.0-or-later.\n\n- Sitio web: https://mailshade.org\n- Política de Privacidad: https://mailshade.org/privacy/\n- Términos: https://mailshade.org/terms/\n- Reembolsos: https://mailshade.org/refund/\n- Código fuente: https://mailshade.org/source/\n- Soporte: support@mailshade.org",
+    "description": "Descripción detallada de Chrome Web Store"
+  }
+}

@@ -1,0 +1,46 @@
+# scripts/deploy/webhook-compose.yml — deploy-time compose for
+# apps/webhook/ on the shared VPS.
+#
+# Why a separate file (vs apps/webhook/docker-compose.yml)?
+#
+#   The shared VPS hosts other tenants that already occupy
+#   127.0.0.1:3000-3003 (tabwell, kovidiet, docaddin). The vanilla
+#   compose binds 127.0.0.1:3001:3001 and clashes. This file moves the
+#   *host* port to 127.0.0.1:3010 — the container still listens on 3001
+#   internally (the app reads PORT from .env.production) so the
+#   healthcheck against 127.0.0.1:3001 inside the container stays
+#   correct.
+#
+#   Nginx vhost at /etc/nginx/mailshade/auth.mailshade.org.conf
+#   reverse-proxies to 127.0.0.1:3010 to match.
+#
+# Used by scripts/deploy.sh as:
+#   docker compose -p mailshade -f docker-compose.deploy.yml up -d --no-build
+# from the deployed apps/webhook/ directory on the VPS, after this file
+# is rsynced in via ssh+cat.
+
+services:
+  mailshade-webhook:
+    image: mailshade/webhook:latest
+    container_name: mailshade-webhook
+    restart: unless-stopped
+    # Host port 3010 → container port 3001 (PORT=3001 in env, hard-coded
+    # in the image's Dockerfile ENV). 3001 on host is taken by another
+    # tenant (kovidiet_app_eu).
+    ports:
+      - '127.0.0.1:3010:3001'
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - ./.env.production
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', '--tries=1', 'http://127.0.0.1:3001/healthz']
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'

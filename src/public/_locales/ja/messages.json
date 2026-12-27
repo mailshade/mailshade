@@ -1,0 +1,1049 @@
+{
+  "onboarding_first_action_inactive_title": {
+    "message": "メールサービスはまだ有効になっていません"
+  },
+  "onboarding_first_action_inactive_body": {
+    "message": "選択したメールサービスへのアクセス権がないと、Mailshade はメールを確認できません。今すぐ選択するか、後で設定から有効にしてください。"
+  },
+  "onboarding_first_step_inbox": {
+    "message": "受信トレイを開き、すでに開いていたメールのタブを再読み込みします。"
+  },
+  "onboarding_first_step_popup": {
+    "message": "メールを開き、ブラウザのツールバーにある Mailshade アイコンで状態を確認します。追跡が検出されなくても、追跡がないとは限りません。"
+  },
+  "onboarding_first_step_report": {
+    "message": "ローカルレポートで検出された活動を確認します。Mailshade が追跡を検出するまでは空のままです。"
+  },
+  "popup_shield_title": { "message": "Mailshade Shield" },
+  "popup_shield_manage": { "message": "広告ブロックを設定" },
+  "popup_shield_checking": { "message": "広告ブロックの状態を確認中…" },
+  "popup_shield_off": { "message": "広告ブロックはオフです。トラッカー保護とは別の設定です。" },
+  "popup_shield_enabled": { "message": "このメールサービスの広告ブロックルールは有効です。" },
+  "popup_shield_inactive": { "message": "このメールサービスでは広告ブロックが有効ではありません。" },
+  "popup_shield_other_tab": { "message": "有効にしたメールサービスを開いて広告ブロックを確認してください。" },
+  "popup_shield_unavailable": { "message": "広告ブロックの状態を確認できませんでした。" },
+  "appName": {
+    "message": "Mailshade",
+    "description": "Extension name."
+  },
+  "extName": {
+    "message": "Mailshade — メールトラッカー・ブロッカー",
+    "description": "Chrome ウェブストアでの拡張機能名。"
+  },
+  "extDescription": {
+    "message": "ウェブメールで既知の追跡ピクセルをブロック。検出した追跡リンクを警告し、検出結果は端末内のレポートで確認できます。",
+    "description": "Chrome ウェブストアの短い説明。"
+  },
+  "commandOpenPopup": {
+    "message": "Mailshade のポップアップを開く"
+  },
+  "commandOpenReport": {
+    "message": "完全なレポートを開く"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "settings_label": {
+    "message": "設定"
+  },
+  "review_prompt_title": {
+    "message": "ご感想をお聞かせください"
+  },
+  "review_prompt_body": {
+    "message": "Mailshade の使い心地はいかがですか？率直なレビューで、他の方の選択をお手伝いください。"
+  },
+  "review_prompt_leave": {
+    "message": "レビューを書く"
+  },
+  "review_prompt_later": {
+    "message": "今はしない"
+  },
+  "review_prompt_never": {
+    "message": "今後表示しない"
+  },
+  "today_label": {
+    "message": "今日"
+  },
+  "this_week_top_trackers": {
+    "message": "今日 · 主なトラッカー"
+  },
+  "kpi_trackers_blocked": {
+    "message": "確認済みトラッカー"
+  },
+  "kpi_senders_tracked": {
+    "message": "確認済みの送信者"
+  },
+  "kpi_links_stripped": {
+    "message": "確認済みトラッキングリンク"
+  },
+  "cta_open_full_report": {
+    "message": "完全なレポートを開く ↗"
+  },
+  "empty_today_message": {
+    "message": "確認済みイベントの送信者情報はありません。"
+  },
+  "last_detection_with_value": {
+    "message": "最新の信号: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "report_title": {
+    "message": "Mailshade — トラッカーレポート"
+  },
+  "range_last_7_days": {
+    "message": "過去7日間"
+  },
+  "range_last_30_days": {
+    "message": "過去30日間"
+  },
+  "range_last_90_days": {
+    "message": "過去90日間"
+  },
+  "export_csv": {
+    "message": "CSVをエクスポート"
+  },
+  "export_csv_pro": {
+    "message": "CSVをエクスポート — Pro"
+  },
+  "exporting_csv": {
+    "message": "エクスポート中…"
+  },
+  "export_csv_error": {
+    "message": "レポートをエクスポートできませんでした。もう一度お試しください。"
+  },
+  "kpi_tracker_events": {
+    "message": "確認済みトラッカーイベント"
+  },
+  "kpi_senders_unique": {
+    "message": "確認済みイベントがある送信者"
+  },
+  "kpi_link_trackers": {
+    "message": "確認済みリンクトラッカー"
+  },
+  "kpi_vs_prev_period": {
+    "message": "前期間比"
+  },
+  "kpi_no_prior_data": {
+    "message": "前期間のデータなし"
+  },
+  "top_senders": {
+    "message": "確認済みイベントがある送信者"
+  },
+  "table_sender": {
+    "message": "送信者"
+  },
+  "table_trackers": {
+    "message": "確認済みイベント"
+  },
+  "table_last_seen": {
+    "message": "最終確認"
+  },
+  "empty_no_trackers_yet": {
+    "message": "確認済みトラッカーの送信者はまだありません。疑わしい信号は「最近のアクティビティ」に表示されます。"
+  },
+  "empty_today_title": {
+    "message": "今日は確認済みトラッカーイベントがありません"
+  },
+  "empty_today_body": {
+    "message": "Mailshade は今日、有効な受信トレイで確認済みトラッカーの動作を記録していません。"
+  },
+  "empty_proton_caveat": {
+    "message": "Proton は、Mailshade が確認する前にトラッキングピクセルを削除したり、リモート画像をプロキシ経由で読み込んだりする場合があります。件数が 0 でも、元のメールにトラッカーがなかったことの証明にはなりません。"
+  },
+  "tab_health_ready": { "message": "このメールタブに接続されています。" },
+  "tab_health_repaired": { "message": "このメールタブへの接続を復旧しました。" },
+  "tab_health_disabled": { "message": "このメールでは Mailshade が無効です。" },
+  "tab_health_permission_required": {
+    "message": "このメールにはサイトへのアクセスが必要です。"
+  },
+  "tab_health_unavailable": {
+    "message": "接続できませんでした。再試行するか、メールタブを再読み込みしてください。"
+  },
+  "tab_health_unavailable_generic": {
+    "message": "このタブを確認できませんでした。再試行してください。"
+  },
+  "tab_health_unsupported": {
+    "message": "対応しているメールを開いて接続を確認してください。"
+  },
+  "tab_health_manage": { "message": "管理" },
+  "tab_health_retry": { "message": "再試行" },
+  "empty_last_detection_with_vendor": {
+    "message": "最新の信号: $1（$2）",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 days ago"
+      },
+      "2": {
+        "content": "$2",
+        "example": "MailChimp"
+      }
+    }
+  },
+  "empty_no_activity_yet": {
+    "message": "最近のアクティビティはまだありません。"
+  },
+  "empty_no_events_7d_title": {
+    "message": "過去7日間に何もありません"
+  },
+  "empty_no_events_7d_body": {
+    "message": "有効なクライアントでマーケティングメールを開くと、チャートが埋まり始めます。"
+  },
+  "empty_no_senders_title": {
+    "message": "まだエントリーがありません"
+  },
+  "empty_no_senders_whitelist_body": {
+    "message": "ミュートした送信者がここに表示されます。既知のトラッキングピクセルのエンドポイントへのリクエストは、ネットワーク層で引き続きブロックされます。"
+  },
+  "empty_no_senders_blocked_body": {
+    "message": "厳格スキャンする送信者がここに表示されます。すべての外部画像を疑わしいトラッカーとして扱います。"
+  },
+  "upgrade_label": {
+    "message": "アップグレード"
+  },
+  "free_tier_senders_truncated": {
+    "message": "無料プランは上位 $1 件の送信者を表示します。Pro では上位30件を表示します。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "free_tier_activity_window": {
+    "message": "無料プラン — 直近7日間のアクティビティ。Pro では保存済みの全履歴を表示します。"
+  },
+  "filter_range_label": {
+    "message": "範囲:"
+  },
+  "filter_clients_label": {
+    "message": "イベント元:"
+  },
+  "range_today": {
+    "message": "今日"
+  },
+  "range_all": {
+    "message": "全期間"
+  },
+  "range_custom": {
+    "message": "カスタム"
+  },
+  "custom_from_label": {
+    "message": "開始"
+  },
+  "custom_to_label": {
+    "message": "終了"
+  },
+  "client_gmail": {
+    "message": "Gmail"
+  },
+  "client_outlook": {
+    "message": "Outlook"
+  },
+  "client_office365": {
+    "message": "Microsoft 365"
+  },
+  "client_superhuman": {
+    "message": "Superhuman Mail"
+  },
+  "client_yahoo": {
+    "message": "Yahoo Mail"
+  },
+  "client_protonmail": {
+    "message": "Proton Mail"
+  },
+  "activity_over_time": {
+    "message": "時間ごとのアクティビティ"
+  },
+  "recent_activity_title": {
+    "message": "最近のアクティビティ(直近50件)"
+  },
+  "log_time": {
+    "message": "時刻"
+  },
+  "log_sender": {
+    "message": "送信者"
+  },
+  "log_tracker": {
+    "message": "信号"
+  },
+  "log_client": {
+    "message": "クライアント"
+  },
+  "log_sender_unknown": {
+    "message": "送信者不明"
+  },
+  "table_action": {
+    "message": "アクション"
+  },
+  "action_block": {
+    "message": "厳格スキャン"
+  },
+  "action_blocked": {
+    "message": "厳格"
+  },
+  "kpi_delta_with_value": {
+    "message": "$1 (前回比)",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "▲ 24%"
+      }
+    }
+  },
+  "tooltip_kpi_blocked": {
+    "message": "Mailshade が検出した確認済みトラッカーリソースです。既知のトラッキングピクセルのエンドポイントはネットワーク層でブロックされます。"
+  },
+  "tooltip_kpi_senders": {
+    "message": "確認済みトラッカーイベントに関連する送信者ドメインの数です。"
+  },
+  "tooltip_kpi_link_trackers": {
+    "message": "クリック前に Mailshade が見つけた、確認済みのラップされたトラッキングリダイレクトです。"
+  },
+  "tooltip_kpi_vs_prev": {
+    "message": "前期間の同じ期間との比較。少ないほど良い。"
+  },
+  "skeleton_kpi_loading": {
+    "message": "KPIカードを読み込み中"
+  },
+  "skeleton_chart_loading": {
+    "message": "アクティビティチャートを読み込み中"
+  },
+  "skeleton_table_loading": {
+    "message": "送信者テーブルを読み込み中"
+  },
+  "toast_dismiss_label": {
+    "message": "通知を閉じる"
+  },
+  "toast_region_label": {
+    "message": "通知"
+  },
+  "toast_wipe_error": {
+    "message": "データを削除できませんでした。もう一度お試しください。"
+  },
+  "toast_clear_history_success": {
+    "message": "トラッカー履歴を削除しました。"
+  },
+  "toast_clear_all_success": {
+    "message": "Mailshadeのすべてのデータを削除しました。"
+  },
+  "toast_export_success": {
+    "message": "JSONエクスポートをダウンロードしました。"
+  },
+  "toast_export_error": {
+    "message": "データをエクスポートできませんでした。もう一度お試しください。"
+  },
+  "toast_sender_whitelisted": {
+    "message": "$1 の検出をミュートしました。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_sender_blocked": {
+    "message": "$1 の厳格スキャンを有効にしました。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_onboarding_clients_enabled": {
+    "message": "$1 件のクライアントを有効にしました。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "toast_onboarding_finish_error": {
+    "message": "オンボーディングを完了できませんでした。コンソールを確認して再試行してください。"
+  },
+  "confirm_wipe_title": {
+    "message": "Mailshadeのすべてのデータを削除しますか?"
+  },
+  "confirm_wipe_body": {
+    "message": "履歴、設定、オンボーディング状態、ローカルライセンスが削除されます。サイト権限はChromeが管理します。"
+  },
+  "confirm_clear_history_title": {
+    "message": "トラッカー履歴を削除しますか?"
+  },
+  "confirm_clear_history_body": {
+    "message": "すべてのイベントと送信者統計が削除されます。設定とライセンスは保持されます。"
+  },
+  "confirm_sender_remove_title": {
+    "message": "このドメインを削除しますか?"
+  },
+  "confirm_sender_remove_body": {
+    "message": "$1 はこのリストから削除されます。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "confirm_cancel_label": {
+    "message": "キャンセル"
+  },
+  "settings_title": {
+    "message": "Mailshade — 設定"
+  },
+  "settings_subtitle": {
+    "message": "メールクライアント、Mailshade Shield、許可リスト、Pro 機能を設定します。"
+  },
+  "section_clients": {
+    "message": "メールクライアント"
+  },
+  "clients_intro": {
+    "message": "Mailshade はここで明示的に有効化したクライアントのみで動作します。広範な権限は要求しません。"
+  },
+  "onboarding_welcome_title": {
+    "message": "Mailshade へようこそ"
+  },
+  "onboarding_welcome_subtitle": {
+    "message": "メールのトラッキングピクセルを止め、追跡しようとした相手を確認しましょう。"
+  },
+  "onboarding_get_started": {
+    "message": "はじめる →"
+  },
+  "onboarding_progress_label": {
+    "message": "オンボーディングの進行状況"
+  },
+  "onboarding_step_back": {
+    "message": "戻る"
+  },
+  "onboarding_step_continue": {
+    "message": "続ける →"
+  },
+  "onboarding_step_waiting_permission": {
+    "message": "待機中…"
+  },
+  "onboarding_clients_title": {
+    "message": "メールクライアントを選択"
+  },
+  "onboarding_clients_subtitle": {
+    "message": "Mailshade に守らせたいクライアントを選んでください。アクセスを求めるのは選択したサイトのみで、それ以外は一切ありません。"
+  },
+  "onboarding_clients_data_disclosure": {
+    "message": "有効にしたサイトでは、トラッカー検出のため送信者名/アドレス、不透明なメッセージ/スレッド ID、画像/リンク URL を処理します。件名と本文は帰属判定のために抽出、保存、送信されません。ただし Outlook、Superhuman、Yahoo では、送信者情報を含む行のアクセシビリティラベルをローカルで解析する場合があり、そこに件名が含まれることがあります。添付ファイルと受信者一覧は読み取られず、保存もされません。履歴はローカルに保存されます。クライアント有効化の意図は Chrome Sync を使用する場合がありますが、実際のホスト権限はこのブラウザプロファイル内にのみ保持されます。試用または有料プランの終了後、Free で表示される7日間のレポートより古い履歴が、復元/エクスポートのため固定14日間ローカルに残る場合があります。"
+  },
+  "history_retention_disclosure_title": {
+    "message": "履歴保持に関する更新"
+  },
+  "history_retention_disclosure_body": {
+    "message": "試用または有料プランの終了後、Free で表示される7日間のレポートより古いトラッカー履歴が、復元/エクスポートのため固定14日間この端末に残る場合があります。このローカル履歴は Mailshade に送信されません。"
+  },
+  "history_retention_disclosure_dismiss": {
+    "message": "確認しました"
+  },
+  "history_retention_disclosure_error": {
+    "message": "確認を保存できませんでした。もう一度お試しください。"
+  },
+  "onboarding_clients_permission_waiting": {
+    "message": "続行するには Chrome の権限プロンプトを承認してください。"
+  },
+  "onboarding_clients_permission_denied": {
+    "message": "一部のクライアントで権限が付与されませんでした。設定から後で有効化できます。"
+  },
+  "onboarding_trial_title": {
+    "message": "14日間の Pro 体験版が有効になりました"
+  },
+  "onboarding_trial_body": {
+    "message": "保存済みの全履歴、上位30件の送信者、CSV エクスポート、送信者コントロールを14日間 — クレジットカード不要。"
+  },
+  "onboarding_first_action_title": {
+    "message": "すべて完了しました"
+  },
+  "onboarding_first_action_subtitle": {
+    "message": "受信トレイを開いて Mailshade の動作を確認するか、ダッシュボードへ直接どうぞ。"
+  },
+  "onboarding_open_inbox_cta": {
+    "message": "受信トレイを開く"
+  },
+  "onboarding_view_dashboard_cta": {
+    "message": "ダッシュボードを見る"
+  },
+  "gmail_banner_sender_prefix": {
+    "message": "送信者:"
+  },
+  "gmail_banner_details": {
+    "message": "詳細"
+  },
+  "gmail_banner_dismiss": {
+    "message": "閉じる"
+  },
+  "outlook_banner_sender_prefix": {
+    "message": "送信者:"
+  },
+  "outlook_banner_details": {
+    "message": "詳細"
+  },
+  "outlook_banner_dismiss": {
+    "message": "閉じる"
+  },
+  "superhuman_banner_sender_prefix": {
+    "message": "送信者:"
+  },
+  "superhuman_banner_details": {
+    "message": "詳細"
+  },
+  "superhuman_banner_dismiss": {
+    "message": "閉じる"
+  },
+  "yahoo_banner_sender_prefix": {
+    "message": "送信者:"
+  },
+  "yahoo_banner_details": {
+    "message": "詳細"
+  },
+  "yahoo_banner_dismiss": {
+    "message": "閉じる"
+  },
+  "protonmail_banner_sender_prefix": {
+    "message": "送信者:"
+  },
+  "protonmail_banner_details": {
+    "message": "詳細"
+  },
+  "protonmail_banner_dismiss": {
+    "message": "閉じる"
+  },
+  "link_warning_title": {
+    "message": "このリンクはトラッカーです"
+  },
+  "link_warning_body": {
+    "message": "Mailshade は、認識したトラッキングリダイレクトを経由せずに、移動先を直接開けます。"
+  },
+  "link_warning_opaque_title": {
+    "message": "トラッキングリダイレクト"
+  },
+  "link_warning_opaque_body": {
+    "message": "Mailshade はこのトラッキングリダイレクトを認識しましたが、移動先は隠されています。続行すると追跡リンクが開きます。"
+  },
+  "link_warning_continue_tracked": {
+    "message": "追跡リンク経由で続行"
+  },
+  "link_warning_possible_title": {
+    "message": "トラッキングリダイレクトの可能性"
+  },
+  "link_warning_possible_body": {
+    "message": "このリンクはトラッキングリダイレクトに見えますが、Mailshade は移動先を確認できません。続行する前に URL を確認してください。"
+  },
+  "link_warning_continue_possible": {
+    "message": "リンク先へ進む"
+  },
+  "link_warning_allow_domain": {
+    "message": "このドメインを許可"
+  },
+  "link_warning_original_label": {
+    "message": "元の URL"
+  },
+  "link_warning_real_label": {
+    "message": "実際の宛先"
+  },
+  "link_warning_open_directly": {
+    "message": "直接開く"
+  },
+  "link_warning_open_original": {
+    "message": "元のリンクを開く"
+  },
+  "link_warning_whitelist": {
+    "message": "このトラッカードメインを許可"
+  },
+  "link_warning_whitelist_error": {
+    "message": "このドメインを保存できませんでした。もう一度お試しください。"
+  },
+  "link_warning_cancel": {
+    "message": "キャンセル"
+  },
+  "trial_active_n_days": {
+    "message": "✦ 体験版 — $1に終了",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "11"
+      }
+    }
+  },
+  "trial_3_days_left_cta": {
+    "message": "✦ 体験版は$1に終了 — Founder 価格を今すぐ確保",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "trial_expired_cta": {
+    "message": "体験版終了 — 履歴を7日以上保持するにはアップグレードを"
+  },
+  "section_general": {
+    "message": "一般"
+  },
+  "section_blocking": {
+    "message": "Mailshade Shield"
+  },
+  "section_senders": {
+    "message": "送信者"
+  },
+  "section_domains": {
+    "message": "ドメイン"
+  },
+  "section_reports": {
+    "message": "レポート"
+  },
+  "section_privacy": {
+    "message": "プライバシー"
+  },
+  "section_upgrade": {
+    "message": "アップグレード"
+  },
+  "section_about": {
+    "message": "概要"
+  },
+  "section_general_intro": {
+    "message": "テーマ、言語、通知の設定。"
+  },
+  "blocking_intro": {
+    "message": "トラッキング対策は独立して動作します。オプションのウェブメール広告ブロックは、有効にしたメールクライアント内でのみ、既知の広告サーバーへのリクエストをブロックします。"
+  },
+  "shield_tracker_title": {
+    "message": "メールトラッキング対策"
+  },
+  "shield_tracker_description": {
+    "message": "有効にしたメールクライアントで、既知のトラッキングピクセルへのリクエストをブロックし、その他のトラッキングピクセルを検出します。"
+  },
+  "shield_unknown_pixel_action_title": {
+    "message": "不明なピクセルへの処理"
+  },
+  "shield_unknown_pixel_action_description": {
+    "message": "疑わしい不明なピクセルを記録するだけにするか、開いているメッセージ内で確度が最も高い直接配信画像も無効化するかを選択します。"
+  },
+  "shield_unknown_pixel_detect_only": {
+    "message": "検出のみ（推奨）"
+  },
+  "shield_unknown_pixel_detect_only_description": {
+    "message": "画像を変更せず、疑わしい不明なピクセルを記録します。"
+  },
+  "shield_unknown_pixel_neutralize": {
+    "message": "確度の高い直接配信画像を無効化"
+  },
+  "shield_unknown_pixel_neutralize_description": {
+    "message": "サイズとURLの最も強い特徴に一致する疑わしい直接配信画像だけを置き換えます。メールプロバイダーのプロキシ経由の画像は検出のみです。"
+  },
+  "shield_unknown_pixel_limitations": {
+    "message": "DOM上の無効化では、すでに開始されたネットワークリクエストの停止は保証できません。オフにしても、すでに無効化された画像はページを再読み込みするまでそのままです。"
+  },
+  "shield_ad_blocking_title": {
+    "message": "ウェブメールの広告ブロック"
+  },
+  "shield_ad_blocking_description": {
+    "message": "有効にしたメールクライアント内でのみ、既知の広告サーバーへのリクエストをブロックします。メールプロバイダーが直接配信する広告は残る場合があります。"
+  },
+  "shield_ad_blocking_off": {
+    "message": "オフ"
+  },
+  "shield_ad_blocking_off_description": {
+    "message": "広告リクエストをブロックしません。メールトラッキング対策には影響しません。"
+  },
+  "shield_ad_blocking_webmail": {
+    "message": "有効にしたメールクライアント内"
+  },
+  "shield_ad_blocking_webmail_description": {
+    "message": "上で有効にしたメールクライアントの使用中に限り、既知の広告サーバーへのリクエストをブロックします。"
+  },
+  "shield_ad_blocking_independent": {
+    "message": "広告ブロックはメールトラッキング対策とは独立しています。"
+  },
+  "senders_intro": {
+    "message": "送信者ごとに検出とリンク警告をミュートするか、厳格な検出を適用します。既知のトラッキングピクセルのエンドポイントは引き続きブロックされます。"
+  },
+  "domains_intro": {
+    "message": "Mailshade がピクセルリクエストを許可するトラッカードメイン。"
+  },
+  "reports_intro": {
+    "message": "レポートを開いたときのデフォルトの期間を選択します。"
+  },
+  "privacy_intro": {
+    "message": "トラッカー履歴はこのデバイスに保存されます。設定は Chrome で同期される場合があり、有料機能と任意のクラッシュレポートはプライバシーポリシー記載のサービスを使用します。"
+  },
+  "upgrade_intro": {
+    "message": "保存済みの全履歴、上位30件の送信者、CSV エクスポート、送信者コントロールを利用できます。"
+  },
+  "about_intro": {
+    "message": "バージョンと連絡先。"
+  },
+  "pro_badge_label": {
+    "message": "PRO"
+  },
+  "settings_theme": {
+    "message": "テーマ"
+  },
+  "settings_language": {
+    "message": "言語"
+  },
+  "settings_language_description": {
+    "message": "Mailshade のすべての画面で使用する言語を選択します。"
+  },
+  "language_auto": {
+    "message": "ブラウザの言語を使用"
+  },
+  "theme_auto": {
+    "message": "自動"
+  },
+  "theme_light": {
+    "message": "ライト"
+  },
+  "theme_dark": {
+    "message": "ダーク"
+  },
+  "settings_reduce_motion": {
+    "message": "モーションを減らす"
+  },
+  "settings_show_toasts": {
+    "message": "設定画面に確認トーストを表示"
+  },
+  "settings_aggressiveness": {
+    "message": "未知のピクセル検出感度"
+  },
+  "settings_agg_strict": {
+    "message": "厳格"
+  },
+  "settings_agg_balanced": {
+    "message": "バランス(推奨)"
+  },
+  "settings_agg_permissive": {
+    "message": "寛容"
+  },
+  "settings_block_link_trackers": {
+    "message": "対応する追跡リンクを検出して展開"
+  },
+  "settings_show_indicator": {
+    "message": "メール行に「目」インジケーターを表示"
+  },
+  "settings_show_link_warning": {
+    "message": "ラップされたトラッカーリンクを開く前に警告"
+  },
+  "settings_default_range": {
+    "message": "デフォルトの期間"
+  },
+  "settings_telemetry": {
+    "message": "プライバシー情報を除去したクラッシュレポートを送信（任意、既定でオフ）"
+  },
+  "senders_whitelist_title": {
+    "message": "ミュートした送信者（検出と警告を非表示）"
+  },
+  "senders_blocked_title": {
+    "message": "厳格スキャンする送信者"
+  },
+  "senders_domain_placeholder": {
+    "message": "例: example.com"
+  },
+  "senders_add": {
+    "message": "追加"
+  },
+  "senders_remove": {
+    "message": "削除"
+  },
+  "senders_invalid_domain": {
+    "message": "example.com のような有効なドメインを入力してください"
+  },
+  "domains_placeholder": {
+    "message": "例: images.example.com"
+  },
+  "domains_empty": {
+    "message": "許可したトラッカードメインはまだありません。"
+  },
+  "upsell_senders_body": {
+    "message": "Pro では送信者ごとのミュートと厳格スキャンを利用できます。Free は読み取り専用です。"
+  },
+  "upsell_cta_upgrade": {
+    "message": "アップグレードを見る"
+  },
+  "privacy_local_only": {
+    "message": "トラッカー履歴: ローカル IndexedDB。設定: Chrome Sync。クラッシュレポート: 任意、既定でオフ。"
+  },
+  "privacy_export_title": {
+    "message": "すべてのデータをエクスポート"
+  },
+  "privacy_export_explainer": {
+    "message": "トラッカー履歴、設定、オンボーディング、有料状態を含む Mailshade の全データを JSON でダウンロードします。ファイルにはライセンスキーが含まれる場合があります。"
+  },
+  "privacy_export_button": {
+    "message": "JSONをエクスポート"
+  },
+  "privacy_clear_history_title": {
+    "message": "トラッカー履歴を削除"
+  },
+  "privacy_clear_history_explainer": {
+    "message": "設定とライセンスを保持したまま、イベントと送信者統計を削除します。"
+  },
+  "privacy_clear_history_button": {
+    "message": "履歴を削除"
+  },
+  "privacy_clear_all_title": {
+    "message": "Mailshadeのすべてのデータを削除"
+  },
+  "privacy_clear_all_explainer": {
+    "message": "履歴、設定、オンボーディング状態、ローカルライセンスを削除します。Chromeのサイト権限は変更されません。"
+  },
+  "privacy_clear_all_button": {
+    "message": "すべてのデータを削除"
+  },
+  "pricing_founders_title": {
+    "message": "Founders Lifetime"
+  },
+  "pricing_lifetime_title": {
+    "message": "Lifetime"
+  },
+  "pricing_annual_title": {
+    "message": "年額"
+  },
+  "pricing_monthly_title": {
+    "message": "月額"
+  },
+  "pricing_badge_founder": {
+    "message": "先着1,000名のみ"
+  },
+  "pricing_cta_buy": {
+    "message": "はじめる"
+  },
+  "pricing_cta_loading": {
+    "message": "決済を開いています…"
+  },
+  "pricing_checkout_error": {
+    "message": "決済を開始できませんでした。もう一度お試しください。"
+  },
+  "pricing_billing_country": { "message": "請求先の国または地域" },
+  "pricing_billing_country_other": { "message": "その他の国または地域（USD）" },
+  "pricing_billing_country_resume": { "message": "この選択は新しいお支払いに適用されます。開始済みのお支払いには元の通貨が使われます。" },
+  "pricing_checkout_local_unavailable": {
+    "message": "この地域の価格は一時的に利用できません。"
+  },
+  "pricing_checkout_partial_unavailable": {
+    "message": "価格が表示されているプランは選択できます。表示されていない価格を読み込むには「再試行」を選択してください。"
+  },
+  "pricing_checkout_price_changed": {
+    "message": "お支払い金額が変更されました。続行する前に、新しい金額 $PRICE$ をご確認ください。",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_use_usd": {
+    "message": "$PRICE$で続ける",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_tab_choice": {
+    "message": "決済ページが開いたままの場合は、元のタブに戻ってください。ページを離れた場合は、同じ決済セッションを開き直してください。"
+  },
+  "pricing_checkout_use_original_tab": {
+    "message": "元のタブに戻る"
+  },
+  "pricing_checkout_open_new_tab": {
+    "message": "決済を開き直す"
+  },
+  "pricing_checkout_resume_price": {
+    "message": "この購入の価格を確認するには、決済ページを開き直してください。"
+  },
+  "pricing_coming_soon": {
+    "message": "近日公開"
+  },
+  "upgrade_feature_unlimited_history": {
+    "message": "保存済みの全トラッカー履歴"
+  },
+  "upgrade_feature_full_sender_list": {
+    "message": "上位30件の送信者リスト"
+  },
+  "upgrade_feature_link_unwrap": {
+    "message": "CSV レポートのエクスポート"
+  },
+  "upgrade_feature_custom_domains": {
+    "message": "送信者のミュートと厳格スキャン"
+  },
+  "upgrade_already_pro": {
+    "message": "このプロファイルで Pro が有効です。サポートありがとうございます。"
+  },
+  "upgrade_paid_account_note": {
+    "message": "Mailshadeには専用アカウントがありません。購入は決済サービスで、決済時のメールアドレスを使って管理します。"
+  },
+  "billing_manage_button": {
+    "message": "購入を管理"
+  },
+  "billing_manage_loading": {
+    "message": "購入管理を開いています…"
+  },
+  "billing_manage_success": {
+    "message": "購入管理を新しいタブで開きました。"
+  },
+  "billing_manage_fallback": {
+    "message": "購入管理を開いています。領収書のメールアドレスを使用してください。"
+  },
+  "upgrade_restore_title": {
+    "message": "別のブラウザで復元"
+  },
+  "upgrade_restore_body": {
+    "message": "領収書または購入者ポータルのライセンスキーを使うと、別のChromeプロフィールでもMailshade Proを有効にできます。領収書に記載されている販売元を選択してください。"
+  },
+  "license_seller_label": {
+    "message": "領収書に記載の販売元"
+  },
+  "license_seller_placeholder": {
+    "message": "販売元を選択"
+  },
+  "license_key_helper": {
+    "message": "ライセンスキーをお持ちですか?ここに貼り付けてください:"
+  },
+  "license_key_placeholder": {
+    "message": "XXXX-XXXX-XXXX-XXXX"
+  },
+  "license_activate_button": {
+    "message": "アクティベート"
+  },
+  "license_state_loading": {
+    "message": "ライセンスを確認しています…"
+  },
+  "license_state_valid": {
+    "message": "有効化されました — Pro 機能が解放されています"
+  },
+  "license_state_invalid": {
+    "message": "無効なライセンスキー"
+  },
+  "license_state_revoked": {
+    "message": "ライセンスが有効ではありません。領収書に記載の販売元とキーを確認してください。"
+  },
+  "license_state_network_error": {
+    "message": "ネットワークエラー — ライセンスを確認できませんでした"
+  },
+  "about_version_label": {
+    "message": "バージョン:"
+  },
+  "about_storage_label": {
+    "message": "データの保存先:"
+  },
+  "about_local_only": {
+    "message": "トラッカー履歴はローカル保存、設定は Chrome で同期される場合があります"
+  },
+  "contextmenu_block_sender": {
+    "message": "Mailshade: この送信者を厳格スキャン"
+  },
+  "contextmenu_whitelist_sender": {
+    "message": "Mailshade: この送信者の検出をミュート"
+  },
+  "badge_setup_incomplete_title": {
+    "message": "Mailshade — 設定が未完了です。クリックして設定してください。"
+  },
+  "clients_setup_incomplete_hint": {
+    "message": "Mailshadeはインストールされていますが、まだ有効になっていません。下のメールクライアントにチェックを入れると、受信トレイでのトラッカーブロックが有効になります。"
+  },
+  "client_local_grant_needed": {
+    "message": "このデバイスでアクセスが必要です"
+  },
+  "popup_setup_incomplete_cta": {
+    "message": "Mailshadeを設定する →"
+  },
+  "in_page_eye_confirmed": {
+    "message": "$SOURCE$ からの確認済みトラッカー信号",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "Mailchimp"
+      }
+    }
+  },
+  "in_page_eye_suspected": {
+    "message": "$SOURCE$ からのトラッキングの可能性がある信号",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "unknown.example"
+      }
+    }
+  },
+  "in_page_banner_confirmed": {
+    "message": "Mailshade はこのメールで、確認済みのトラッキングピクセルを $PIXELS$ 件、確認済みのトラッキングリンクを $LINKS$ 件検出しました。",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "in_page_banner_suspected_only": {
+    "message": "Mailshade はこのメールで、トラッキングの可能性がある信号を $SUSPECTED$ 件検出しましたが、確認済みのものはありません。",
+    "placeholders": {
+      "SUSPECTED": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "in_page_banner_mixed": {
+    "message": "Mailshade はこのメールで、確認済みのトラッキングピクセルを $PIXELS$ 件、確認済みのトラッキングリンクを $LINKS$ 件、疑わしい信号を $SUSPECTED$ 件検出しました。",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      },
+      "SUSPECTED": {
+        "content": "$3",
+        "example": "2"
+      }
+    }
+  },
+  "confidence_confirmed": {
+    "message": "確認済み"
+  },
+  "confidence_suspected": {
+    "message": "疑わしい"
+  },
+  "activity_action_dom_neutralized": {
+    "message": "処理：メッセージ内で無効化"
+  },
+  "activity_action_detected": {
+    "message": "処理：検出のみ"
+  },
+  "activity_delivery_direct": {
+    "message": "配信：直接"
+  },
+  "activity_delivery_gmail_proxy": {
+    "message": "配信：Gmailプロキシ"
+  },
+  "activity_delivery_provider_proxy": {
+    "message": "配信：メールプロバイダーのプロキシ"
+  },
+  "activity_delivery_unknown": {
+    "message": "配信：不明"
+  },
+  "suspected_signals_with_value": {
+    "message": "疑わしい信号: $COUNT$ 件（確認済みの合計には含まれません）",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  }
+}

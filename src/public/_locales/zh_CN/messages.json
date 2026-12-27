@@ -1,0 +1,1047 @@
+{
+  "onboarding_first_action_inactive_title": {
+    "message": "尚未启用任何邮箱"
+  },
+  "onboarding_first_action_inactive_body": {
+    "message": "如果没有所选邮箱的访问权限，Mailshade 就无法检查邮件。请现在选择邮件服务，或稍后在设置中启用。"
+  },
+  "onboarding_first_step_inbox": {
+    "message": "打开收件箱，并刷新之前已打开的邮件标签页。"
+  },
+  "onboarding_first_step_popup": {
+    "message": "打开一封邮件，然后点击浏览器工具栏中的 Mailshade 图标查看状态。未检测到追踪器并不代表邮件没有追踪。"
+  },
+  "onboarding_first_step_report": {
+    "message": "在本地报告中查看检测到的活动。在 Mailshade 检测到追踪之前，报告将保持为空。"
+  },
+  "popup_shield_title": { "message": "Mailshade Shield" },
+  "popup_shield_manage": { "message": "管理广告拦截" },
+  "popup_shield_checking": { "message": "正在检查广告拦截状态…" },
+  "popup_shield_off": { "message": "广告拦截已关闭。跟踪器保护独立运行。" },
+  "popup_shield_enabled": { "message": "此邮箱的广告拦截规则已启用。" },
+  "popup_shield_inactive": { "message": "此邮箱的广告拦截未生效。" },
+  "popup_shield_other_tab": { "message": "请打开已启用的邮箱以检查广告拦截。" },
+  "popup_shield_unavailable": { "message": "无法确认广告拦截状态。" },
+  "appName": {
+    "message": "Mailshade",
+    "description": "Extension name."
+  },
+  "extName": {
+    "message": "Mailshade — 邮件追踪拦截器",
+    "description": "Chrome 应用商店中的扩展程序名称。"
+  },
+  "extDescription": {
+    "message": "拦截网页邮箱中已知的追踪像素。发现追踪链接时会提醒你，检测记录可在本机报告中查看。",
+    "description": "Chrome 应用商店简短说明。"
+  },
+  "commandOpenPopup": {
+    "message": "打开 Mailshade 弹出窗口"
+  },
+  "commandOpenReport": {
+    "message": "打开完整报告"
+  },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "settings_label": {
+    "message": "设置"
+  },
+  "review_prompt_title": {
+    "message": "分享您的使用体验"
+  },
+  "review_prompt_body": {
+    "message": "Mailshade 用起来怎么样？欢迎留下真实评价，帮助其他人做出选择。"
+  },
+  "review_prompt_leave": {
+    "message": "留下评价"
+  },
+  "review_prompt_later": {
+    "message": "暂不"
+  },
+  "review_prompt_never": {
+    "message": "不再显示"
+  },
+  "today_label": {
+    "message": "今天"
+  },
+  "this_week_top_trackers": {
+    "message": "今天 · 主要跟踪器"
+  },
+  "kpi_trackers_blocked": {
+    "message": "已确认跟踪器"
+  },
+  "kpi_senders_tracked": {
+    "message": "已确认发件人"
+  },
+  "kpi_links_stripped": {
+    "message": "已确认跟踪链接"
+  },
+  "cta_open_full_report": {
+    "message": "打开完整报告 ↗"
+  },
+  "empty_today_message": {
+    "message": "没有可用于已确认事件的发件人归因。"
+  },
+  "last_detection_with_value": {
+    "message": "最近信号：$1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "report_title": {
+    "message": "Mailshade — 追踪器报告"
+  },
+  "range_last_7_days": {
+    "message": "最近 7 天"
+  },
+  "range_last_30_days": {
+    "message": "最近 30 天"
+  },
+  "range_last_90_days": {
+    "message": "最近 90 天"
+  },
+  "export_csv": {
+    "message": "导出 CSV"
+  },
+  "export_csv_pro": {
+    "message": "导出 CSV — Pro"
+  },
+  "exporting_csv": {
+    "message": "正在导出…"
+  },
+  "export_csv_error": {
+    "message": "无法导出报告，请重试。"
+  },
+  "kpi_tracker_events": {
+    "message": "已确认跟踪器事件"
+  },
+  "kpi_senders_unique": {
+    "message": "存在已确认事件的发件人"
+  },
+  "kpi_link_trackers": {
+    "message": "已确认链接跟踪器"
+  },
+  "kpi_vs_prev_period": {
+    "message": "较上一周期"
+  },
+  "kpi_no_prior_data": {
+    "message": "无上一周期数据"
+  },
+  "top_senders": {
+    "message": "存在已确认事件的发件人"
+  },
+  "table_sender": {
+    "message": "发件人"
+  },
+  "table_trackers": {
+    "message": "已确认事件"
+  },
+  "table_last_seen": {
+    "message": "最近一次"
+  },
+  "empty_no_trackers_yet": {
+    "message": "尚无包含已确认跟踪器的发件人。疑似信号会显示在“最近活动”中。"
+  },
+  "empty_today_title": {
+    "message": "今天没有已确认的跟踪器事件"
+  },
+  "empty_today_body": {
+    "message": "Mailshade 今天未在已启用的收件箱中记录到已确认的跟踪器活动。"
+  },
+  "empty_proton_caveat": {
+    "message": "Proton 可能会在 Mailshade 检查之前移除追踪像素，或通过代理加载远程图片。计数为零并不能证明原始邮件中没有追踪器。"
+  },
+  "tab_health_ready": { "message": "已连接到此邮箱标签页。" },
+  "tab_health_repaired": { "message": "已恢复与此邮箱标签页的连接。" },
+  "tab_health_disabled": { "message": "此邮箱已停用 Mailshade。" },
+  "tab_health_permission_required": { "message": "此邮箱需要网站访问权限。" },
+  "tab_health_unavailable": {
+    "message": "无法连接。请重试或重新加载邮箱标签页。"
+  },
+  "tab_health_unavailable_generic": {
+    "message": "无法检查此标签页。请重试。"
+  },
+  "tab_health_unsupported": {
+    "message": "打开受支持的邮箱以检查连接。"
+  },
+  "tab_health_manage": { "message": "管理" },
+  "tab_health_retry": { "message": "重试" },
+  "empty_last_detection_with_vendor": {
+    "message": "最近信号：$1，来源：$2",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 days ago"
+      },
+      "2": {
+        "content": "$2",
+        "example": "MailChimp"
+      }
+    }
+  },
+  "empty_no_activity_yet": {
+    "message": "暂无最近活动。"
+  },
+  "empty_no_events_7d_title": {
+    "message": "最近 7 天没有事件"
+  },
+  "empty_no_events_7d_body": {
+    "message": "在任何已启用的客户端中打开一封营销邮件,图表就会开始填充。"
+  },
+  "empty_no_senders_title": {
+    "message": "暂无条目"
+  },
+  "empty_no_senders_whitelist_body": {
+    "message": "已静音发件人会显示在这里。对已知跟踪像素端点的请求仍会在网络层被拦截。"
+  },
+  "empty_no_senders_blocked_body": {
+    "message": "严格扫描发件人会显示在这里。所有外部图片都将视为可疑跟踪器。"
+  },
+  "upgrade_label": {
+    "message": "升级"
+  },
+  "free_tier_senders_truncated": {
+    "message": "免费版仅显示前 $1 位发件人。Pro 可显示前 30 位。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "free_tier_activity_window": {
+    "message": "免费版仅显示最近 7 天的活动。Pro 可显示所有保留的历史记录。"
+  },
+  "filter_range_label": {
+    "message": "范围:"
+  },
+  "filter_clients_label": {
+    "message": "事件来源："
+  },
+  "range_today": {
+    "message": "今天"
+  },
+  "range_all": {
+    "message": "全部时间"
+  },
+  "range_custom": {
+    "message": "自定义"
+  },
+  "custom_from_label": {
+    "message": "开始"
+  },
+  "custom_to_label": {
+    "message": "结束"
+  },
+  "client_gmail": {
+    "message": "Gmail"
+  },
+  "client_outlook": {
+    "message": "Outlook"
+  },
+  "client_office365": {
+    "message": "Microsoft 365"
+  },
+  "client_superhuman": {
+    "message": "Superhuman Mail"
+  },
+  "client_yahoo": {
+    "message": "Yahoo Mail"
+  },
+  "client_protonmail": {
+    "message": "Proton Mail"
+  },
+  "activity_over_time": {
+    "message": "随时间变化的活动"
+  },
+  "recent_activity_title": {
+    "message": "最近活动(最近 50 项)"
+  },
+  "log_time": {
+    "message": "时间"
+  },
+  "log_sender": {
+    "message": "发件人"
+  },
+  "log_tracker": {
+    "message": "信号"
+  },
+  "log_client": {
+    "message": "客户端"
+  },
+  "log_sender_unknown": {
+    "message": "未知发件人"
+  },
+  "table_action": {
+    "message": "操作"
+  },
+  "action_block": {
+    "message": "严格扫描"
+  },
+  "action_blocked": {
+    "message": "严格"
+  },
+  "kpi_delta_with_value": {
+    "message": "$1 较上次",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "▲ 24%"
+      }
+    }
+  },
+  "tooltip_kpi_blocked": {
+    "message": "Mailshade 检测到的已确认跟踪器资源；已知跟踪像素端点会在网络层被阻止。"
+  },
+  "tooltip_kpi_senders": {
+    "message": "与已确认跟踪器事件相关的不同发件人域。"
+  },
+  "tooltip_kpi_link_trackers": {
+    "message": "Mailshade 在您点击前发现的已确认封装式跟踪重定向。"
+  },
+  "tooltip_kpi_vs_prev": {
+    "message": "与上一个相同时间窗口的对比。越少越好。"
+  },
+  "skeleton_kpi_loading": {
+    "message": "正在加载 KPI 卡片"
+  },
+  "skeleton_chart_loading": {
+    "message": "正在加载活动图表"
+  },
+  "skeleton_table_loading": {
+    "message": "正在加载发件人表格"
+  },
+  "toast_dismiss_label": {
+    "message": "关闭通知"
+  },
+  "toast_region_label": {
+    "message": "通知"
+  },
+  "toast_wipe_error": {
+    "message": "无法删除数据，请重试。"
+  },
+  "toast_clear_history_success": {
+    "message": "追踪器历史已清除。"
+  },
+  "toast_clear_all_success": {
+    "message": "所有 Mailshade 数据已清除。"
+  },
+  "toast_export_success": {
+    "message": "JSON 导出已下载。"
+  },
+  "toast_export_error": {
+    "message": "无法导出数据，请重试。"
+  },
+  "toast_sender_whitelisted": {
+    "message": "已静音 $1 的检测。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_sender_blocked": {
+    "message": "已为 $1 启用严格扫描。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_onboarding_clients_enabled": {
+    "message": "已启用 $1 个客户端。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "toast_onboarding_finish_error": {
+    "message": "无法完成引导,请检查控制台后重试。"
+  },
+  "confirm_wipe_title": {
+    "message": "要清除所有 Mailshade 数据吗?"
+  },
+  "confirm_wipe_body": {
+    "message": "追踪器历史、设置、引导状态和本地许可证将被删除。网站权限仍由 Chrome 管理。"
+  },
+  "confirm_clear_history_title": {
+    "message": "要清除追踪器历史吗?"
+  },
+  "confirm_clear_history_body": {
+    "message": "所有追踪器事件和发件人统计将被删除。设置和许可证将保留。"
+  },
+  "confirm_sender_remove_title": {
+    "message": "要移除该域名吗?"
+  },
+  "confirm_sender_remove_body": {
+    "message": "$1 将不再出现在此列表中。",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "confirm_cancel_label": {
+    "message": "取消"
+  },
+  "settings_title": {
+    "message": "Mailshade — 设置"
+  },
+  "settings_subtitle": {
+    "message": "配置邮件客户端、Mailshade Shield、允许列表和 Pro 功能。"
+  },
+  "section_clients": {
+    "message": "邮件客户端"
+  },
+  "clients_intro": {
+    "message": "Mailshade 仅在您明确启用的邮件客户端中运行,绝不索取宽泛权限。"
+  },
+  "onboarding_welcome_title": {
+    "message": "欢迎使用 Mailshade"
+  },
+  "onboarding_welcome_subtitle": {
+    "message": "阻止邮件追踪像素,看看是谁在尝试追踪您。"
+  },
+  "onboarding_get_started": {
+    "message": "开始 →"
+  },
+  "onboarding_progress_label": {
+    "message": "引导进度"
+  },
+  "onboarding_step_back": {
+    "message": "上一步"
+  },
+  "onboarding_step_continue": {
+    "message": "继续 →"
+  },
+  "onboarding_step_waiting_permission": {
+    "message": "等待中…"
+  },
+  "onboarding_clients_title": {
+    "message": "选择您的邮件客户端"
+  },
+  "onboarding_clients_subtitle": {
+    "message": "选择希望 Mailshade 保护的客户端。我们仅请求您所选站点的访问权限,绝无更多。"
+  },
+  "onboarding_clients_data_disclosure": {
+    "message": "在已启用的网站上，Mailshade 会处理发件人姓名/地址、不透明的邮件或会话 ID，以及图片/链接 URL 来检测跟踪器。主题和正文不会被提取用于归因、存储或传输。在 Outlook、Superhuman 和 Yahoo 中，扩展可能在本地解析包含发件人信息的行可访问性标签，而该标签也可能包含主题。附件和收件人列表不会被读取或存储。历史记录保存在本地；启用客户端的意图可能使用 Chrome Sync，而有效的主机权限只保留在此浏览器配置文件中。试用或付费方案结束后，超出 Free 可见 7 天报告范围的历史记录可能会在本地保留固定 14 天，以便恢复/导出。"
+  },
+  "history_retention_disclosure_title": {
+    "message": "历史记录保留更新"
+  },
+  "history_retention_disclosure_body": {
+    "message": "试用或付费方案结束后，超出 Free 可见 7 天报告范围的跟踪器历史记录可能会在此设备上保留固定 14 天，以便恢复/导出。此本地历史记录不会发送给 Mailshade。"
+  },
+  "history_retention_disclosure_dismiss": {
+    "message": "知道了"
+  },
+  "history_retention_disclosure_error": {
+    "message": "无法保存您的确认。请重试。"
+  },
+  "onboarding_clients_permission_waiting": {
+    "message": "请批准 Chrome 权限提示以继续。"
+  },
+  "onboarding_clients_permission_denied": {
+    "message": "部分客户端未授权。您稍后可以在“设置”中启用它们。"
+  },
+  "onboarding_trial_title": {
+    "message": "您的 14 天 Pro 试用已激活"
+  },
+  "onboarding_trial_body": {
+    "message": "14 天内可使用所有保留的历史记录、前 30 名发件人、CSV 导出和发件人控制，无需信用卡。"
+  },
+  "onboarding_first_action_title": {
+    "message": "一切就绪"
+  },
+  "onboarding_first_action_subtitle": {
+    "message": "打开您的收件箱以查看 Mailshade 的实际效果,或直接进入仪表盘。"
+  },
+  "onboarding_open_inbox_cta": {
+    "message": "打开收件箱"
+  },
+  "onboarding_view_dashboard_cta": {
+    "message": "查看仪表盘"
+  },
+  "gmail_banner_sender_prefix": {
+    "message": "发件人:"
+  },
+  "gmail_banner_details": {
+    "message": "详情"
+  },
+  "gmail_banner_dismiss": {
+    "message": "关闭"
+  },
+  "outlook_banner_sender_prefix": {
+    "message": "发件人:"
+  },
+  "outlook_banner_details": {
+    "message": "详情"
+  },
+  "outlook_banner_dismiss": {
+    "message": "关闭"
+  },
+  "superhuman_banner_sender_prefix": {
+    "message": "发件人:"
+  },
+  "superhuman_banner_details": {
+    "message": "详情"
+  },
+  "superhuman_banner_dismiss": {
+    "message": "关闭"
+  },
+  "yahoo_banner_sender_prefix": {
+    "message": "发件人:"
+  },
+  "yahoo_banner_details": {
+    "message": "详情"
+  },
+  "yahoo_banner_dismiss": {
+    "message": "关闭"
+  },
+  "protonmail_banner_sender_prefix": {
+    "message": "发件人:"
+  },
+  "protonmail_banner_details": {
+    "message": "详情"
+  },
+  "protonmail_banner_dismiss": {
+    "message": "关闭"
+  },
+  "link_warning_title": {
+    "message": "此链接是一个追踪器"
+  },
+  "link_warning_body": {
+    "message": "Mailshade 可以直接打开目标页面，无需访问已识别的跟踪重定向链接。"
+  },
+  "link_warning_opaque_title": {
+    "message": "跟踪重定向"
+  },
+  "link_warning_opaque_body": {
+    "message": "Mailshade 已识别此跟踪重定向，但其目标地址处于隐藏状态。继续操作将打开被跟踪的链接。"
+  },
+  "link_warning_continue_tracked": {
+    "message": "通过跟踪链接继续"
+  },
+  "link_warning_possible_title": {
+    "message": "可能的跟踪重定向"
+  },
+  "link_warning_possible_body": {
+    "message": "此链接看起来像跟踪重定向，但 Mailshade 无法验证其目标地址。请在继续前检查 URL。"
+  },
+  "link_warning_continue_possible": {
+    "message": "继续访问链接"
+  },
+  "link_warning_allow_domain": {
+    "message": "允许此域名"
+  },
+  "link_warning_original_label": {
+    "message": "原始 URL"
+  },
+  "link_warning_real_label": {
+    "message": "真实目的地"
+  },
+  "link_warning_open_directly": {
+    "message": "直接打开"
+  },
+  "link_warning_open_original": {
+    "message": "打开原始链接"
+  },
+  "link_warning_whitelist": {
+    "message": "允许此跟踪器域名"
+  },
+  "link_warning_whitelist_error": {
+    "message": "无法保存此域名。请重试。"
+  },
+  "link_warning_cancel": {
+    "message": "取消"
+  },
+  "trial_active_n_days": {
+    "message": "✦ 试用 — 将于$1结束",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "11"
+      }
+    }
+  },
+  "trial_3_days_left_cta": {
+    "message": "✦ 试用将于$1结束 — 立即锁定创始人价格",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "trial_expired_cta": {
+    "message": "试用已结束 — 升级即可保留超过 7 天的历史"
+  },
+  "section_general": {
+    "message": "常规"
+  },
+  "section_blocking": {
+    "message": "Mailshade Shield"
+  },
+  "section_senders": {
+    "message": "发件人"
+  },
+  "section_domains": {
+    "message": "域名"
+  },
+  "section_reports": {
+    "message": "报告"
+  },
+  "section_privacy": {
+    "message": "隐私"
+  },
+  "section_upgrade": {
+    "message": "升级"
+  },
+  "section_about": {
+    "message": "关于"
+  },
+  "section_general_intro": {
+    "message": "主题、语言和通知偏好。"
+  },
+  "blocking_intro": {
+    "message": "追踪防护独立运行。可选的网页邮箱广告拦截功能只会在已启用的邮件客户端内，拦截发往已知广告服务器的请求。"
+  },
+  "shield_tracker_title": {
+    "message": "邮件追踪防护"
+  },
+  "shield_tracker_description": {
+    "message": "在已启用的邮件客户端中拦截已知的追踪像素请求，并检测其他追踪像素。"
+  },
+  "shield_unknown_pixel_action_title": {
+    "message": "未知像素操作"
+  },
+  "shield_unknown_pixel_action_description": {
+    "message": "选择 Mailshade 是仅记录疑似未知像素，还是也中和已打开邮件中置信度最高的直连图片。"
+  },
+  "shield_unknown_pixel_detect_only": {
+    "message": "仅检测（推荐）"
+  },
+  "shield_unknown_pixel_detect_only_description": {
+    "message": "记录疑似未知像素，不更改图片。"
+  },
+  "shield_unknown_pixel_neutralize": {
+    "message": "中和高置信度直连图片"
+  },
+  "shield_unknown_pixel_neutralize_description": {
+    "message": "选择启用后，仅替换同时符合最强尺寸和 URL 特征的疑似直连图片。通过邮件服务商代理传送的图片仍仅检测。"
+  },
+  "shield_unknown_pixel_limitations": {
+    "message": "DOM 中和无法保证停止已经发起的网络请求。即使关闭此功能，已中和的图片也会保持中和状态，直到重新加载页面。"
+  },
+  "shield_ad_blocking_title": {
+    "message": "网页邮箱广告拦截"
+  },
+  "shield_ad_blocking_description": {
+    "message": "只在已启用的邮件客户端内拦截发往已知广告服务器的请求。由邮件服务商直接提供的广告可能仍会显示。"
+  },
+  "shield_ad_blocking_off": {
+    "message": "关闭"
+  },
+  "shield_ad_blocking_off_description": {
+    "message": "不拦截广告请求。邮件追踪防护不受影响。"
+  },
+  "shield_ad_blocking_webmail": {
+    "message": "在已启用的邮件客户端中"
+  },
+  "shield_ad_blocking_webmail_description": {
+    "message": "仅在使用上方已启用的邮件客户端时，拦截发往已知广告服务器的请求。"
+  },
+  "shield_ad_blocking_independent": {
+    "message": "广告拦截与邮件追踪防护彼此独立。"
+  },
+  "senders_intro": {
+    "message": "按发件人静音检测和链接警告，或应用严格检测。已知跟踪像素端点仍会被拦截。"
+  },
+  "domains_intro": {
+    "message": "Mailshade 应允许其像素请求的跟踪器域名。"
+  },
+  "reports_intro": {
+    "message": "选择打开报告时的默认日期范围。"
+  },
+  "privacy_intro": {
+    "message": "跟踪器历史记录保留在此设备上。Chrome 可能会同步设置；付费功能和可选崩溃报告会使用隐私政策中列出的服务。"
+  },
+  "upgrade_intro": {
+    "message": "解锁所有保留的历史记录、前 30 名发件人、CSV 导出和发件人控制。"
+  },
+  "about_intro": {
+    "message": "版本及联系方式。"
+  },
+  "pro_badge_label": {
+    "message": "PRO"
+  },
+  "settings_theme": {
+    "message": "主题"
+  },
+  "settings_language": {
+    "message": "语言"
+  },
+  "settings_language_description": {
+    "message": "选择所有 Mailshade 界面使用的语言。"
+  },
+  "language_auto": {
+    "message": "使用浏览器语言"
+  },
+  "theme_auto": {
+    "message": "自动"
+  },
+  "theme_light": {
+    "message": "浅色"
+  },
+  "theme_dark": {
+    "message": "深色"
+  },
+  "settings_reduce_motion": {
+    "message": "减少动效"
+  },
+  "settings_show_toasts": {
+    "message": "在设置中显示确认提示"
+  },
+  "settings_aggressiveness": {
+    "message": "未知像素检测灵敏度"
+  },
+  "settings_agg_strict": {
+    "message": "严格"
+  },
+  "settings_agg_balanced": {
+    "message": "平衡(推荐)"
+  },
+  "settings_agg_permissive": {
+    "message": "宽松"
+  },
+  "settings_block_link_trackers": {
+    "message": "检测并还原受支持的跟踪链接"
+  },
+  "settings_show_indicator": {
+    "message": "在邮件行显示“眼睛”指示符"
+  },
+  "settings_show_link_warning": {
+    "message": "在打开带追踪包装的链接前提示"
+  },
+  "settings_default_range": {
+    "message": "默认日期范围"
+  },
+  "settings_telemetry": {
+    "message": "发送经过隐私过滤的崩溃报告（可选，默认关闭）"
+  },
+  "senders_whitelist_title": {
+    "message": "已静音发件人（隐藏检测和警告）"
+  },
+  "senders_blocked_title": {
+    "message": "严格扫描发件人"
+  },
+  "senders_domain_placeholder": {
+    "message": "例如 example.com"
+  },
+  "senders_add": {
+    "message": "添加"
+  },
+  "senders_remove": {
+    "message": "移除"
+  },
+  "senders_invalid_domain": {
+    "message": "请输入像 example.com 一样的有效域名"
+  },
+  "domains_placeholder": {
+    "message": "例如 images.example.com"
+  },
+  "domains_empty": {
+    "message": "尚未允许任何跟踪器域名。"
+  },
+  "upsell_senders_body": {
+    "message": "Pro 可解锁按发件人静音和严格扫描控制。Free 仅可查看。"
+  },
+  "upsell_cta_upgrade": {
+    "message": "查看升级"
+  },
+  "privacy_local_only": {
+    "message": "跟踪器历史记录：本地 IndexedDB。偏好设置：Chrome Sync。崩溃报告：可选，默认关闭。"
+  },
+  "privacy_export_title": {
+    "message": "导出所有数据"
+  },
+  "privacy_export_explainer": {
+    "message": "将 Mailshade 的全部数据下载为 JSON，包括跟踪器历史记录、设置、新手引导和付费状态。文件可能包含许可证密钥。"
+  },
+  "privacy_export_button": {
+    "message": "导出 JSON"
+  },
+  "privacy_clear_history_title": {
+    "message": "清除追踪器历史"
+  },
+  "privacy_clear_history_explainer": {
+    "message": "删除事件和发件人统计，同时保留设置和许可证。"
+  },
+  "privacy_clear_history_button": {
+    "message": "清除历史"
+  },
+  "privacy_clear_all_title": {
+    "message": "清除所有 Mailshade 数据"
+  },
+  "privacy_clear_all_explainer": {
+    "message": "删除历史、设置、引导状态和本地许可证。Chrome 网站权限不会更改。"
+  },
+  "privacy_clear_all_button": {
+    "message": "清除所有数据"
+  },
+  "pricing_founders_title": {
+    "message": "Founders Lifetime"
+  },
+  "pricing_lifetime_title": {
+    "message": "Lifetime"
+  },
+  "pricing_annual_title": {
+    "message": "年付"
+  },
+  "pricing_monthly_title": {
+    "message": "月付"
+  },
+  "pricing_badge_founder": {
+    "message": "仅限前 1,000 名"
+  },
+  "pricing_cta_buy": {
+    "message": "开始使用"
+  },
+  "pricing_cta_loading": {
+    "message": "正在打开结账…"
+  },
+  "pricing_checkout_error": {
+    "message": "无法启动结账。请重试。"
+  },
+  "pricing_billing_country": { "message": "账单所在国家或地区" },
+  "pricing_billing_country_other": { "message": "其他国家或地区（USD）" },
+  "pricing_billing_country_resume": { "message": "此选择适用于新的结账。已开始的结账仍使用原来的币种。" },
+  "pricing_checkout_local_unavailable": {
+    "message": "此地区价格暂时不可用。"
+  },
+  "pricing_checkout_partial_unavailable": {
+    "message": "可以选择已显示价格的方案。请选择“重试”以加载尚未显示的价格。"
+  },
+  "pricing_checkout_price_changed": {
+    "message": "结账价格已变更。请确认新价格为 $PRICE$，再继续。",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_use_usd": {
+    "message": "以 $PRICE$ 继续",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_tab_choice": {
+    "message": "如果付款页面仍然打开，请返回原标签页。如果您已离开该页面，请重新打开同一个付款会话。"
+  },
+  "pricing_checkout_use_original_tab": {
+    "message": "使用原标签页"
+  },
+  "pricing_checkout_open_new_tab": {
+    "message": "重新打开付款"
+  },
+  "pricing_checkout_resume_price": {
+    "message": "重新打开结账页面，查看这笔购买的价格。"
+  },
+  "pricing_coming_soon": {
+    "message": "即将推出"
+  },
+  "upgrade_feature_unlimited_history": {
+    "message": "所有保留的追踪器历史"
+  },
+  "upgrade_feature_full_sender_list": {
+    "message": "完整的前 30 名发件人列表"
+  },
+  "upgrade_feature_link_unwrap": {
+    "message": "CSV 报告导出"
+  },
+  "upgrade_feature_custom_domains": {
+    "message": "发件人静音和严格扫描控制"
+  },
+  "upgrade_already_pro": {
+    "message": "Pro 已在此配置文件中激活,感谢您的支持。"
+  },
+  "upgrade_paid_account_note": {
+    "message": "Mailshade 没有单独的账户。支付服务商通过结账时使用的邮箱管理购买。"
+  },
+  "billing_manage_button": {
+    "message": "管理购买"
+  },
+  "billing_manage_loading": {
+    "message": "正在打开购买管理…"
+  },
+  "billing_manage_success": {
+    "message": "购买管理已在新标签页中打开。"
+  },
+  "billing_manage_fallback": {
+    "message": "正在打开购买管理。请使用收据上的邮箱。"
+  },
+  "upgrade_restore_title": {
+    "message": "在另一个浏览器中恢复"
+  },
+  "upgrade_restore_body": {
+    "message": "使用收据或客户门户中的许可证密钥，可在其他 Chrome 配置文件中激活 Mailshade Pro。请选择收据上注明的卖家。"
+  },
+  "license_seller_label": {
+    "message": "收据上注明的卖家"
+  },
+  "license_seller_placeholder": {
+    "message": "选择卖家"
+  },
+  "license_key_helper": {
+    "message": "有许可证密钥?在此粘贴:"
+  },
+  "license_key_placeholder": {
+    "message": "XXXX-XXXX-XXXX-XXXX"
+  },
+  "license_activate_button": {
+    "message": "激活"
+  },
+  "license_state_loading": {
+    "message": "正在验证许可证…"
+  },
+  "license_state_valid": {
+    "message": "已激活 — Pro 功能已解锁"
+  },
+  "license_state_invalid": {
+    "message": "无效的许可证密钥"
+  },
+  "license_state_revoked": {
+    "message": "许可证未激活。请核对收据上的卖家和许可证密钥。"
+  },
+  "license_state_network_error": {
+    "message": "网络错误 — 无法验证许可证"
+  },
+  "about_version_label": {
+    "message": "版本:"
+  },
+  "about_storage_label": {
+    "message": "数据存储:"
+  },
+  "about_local_only": {
+    "message": "跟踪器历史记录保存在本地；偏好设置可能通过 Chrome 同步"
+  },
+  "contextmenu_block_sender": {
+    "message": "Mailshade：严格扫描此发件人"
+  },
+  "contextmenu_whitelist_sender": {
+    "message": "Mailshade：静音此发件人的检测"
+  },
+  "badge_setup_incomplete_title": {
+    "message": "Mailshade — 设置未完成。点击以完成设置。"
+  },
+  "clients_setup_incomplete_hint": {
+    "message": "Mailshade 已安装但尚未激活。勾选下方任意邮件客户端，即可在您的收件箱中启用追踪器拦截。"
+  },
+  "client_local_grant_needed": {
+    "message": "需要在此设备上授权"
+  },
+  "popup_setup_incomplete_cta": {
+    "message": "设置 Mailshade →"
+  },
+  "in_page_eye_confirmed": {
+    "message": "来自 $SOURCE$ 的已确认跟踪器信号",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "Mailchimp"
+      }
+    }
+  },
+  "in_page_eye_suspected": {
+    "message": "来自 $SOURCE$ 的疑似跟踪信号",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "unknown.example"
+      }
+    }
+  },
+  "in_page_banner_confirmed": {
+    "message": "Mailshade 在此邮件中发现了 $PIXELS$ 个已确认跟踪像素和 $LINKS$ 个已确认跟踪链接。",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "in_page_banner_suspected_only": {
+    "message": "Mailshade 在此邮件中发现了 $SUSPECTED$ 个疑似跟踪信号；其中没有已确认的信号。",
+    "placeholders": {
+      "SUSPECTED": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "in_page_banner_mixed": {
+    "message": "Mailshade 在此邮件中发现了 $PIXELS$ 个已确认跟踪像素、$LINKS$ 个已确认跟踪链接和 $SUSPECTED$ 个疑似信号。",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      },
+      "SUSPECTED": {
+        "content": "$3",
+        "example": "2"
+      }
+    }
+  },
+  "confidence_confirmed": {
+    "message": "已确认"
+  },
+  "confidence_suspected": {
+    "message": "疑似"
+  },
+  "activity_action_dom_neutralized": {
+    "message": "操作：已在邮件中中和"
+  },
+  "activity_action_detected": {
+    "message": "操作：仅检测"
+  },
+  "activity_delivery_direct": {
+    "message": "传送：直连"
+  },
+  "activity_delivery_gmail_proxy": {
+    "message": "传送：Gmail 代理"
+  },
+  "activity_delivery_provider_proxy": {
+    "message": "传送：邮件服务商代理"
+  },
+  "activity_delivery_unknown": {
+    "message": "传送：未知"
+  },
+  "suspected_signals_with_value": {
+    "message": "发现 $COUNT$ 个疑似信号（不计入已确认总数）",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "mailshade.holdout-toolchain.v1",
+  "retrieved_on": "2026-08-16",
+  "retrieved_on_basis": "local research snapshot date",
+  "research_timezone": "America/Montevideo",
+  "playwright_core": {
+    "version": "1.60.0",
+    "official_package": "https://www.npmjs.com/package/playwright-core/v/1.60.0",
+    "official_tarball_bytes": 2814257,
+    "official_tarball_sha256": "8b1df81ba75e90a41eb5c996350ea7ecc1c915ea643ec55138f91c949c5a25bf",
+    "vendored_path": "vendor/playwright-core"
+  },
+  "pinned_browser_metadata": {
+    "source_file": "vendor/playwright-core/browsers.json",
+    "name": "chromium",
+    "revision": "1223",
+    "browser_version": "148.0.7778.96",
+    "title": "Chrome for Testing",
+    "official_download": "https://cdn.playwright.dev/builds/cft/148.0.7778.96/mac-arm64/chrome-mac-arm64.zip",
+    "bundle_tree_schema": "mailshade.canonical-browser-bundle-tree.v1",
+    "bundle_root": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64",
+    "bundle_tree_sha256": "537e47468144e4df77eefeaea6e54f23f0959ba4f572efe845857e4022bbfc77",
+    "bundle_entries": 655,
+    "bundle_regular_files": 332,
+    "bundle_symlinks": 5,
+    "bundle_directories": 318,
+    "bundle_file_bytes": 356284738,
+    "executable_path": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "executable_sha256": "2447c7bdea8e8ad38b52594f1ba53e18821c05445e8a07ad1cf3b0f23931d89d"
+  },
+  "runtime_binding": "The runner rejects any executable path/hash, revision metadata, runtime version, or complete Chrome for Testing install-tree root/hash/inventory that differs from these exact pins. The bundle tree binds descendant directory paths, regular-file paths/modes/sizes/bytes, and relative internal symlink paths/targets; rejects absolute, broken, escaping, or special entries; and is rehashed during and after the observation."
+}

@@ -1,0 +1,364 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mailshade.org/benchmarks/email-tracker-blockers/supplemental-evidence.schema.json",
+  "title": "Supplemental evidence for the complete tracker-blocker rubric",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "runId",
+    "recordedDate",
+    "corpus",
+    "methodology",
+    "product",
+    "executionBindings",
+    "review",
+    "cohort",
+    "realClientCoverage",
+    "linkProtection",
+    "permissionAndDataMinimization",
+    "localEvidenceAndReporting"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": "1.0.0" },
+    "runId": { "type": "string", "minLength": 1 },
+    "recordedDate": { "type": "string", "format": "date" },
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pixelQualityId", "pixelQualitySha256", "linkCorpusId", "linkCorpusSha256"],
+      "properties": {
+        "pixelQualityId": { "type": "string", "minLength": 1 },
+        "pixelQualitySha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "linkCorpusId": { "type": "string", "minLength": 1 },
+        "linkCorpusSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "methodology": { "$ref": "#/$defs/lockedInput" },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version",
+        "releaseStatus",
+        "extensionId",
+        "packageSha256",
+        "packageFormat",
+        "packageSignature",
+        "manifestSha256",
+        "unpackedSha256",
+        "packageTreeBound",
+        "executedExtensionId",
+        "packageBindingArtifact",
+        "cwsAcquisitionArtifact",
+        "sourceRevision",
+        "sourceDirty",
+        "sourceEvidence",
+        "acquisition"
+      ],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "releaseStatus": { "enum": ["current-public", "release-candidate"] },
+        "extensionId": { "type": "string", "pattern": "^[a-p]{32}$" },
+        "packageSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "packageFormat": { "enum": ["zip", "crx2", "crx3"] },
+        "packageSignature": { "$ref": "#/$defs/packageSignature" },
+        "manifestSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "unpackedSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "packageTreeBound": { "const": true },
+        "executedExtensionId": { "type": "string", "pattern": "^[a-p]{32}$" },
+        "packageBindingArtifact": { "$ref": "#/$defs/artifact" },
+        "cwsAcquisitionArtifact": { "$ref": "#/$defs/artifactOrNull" },
+        "sourceRevision": { "type": ["string", "null"] },
+        "sourceDirty": { "type": ["boolean", "null"] },
+        "sourceEvidence": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/artifact" }
+        },
+        "acquisition": { "type": "string", "minLength": 1 }
+      }
+    },
+    "executionBindings": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/artifact" }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewed", "reviewedAt", "reviewer", "notes"],
+      "properties": {
+        "reviewed": { "type": "boolean" },
+        "reviewedAt": { "type": ["string", "null"], "format": "date-time" },
+        "reviewer": { "type": ["string", "null"] },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "cohort": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chromeExtension",
+        "publicListingClaimsInboundBlocking",
+        "testedTierProvidesInboundBlocking",
+        "listingExtensionId",
+        "currentPublicVersion",
+        "listingRetrievedDate",
+        "namedWebmailClients",
+        "listingArtifact"
+      ],
+      "properties": {
+        "chromeExtension": { "type": "boolean" },
+        "publicListingClaimsInboundBlocking": { "type": "boolean" },
+        "testedTierProvidesInboundBlocking": { "type": "boolean" },
+        "listingExtensionId": { "type": "string", "pattern": "^[a-p]{32}$" },
+        "currentPublicVersion": { "type": "string", "minLength": 1 },
+        "listingRetrievedDate": { "type": "string", "format": "date" },
+        "namedWebmailClients": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "listingArtifact": { "$ref": "#/$defs/artifactOrNull" }
+      }
+    },
+    "realClientCoverage": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/clientEvidence" }
+    },
+    "linkProtection": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/linkEvidence" }
+    },
+    "permissionAndDataMinimization": { "$ref": "#/$defs/privacyEvidence" },
+    "localEvidenceAndReporting": { "$ref": "#/$defs/reportingEvidence" }
+  },
+  "$defs": {
+    "lockedInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "sha256"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "clientEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clientId",
+        "supported",
+        "realClientUiReady",
+        "trackerProbeInjected",
+        "trackerRequestObserved",
+        "benignProbeInjected",
+        "benignRequestObserved",
+        "benignDetectionObserved",
+        "errors",
+        "artifact"
+      ],
+      "properties": {
+        "clientId": { "type": "string", "minLength": 1 },
+        "supported": { "type": "boolean" },
+        "realClientUiReady": { "type": ["boolean", "null"] },
+        "trackerProbeInjected": { "type": ["boolean", "null"] },
+        "trackerRequestObserved": { "type": ["boolean", "null"] },
+        "benignProbeInjected": { "type": ["boolean", "null"] },
+        "benignRequestObserved": { "type": ["boolean", "null"] },
+        "benignDetectionObserved": { "type": ["boolean", "null"] },
+        "errors": { "type": "array", "items": { "type": "string" } },
+        "executionBindingId": { "$ref": "#/$defs/sha256OrNull" },
+        "artifact": { "$ref": "#/$defs/artifactOrNull" }
+      }
+    },
+    "linkEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "caseId",
+        "clientId",
+        "supported",
+        "trustedUserGesture",
+        "runtimeReady",
+        "monitorReady",
+        "controlRequestObserved",
+        "probeClicked",
+        "originalRequestObserved",
+        "destinationRequestObserved",
+        "detectionObserved",
+        "userOverrideObserved",
+        "errors",
+        "artifact"
+      ],
+      "properties": {
+        "caseId": { "type": "string", "minLength": 1 },
+        "clientId": { "type": "string", "minLength": 1 },
+        "supported": { "type": "boolean" },
+        "trustedUserGesture": { "type": ["boolean", "null"] },
+        "runtimeReady": { "type": ["boolean", "null"] },
+        "monitorReady": { "type": ["boolean", "null"] },
+        "controlRequestObserved": { "type": ["boolean", "null"] },
+        "probeClicked": { "type": ["boolean", "null"] },
+        "originalRequestObserved": { "type": ["boolean", "null"] },
+        "destinationRequestObserved": { "type": ["boolean", "null"] },
+        "detectionObserved": { "type": ["boolean", "null"] },
+        "userOverrideObserved": { "type": ["boolean", "null"] },
+        "errors": { "type": "array", "items": { "type": "string" } },
+        "executionBindingId": { "$ref": "#/$defs/sha256OrNull" },
+        "artifact": { "$ref": "#/$defs/artifactOrNull" }
+      }
+    },
+    "permissionReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["permission", "requiredForCoreFunction", "disclosed", "reason"],
+      "properties": {
+        "permission": { "type": "string", "minLength": 1 },
+        "requiredForCoreFunction": { "type": "boolean" },
+        "disclosed": { "type": "boolean" },
+        "reason": { "type": "string" }
+      }
+    },
+    "outbound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["origin", "productControlled", "dataClasses", "strictlyRequired", "disclosed"],
+      "properties": {
+        "origin": { "type": "string", "format": "uri" },
+        "productControlled": { "type": "boolean" },
+        "dataClasses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "none",
+              "secret",
+              "message-content",
+              "sender-identity",
+              "recipient-identity",
+              "aggregate-count",
+              "technical-metadata"
+            ]
+          }
+        },
+        "strictlyRequired": { "type": "boolean" },
+        "disclosed": { "type": "boolean" }
+      }
+    },
+    "privacyEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manifestArtifact",
+        "privacyDisclosureArtifact",
+        "requiredPermissions",
+        "optionalPermissions",
+        "requiredHostPermissions",
+        "optionalHostPermissions",
+        "permissionReviews",
+        "capture"
+      ],
+      "properties": {
+        "manifestArtifact": { "$ref": "#/$defs/artifactOrNull" },
+        "privacyDisclosureArtifact": { "$ref": "#/$defs/artifactOrNull" },
+        "requiredPermissions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "optionalPermissions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "requiredHostPermissions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "optionalHostPermissions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "permissionReviews": { "type": "array", "items": { "$ref": "#/$defs/permissionReview" } },
+        "capture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "extensionPagesCovered",
+            "serviceWorkerCovered",
+            "contentPagesCovered",
+            "complete",
+            "artifact",
+            "outbound"
+          ],
+          "properties": {
+            "extensionPagesCovered": { "type": "boolean" },
+            "serviceWorkerCovered": { "type": "boolean" },
+            "contentPagesCovered": { "type": "boolean" },
+            "complete": { "type": "boolean" },
+            "executionBindingId": { "$ref": "#/$defs/sha256OrNull" },
+            "artifact": { "$ref": "#/$defs/artifactOrNull" },
+            "outbound": { "type": "array", "items": { "$ref": "#/$defs/outbound" } }
+          }
+        }
+      }
+    },
+    "reportingItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["observed", "artifact"],
+      "properties": {
+        "observed": { "type": "boolean" },
+        "executionBindingId": { "$ref": "#/$defs/sha256OrNull" },
+        "artifact": { "$ref": "#/$defs/artifactOrNull" }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "artifactOrNull": {
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/artifact" }]
+    },
+    "sha256OrNull": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "packageSignature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verified", "algorithm", "publicKeySha256"],
+      "properties": {
+        "verified": { "type": "boolean" },
+        "algorithm": {
+          "enum": ["rsa-pkcs1-sha1", "rsa-pkcs1-sha256", "ecdsa-p256-sha256", null]
+        },
+        "publicKeySha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "reportingEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["perMessageVisible", "retainedLocalHistory", "inspectableLocalRecord"],
+      "properties": {
+        "perMessageVisible": { "$ref": "#/$defs/reportingItem" },
+        "retainedLocalHistory": { "$ref": "#/$defs/reportingItem" },
+        "inspectableLocalRecord": { "$ref": "#/$defs/reportingItem" }
+      }
+    }
+  }
+}

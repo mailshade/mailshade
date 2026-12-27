@@ -1,0 +1,81 @@
+{
+  "archiveEntries": [
+    "_locales/",
+    "_locales/en/",
+    "_locales/en/messages.json",
+    "_metadata/",
+    "_metadata/generated_indexed_rulesets/",
+    "_metadata/generated_indexed_rulesets/_ruleset1",
+    "_metadata/generated_indexed_rulesets/_ruleset2",
+    "_metadata/verified_contents.json",
+    "bypasser.html",
+    "bypasser.js",
+    "data/",
+    "data/DNR_bypass_redirects.json",
+    "data/DNR_proxy_rules.json",
+    "img/",
+    "img/header.png",
+    "img/icon_128.png",
+    "img/icon_16.png",
+    "img/icon_48.png",
+    "img/td.png",
+    "img/tl.png",
+    "img/tlc.png",
+    "img/tr.png",
+    "img/tracked.png",
+    "img/trackedr.png",
+    "img/trocker.png",
+    "img/trockerbw.png",
+    "lists.js",
+    "manifest.json",
+    "offscreen.html",
+    "offscreen.js",
+    "options.html",
+    "options.js",
+    "service-worker.js",
+    "style.css",
+    "tests/",
+    "tests/samples.js",
+    "tests/test1.html",
+    "tests/test1.js",
+    "tools.js",
+    "trackedr.png",
+    "trocker.js",
+    "updated.html"
+  ],
+  "cwsAcquisitionArtifact": {
+    "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+    "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+  },
+  "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+  "fixtureSource": {
+    "path": "benchmarks/email-tracker-blockers/lib/webmail-fixtures.mjs",
+    "sha256": "074db405cea22e0f3585938af51764f6d193ca344aeb9ee96535717a62cf11d9"
+  },
+  "manifestKeyExtensionId": null,
+  "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+  "manifestVersion": "3.4.1",
+  "packageFormat": "crx3",
+  "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+  "packageStoreExtensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+  "productName": "Trocker",
+  "recordedDate": "2026-08-16",
+  "runner": {
+    "path": "benchmarks/email-tracker-blockers/bin/pixel-quality-runner.mjs",
+    "sha256": "5d01bc8aa5cde8af941051a07b03b31e1e48b930bb412d365c56c007892a44b0"
+  },
+  "schemaVersion": "1.0.0",
+  "settleMs": 1500,
+  "setupDriver": {
+    "id": "trocker-3.4.1-default-free-v1",
+    "path": "benchmarks/email-tracker-blockers/drivers/trocker-3.4.1-default-free.mjs",
+    "sha256": "26333025588d5e0b8aa0cdd0b831a9754377834c5c27d03df277c7abac6026e5"
+  },
+  "setupEvidenceSha256": "f673c739cf53a47dfefca7d98d3ea3c6f6ff665d3f50d822864ee16d0590299e",
+  "signature": {
+    "algorithm": "rsa-pkcs1-sha256",
+    "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+    "verified": true
+  },
+  "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886"
+}

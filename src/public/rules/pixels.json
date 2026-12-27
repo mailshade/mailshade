@@ -1,0 +1,1307 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||list-manage.com/track/open.php^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||list-manage1.com/track/open.php^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||track.getsidekick.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sigopn01.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sigopn02.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sigopn04.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sigopn05.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.senaluno.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.senaldos.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.senaltres.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.senalquatro.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.senalcinco.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxun.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxdeux.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxtrois.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxquatre.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxcinq.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxsix.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxsept.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxhuit.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxneuf.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signauxdix.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signaleuna.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signaledue.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signaletre.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signalequattro.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.signalecinque.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk01.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk02.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk03.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk04.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk05.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk06.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk07.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk08.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk09.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk10.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk11.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk12.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.strk13.email^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen01.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen02.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen03.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen04.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen05.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen06.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen07.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen08.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen09.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen10.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen11.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen12.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||constantcontact.com/images/p1x1.gif^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||rs6.net/on.jsp^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.yesware.com/t/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mailtrack.io/trace/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mandrillapp.com/track/open.php^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||sendgrid.net/wf/open^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||icptrack.com/icp/track.php^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||s.bl-1.com^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||app.mixmax.com/api/track^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||google-analytics.com/collect^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mkt4477.com/open/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mixpanel.com/track^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||ec2-52-26-194-35.us-west-2.compute.amazonaws.com/x/o^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||e.customeriomail.com/e/o/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||pstmrk.it/open^",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||sp1-brevo.net/mk/op/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||sparkpostmail.com/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mjt.lu/oo/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||cmail19.com/t/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||cmail19.com/ti/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||cmail20.com/t/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||crsend.com/stats/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||substack.com/o/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||substackcdn.com/open?",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||intercom-mail.com/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||intercom-mail.com/via/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||mailbutler.io/tracking/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||getblueshift.com/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||sendcloud.net/track/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||smtp.net/o/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||travelperk.com/e/o/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||nordvpn.com/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||webex.com/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||t.sidekickopen69.com/e1t/o/5/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||spgo.io/q/",
+      "isUrlFilterCaseSensitive": true,
+      "resourceTypes": [
+        "image",
+        "ping"
+      ]
+    }
+  }
+]

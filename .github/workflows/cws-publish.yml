@@ -1,0 +1,166 @@
+name: CWS publish
+
+run-name: CWS publish ${{ inputs.release_tag }} from release run ${{ inputs.release_run_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Immutable release tag (vX.Y.Z)
+        required: true
+        type: string
+      release_run_id:
+        description: Successful release workflow run that produced the ZIP and receipt
+        required: true
+        type: string
+      dashboard_version:
+        description: Package version visibly confirmed in the CWS Dashboard (X.Y.Z)
+        required: true
+        type: string
+      confirmation:
+        description: Type SUBMIT_EXISTING_CWS_ITEM after reviewing every Dashboard tab
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  # Shared with release.yml so an active upload and publish can never overlap.
+  group: mailshade-production-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: validate receipt and submit existing CWS item
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Validate explicit operator inputs
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          RELEASE_RUN_ID: ${{ inputs.release_run_id }}
+          DASHBOARD_VERSION: ${{ inputs.dashboard_version }}
+          CONFIRMATION: ${{ inputs.confirmation }}
+        run: |
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$RELEASE_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          test "$DASHBOARD_VERSION" = "${RELEASE_TAG#v}"
+          test "$CONFIRMATION" = "SUBMIT_EXISTING_CWS_ITEM"
+
+      - name: Checkout the immutable release tag
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+          ref: ${{ inputs.release_tag }}
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+        with:
+          version: 9.15.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify tag and source release run identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          RELEASE_RUN_ID: ${{ inputs.release_run_id }}
+          DASHBOARD_VERSION: ${{ inputs.dashboard_version }}
+        run: |
+          TAG_COMMIT="$(git rev-list -n 1 "$RELEASE_TAG")"
+          test "$(git rev-parse HEAD)" = "$TAG_COMMIT"
+          test "$(node -p "JSON.parse(require('fs').readFileSync('package.json','utf8')).version")" = "$DASHBOARD_VERSION"
+          grep -Fq "## [$RELEASE_TAG]" CHANGELOG.md
+
+          RUN_JSON="$RUNNER_TEMP/release-run.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN_ID" > "$RUN_JSON"
+          test "$(jq -r .path "$RUN_JSON")" = ".github/workflows/release.yml"
+          test "$(jq -r .event "$RUN_JSON")" = "push"
+          test "$(jq -r .status "$RUN_JSON")" = "completed"
+          test "$(jq -r .conclusion "$RUN_JSON")" = "success"
+          test "$(jq -r .head_sha "$RUN_JSON")" = "$TAG_COMMIT"
+
+          ARTIFACTS_JSON="$RUNNER_TEMP/release-artifacts.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN_ID/artifacts?per_page=100" > "$ARTIFACTS_JSON"
+          for NAME in \
+            "mailshade-$RELEASE_TAG-chrome" \
+            "mailshade-$RELEASE_TAG-cws-receipt"
+          do
+            test "$(jq --arg name "$NAME" '[.artifacts[] | select(.name == $name and .expired == false)] | length' "$ARTIFACTS_JSON")" = "1"
+          done
+
+      - name: Download immutable release package
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: mailshade-${{ inputs.release_tag }}-chrome
+          path: .
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.release_run_id }}
+
+      - name: Download matching CWS upload receipt
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: mailshade-${{ inputs.release_tag }}-cws-receipt
+          path: .output
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.release_run_id }}
+
+      - name: Verify downloaded version and package checksum
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          DASHBOARD_VERSION: ${{ inputs.dashboard_version }}
+        run: |
+          ZIP=".output/mailshade-${DASHBOARD_VERSION}-chrome.zip"
+          test -f "$ZIP"
+          test -f .output/SHA256SUMS
+          test -f .output/cws-upload-receipt.json
+          (cd .output && shasum -a 256 -c SHA256SUMS)
+
+          test "$(jq -r .tag .output/cws-upload-receipt.json)" = "$RELEASE_TAG"
+          test "$(jq -r .version .output/cws-upload-receipt.json)" = "$DASHBOARD_VERSION"
+          test "$(jq -r .item_id .output/cws-upload-receipt.json)" = "opdjbaphkkfkngiaafcdaommanebfamn"
+          test "$(jq -r .zip_sha256 .output/cws-upload-receipt.json)" = "$(shasum -a 256 "$ZIP" | awk '{print $1}')"
+
+      - name: Submit the receipt-bound package for review
+        env:
+          CWS_EXTENSION_ID: opdjbaphkkfkngiaafcdaommanebfamn
+          CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
+          CWS_CLIENT_ID: ${{ secrets.CWS_CLIENT_ID }}
+          CWS_CLIENT_SECRET: ${{ secrets.CWS_CLIENT_SECRET }}
+          CWS_REFRESH_TOKEN: ${{ secrets.CWS_REFRESH_TOKEN }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          DASHBOARD_VERSION: ${{ inputs.dashboard_version }}
+        run: |
+          node --experimental-strip-types scripts/release/cws-submit.ts \
+            --publish-only \
+            --receipt .output/cws-upload-receipt.json \
+            --tag "$RELEASE_TAG" \
+            ".output/mailshade-${DASHBOARD_VERSION}-chrome.zip"
+
+      - name: Record submission handoff
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          RELEASE_RUN_ID: ${{ inputs.release_run_id }}
+          DASHBOARD_VERSION: ${{ inputs.dashboard_version }}
+        run: |
+          cat >> "$GITHUB_STEP_SUMMARY" <<EOF
+          ## CWS package submitted for review
+
+          - Existing item: \`opdjbaphkkfkngiaafcdaommanebfamn\`
+          - Release tag: \`$RELEASE_TAG\`
+          - Source release run: \`$RELEASE_RUN_ID\`
+          - Submitted version: \`$DASHBOARD_VERSION\`
+
+          Confirm **Pending review** in the Developer Dashboard. Publication is
+          a later Google-controlled state; this workflow does not claim that
+          the new version is already public.
+          EOF

@@ -1,0 +1,122 @@
+{
+  "slug": "mailshade-vs-gblock",
+  "vsName": "Gblock",
+  "vsTagline": "Gmail proxy and dynamic detection versus multi-webmail local scope",
+  "title": "Mailshade and Gblock: sourced comparison",
+  "description": "Compare Mailshade 1.1.0 with Gblock 0.4.0 using current official sources. Pixel, link and privacy approaches are documented; testing is pending.",
+  "h1": "Mailshade and Gblock compared",
+  "lead": "Gblock 0.4.0 is a Gmail-focused commercial product with a broader advertised feature set than the previous version of this page acknowledged. Its Chrome Web Store listing says it blocks tracking pixels, strips known tracking parameters, follows tracked links through a proxy to mask the user's IP address, and reports newly detected trackers to its server so future messages can be blocked. The listing offers a 30-day free trial and then requires a paid subscription. Mailshade 1.1.0 instead declares six opt-in webmail integrations, blocks requests to reviewed tracker endpoints through Chrome declarativeNetRequest, handles supported tracking redirects locally with a direct-or-original choice, and keeps detection history locally for sender-level reports. Mailshade also makes AGPL-3.0-or-later source archives and checksums available; reviewers must match an archive to the exact tested package version. These are materially different architectures: Gblock advertises a proxy and server-assisted tracker discovery, while Mailshade emphasizes local processing and broader webmail scope. Neither architecture is automatically superior. Comparative efficacy, latency, false positives and privacy behavior remain pending a shared test and network review.",
+  "body": "<h2>What Gblock documents</h2><p>Gblock's official listing names Gmail, tracking-pixel blocking, known-parameter removal, a proxy for tracked links and automated discovery that reports unknown trackers to its server. It also states that proxy use can be disabled and that the product requires payment after a 30-day trial.</p><h2>What Mailshade documents</h2><p>Mailshade declares six opt-in webmail integrations, reviewed endpoint DNR blocking, local link-pattern handling and local sender-level detection history. Mailshade separately makes source archives and checksums available; reviewers must match an archive to the exact tested package version.</p><h2>The central trade-offs</h2><ul><li><strong>Coverage:</strong> Gblock is documented for Gmail; Mailshade declares several webmail integrations.</li><li><strong>Link handling:</strong> Gblock advertises parameter stripping and proxy resolution; Mailshade advertises local recognition with a user choice.</li><li><strong>Tracker discovery:</strong> Gblock advertises server reports for newly detected trackers; Mailshade's core history and matching path are local.</li><li><strong>Price:</strong> Gblock's listing requires a subscription after its trial; Mailshade documents a free core tier with optional paid features.</li></ul><h2>What is not yet known</h2><p>The same controlled corpus has not yet measured blocking recall, proxy behavior, latency or benign-link breakage. No winner is claimed while that evidence is pending.</p>",
+  "faq": [
+    {
+      "q": "Does Gblock protect tracking links as well as pixels?",
+      "a": "Its official listing says it strips known tracking parameters and can use a proxy to resolve tracked links while masking the user's IP address."
+    },
+    {
+      "q": "Does Gblock work outside Gmail?",
+      "a": "The current listing describes Gblock as a Gmail privacy extension. Mailshade declares opt-in support for six webmail integrations, but comparative tested coverage is pending."
+    },
+    {
+      "q": "Does Gblock use a server?",
+      "a": "Its listing says unknown tracker detections are reported to its server and that a proxy can follow tracked links. Mailshade documents local core history and local handling for supported link patterns."
+    },
+    {
+      "q": "Is Gblock free?",
+      "a": "The official listing states that Gblock has a 30-day free trial with no card and requires a paid subscription afterward."
+    },
+    {
+      "q": "Which architecture protects privacy better?",
+      "a": "No overall conclusion is claimed yet. That requires observable network evidence, documented settings and a clear treatment of the different proxy and local-only paths."
+    }
+  ],
+  "lastModified": "2026-08-21",
+  "audit": {
+    "reviewedAt": "2026-08-21",
+    "copySha256": "d9d0f1344963a7c6472e9b79839d765da8a5e29fa69844501d2f05cf786b50f4",
+    "testedAt": null,
+    "productVersions": [
+      {
+        "name": "Mailshade",
+        "version": "1.1.0",
+        "note": "Current public Chrome Web Store version confirmed on 2026-08-19.",
+        "sourceUrl": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn"
+      },
+      {
+        "name": "Gblock",
+        "version": "0.4.0",
+        "sourceUrl": "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb"
+      }
+    ],
+    "methodology": {
+      "url": "https://mailshade.org/guide/how-to-audit-an-email-tracker-blocker/",
+      "summary": "Each pinned extension must run in a clean Chrome profile against the same versioned pixel, link and benign-content fixtures before comparative performance is stated."
+    },
+    "result": {
+      "status": "pending",
+      "summary": "The products' different local, proxy and server-assisted designs are sourced, but protection efficacy and privacy conclusions await a shared observable test."
+    },
+    "sources": [
+      {
+        "title": "Mailshade Chrome Web Store listing",
+        "publisher": "Mailshade",
+        "url": "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+        "accessedAt": "2026-08-19"
+      },
+      {
+        "title": "Mailshade source archives and checksums",
+        "publisher": "Mailshade",
+        "url": "https://mailshade.org/source/",
+        "accessedAt": "2026-08-21"
+      },
+      {
+        "title": "Gblock Chrome Web Store listing",
+        "publisher": "Gblock",
+        "url": "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb",
+        "accessedAt": "2026-08-16"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Gblock 0.4.0 advertises Gmail pixel blocking, link-parameter stripping, proxy resolution and server-assisted tracker discovery.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/gblock-%E2%80%94-block-email-trac/jlnjoejlgadiipndbpilnicleimjfhcb"
+        ]
+      },
+      {
+        "claim": "Mailshade 1.1.0 is the current public Chrome Web Store version, confirmed on 2026-08-19, and documents local core history plus opt-in webmail access. Source archives and checksums are available separately and must be matched to the exact tested package version.",
+        "status": "verified",
+        "sourceUrls": [
+          "https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn",
+          "https://mailshade.org/source/"
+        ]
+      },
+      {
+        "claim": "Relative efficacy, false positives, proxy latency and observed data flows remain unmeasured under the shared method.",
+        "status": "pending",
+        "sourceUrls": []
+      }
+    ],
+    "disclosure": {
+      "relationship": "publisher-is-mailshade-developer",
+      "statement": "This page is published by Mailshade's developer. Competitor facts come from the linked first-party sources, and comparative performance remains unclaimed until reproducible raw results are public."
+    }
+  },
+  "relatedLinks": [
+    {
+      "slug": "how-to-audit-an-email-tracker-blocker",
+      "title": "Published comparison methodology",
+      "kind": "guide"
+    },
+    {
+      "slug": "email-tracker-blocker-for-gmail",
+      "title": "Email tracker blocker for Gmail",
+      "kind": "platform"
+    },
+    {
+      "slug": "how-to-block-click-tracking-links",
+      "title": "How to block click tracking links",
+      "kind": "guide"
+    }
+  ]
+}

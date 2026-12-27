@@ -1,0 +1,223 @@
+/* Mailshade landing — newsletter signup section.
+ * Reuses tokens from site/assets/style.css; no new colour or radius.
+ */
+
+section.newsletter {
+  max-width: var(--max-width);
+  margin: 32px auto;
+  padding: 28px 24px;
+  background: var(--color-bg-elev);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+section.newsletter h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+section.newsletter .lead {
+  margin: 0 0 16px;
+  color: var(--color-fg);
+  max-width: 60ch;
+}
+
+section.newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 8px;
+}
+
+section.newsletter .newsletter-form-host {
+  max-width: 600px;
+  margin: 0 0 8px;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"].inline-container {
+  max-width: 600px !important;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] {
+  --text-colour: var(--color-fg);
+  --font-family: inherit;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form {
+  --label-size: 0.85rem;
+  --field-colour: var(--color-bg);
+  --label-colour: var(--color-fg-dim);
+  --button-colour: var(--color-accent);
+  --button-text-colour: var(--color-accent-ink);
+  --field-border-colour: var(--color-border);
+  --base-font-size: 1rem;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] form.emailoctopus-form {
+  display: block;
+  margin: 0 0 8px;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .form-container {
+  margin: 0;
+  max-width: none;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form-wrapper {
+  margin-top: 0;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .main-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form [eo-form-fields-container] {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .main-form .btn,
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .main-form .emailoctopus-form-row {
+  margin: 0;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .main-form .btn {
+  flex: 0 0 auto;
+  width: auto !important;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form-row {
+  margin-bottom: 0;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form input:not([type="submit"]) {
+  min-width: 0;
+  padding: 10px 12px;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font: inherit;
+  height: auto;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form input:not([type="submit"]):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form input[type="submit"] {
+  min-height: 44px;
+  padding: 10px 18px;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border: 0;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form input[type="submit"]:hover {
+  filter: brightness(1.05);
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-error-message,
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-success-message {
+  color: var(--color-fg-dim) !important;
+  margin: 0 0 8px;
+  min-height: 1.4em;
+  text-align: left;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-error-message:not(:empty) {
+  color: var(--color-danger) !important;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-success-message:not(:empty) {
+  color: var(--color-accent) !important;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .mastfoot {
+  display: block;
+  margin: 8px 0 0 !important;
+  text-align: left;
+}
+
+section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .mastfoot p {
+  margin: 0;
+  color: var(--color-fg-dim);
+}
+
+@media (max-width: 520px) {
+  section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .emailoctopus-form [eo-form-fields-container],
+  section.newsletter .newsletter-form-host [data-form="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"] .main-form .btn {
+    flex-basis: 100%;
+    width: 100% !important;
+  }
+}
+
+section.newsletter input[type="email"] {
+  flex: 1 1 260px;
+  min-width: 0;
+  padding: 10px 12px;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+section.newsletter input[type="email"]:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+section.newsletter button[type="submit"] {
+  padding: 10px 18px;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border: 0;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+section.newsletter button[type="submit"]:hover {
+  filter: brightness(1.05);
+}
+
+section.newsletter button[type="submit"][disabled] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+section.newsletter .consent {
+  color: var(--color-fg-dim);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+section.newsletter .consent a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+section.newsletter #newsletter-status {
+  margin: 10px 0 0;
+  min-height: 1.4em;
+  font-size: 0.95rem;
+}
+
+section.newsletter #newsletter-status.is-success {
+  color: var(--color-accent);
+}
+
+section.newsletter #newsletter-status.is-error {
+  color: var(--color-danger);
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog — Mailshade v1.0.0</title>
+<meta name="description" content="Mailshade release notes — version history, features, fixes and security updates.">
+<meta name="theme-color" content="#0f1115">
+<link rel="canonical" href="https://mailshade.org/changelog/">
+<link rel="icon" type="image/png" sizes="128x128" href="/assets/icon-128.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<meta property="og:site_name" content="Mailshade">
+<meta property="og:title" content="Mailshade changelog">
+<meta property="og:description" content="Release notes and version history for the Mailshade email-tracker blocker.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mailshade.org/changelog/">
+<meta property="og:image" content="https://mailshade.org/assets/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://mailshade.org/assets/icon-512.png">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/changelog.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/" aria-label="Mailshade home">Mailshade</a>
+    <nav aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/changelog/" aria-current="page">Changelog</a>
+      <a href="/source/">Source</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="changelog">
+
+<h1>Changelog</h1>
+<p class="meta">Auto-generated from the <a href="/source/">versioned corresponding-source archive</a> on every deploy. Format follows <a href="https://keepachangelog.com/en/1.1.0/" rel="noopener">Keep a Changelog</a>; Mailshade adheres to <a href="https://semver.org/spec/v2.0.0.html" rel="noopener">Semantic Versioning</a>.</p>
+
+<section class="changelog-version" aria-labelledby="v-1-0-0">
+  <h2 id="v-1-0-0">v1.0.0 <span class="changelog-date">— 2026-06-01</span></h2>
+  <p>First public launch.</p>
+  <h3>Features (since v0.1.0)</h3>
+  <ul>
+    <li><strong>Stable content-script teardown across five content bundles and six supported clients</strong> — <code>setupAdapter()</code> / <code>teardownAdapter()</code> helper in <code>src/content/clients/base.ts</code> retains MutationObserver + interval handles and disconnects them as one lifecycle, eliminating handle accumulation on SPA navigations (especially Superhuman&#39;s grid observer).</li>
+    <li><strong>Setup-incomplete UX hints</strong> — toolbar action shows an amber <code>!</code> badge + &quot;Setup incomplete&quot; title, popup renders a &quot;Set up Mailshade →&quot; CTA, and Options → Mail clients shows an inline warning banner whenever no email client is enabled. All three surfaces share <code>hasAnyClientEnabled(settings)</code> and recompute on <code>chrome.storage.onChanged</code>.</li>
+    <li><strong>Options page opens in a full tab</strong> — <code>options_ui.open_in_tab: true</code> (re-attached after WXT manifest generation via the <code>build:manifestGenerated</code> hook) so the 9-section settings UI is no longer cramped into the <code>chrome://extensions</code> modal.</li>
+    <li><strong>Onboarding rebrand: &quot;Open Gmail&quot; → &quot;Open inbox&quot;</strong> — last onboarding step now opens whichever inbox the user just granted permission for (Gmail / Outlook / Office 365 / Superhuman / Yahoo / ProtonMail).</li>
+  </ul>
+  <h3>Fixes (since v0.1.0)</h3>
+  <ul>
+    <li><strong>Webhook hardening</strong> — <code>applyBillingCors</code> now echoes back only <code>https://mailshade.org</code> and <code>chrome-extension://&lt;id&gt;</code> (instead of <code>*</code>), in-memory sliding-window rate limiter (10 req/min/IP) gates <code>/billing/checkout</code>, <code>/billing/activate</code>, <code>/billing/portal</code>, <code>console.error</code> logs only <code>err.message</code> (no Polar response bodies), and <code>normalizeCheckoutId</code> validates against <code>UUID_RE</code>.</li>
+    <li><strong>Extension messaging</strong> — <code>billing:checkout</code>/<code>billing:portal</code> reject messages from non-<code>chrome-extension://</code> senders; <code>billing:activate</code> accepts only from the <code>https://mailshade.org/upgrade-success</code> content script bridge; <code>validateLicense</code> guarded by <code>if (!result.key) return { ok: false, error: &#39;missing-key&#39; }</code> to prevent SW crash on edge case.</li>
+    <li><strong>Hawk license-key scrubber</strong> — <code>maskString</code> now also masks Polar license keys in the <code>XXXX-XXXX-XXXX-XXXX</code> format → <code>[REDACTED:license]</code> while leaving plain UUIDs untouched.</li>
+    <li><strong>CI hardening</strong> — <code>ci.yml</code> sets <code>permissions: contents: read</code> and pins <code>pnpm/action-setup@v4</code> to <code>version: 9.15.0</code>; Dependabot config added for <code>github-actions</code> + <code>npm</code> ecosystems; <code>scripts/preflight-launch.sh</code> reads version from <code>package.json</code> instead of the hard-coded <code>0.1.0</code> zip name; <code>scripts/deploy.sh</code> rsync loop uses an argv array instead of <code>eval</code>.</li>
+    <li><strong>i18n: 13 new keys × 10 locales</strong> — <code>onboarding_step_waiting_permission</code>, <code>onboarding_clients_permission_waiting</code>, <code>onboarding_open_inbox_cta</code> (rebrand), <code>badge_setup_incomplete_title</code>, <code>clients_setup_incomplete_hint</code>, <code>popup_setup_incomplete_cta</code>, etc.</li>
+  </ul>
+  <h3>Operator decisions (since v0.1.0)</h3>
+  <ul>
+    <li>Discord de-scoped from submit gate. The replacement DoD is &quot;≥ 5 install confirmations through any community channel (CWS reviews / GitHub Discussions / Discord) within 14 days of going live&quot; — phase3-w1 no longer blocks on Discord server creation or member count.</li>
+    <li>CWS developer account ($5) confirmed already paid under <code>[operator email withheld]</code> (Developer Group ID <code>d3e667ee-…</code>); skip the registration step in <code>phase3-launch-playbook.md</code> step 11.</li>
+  </ul>
+  <h3>Dead code removed (since v0.1.0)</h3>
+  <ul>
+    <li>Duplicate <code>ClientAdapter</code> interface in <code>src/core/types.ts</code> (the live copy lives in <code>src/content/injector.ts</code>).</li>
+    <li><code>upsertSenderStat</code> + <code>DAY_MS</code> from <code>src/core/db.ts</code> — exported but never called in production; the real write path is <code>reportEngine.ts:recordEvent</code> inside a Dexie transaction.</li>
+  </ul>
+</section>
+
+<section class="changelog-version" aria-labelledby="v-0-1-0">
+  <h2 id="v-0-1-0">v0.1.0 <span class="changelog-date">— 2026-05-22</span></h2>
+  <p>Initial pre-launch snapshot. Phase 0 + Phase 1 deliverables landed across phases <code>phase0-w1</code>, <code>phase1-w1</code>, <code>phase1-w2</code>, <code>phase1-w3</code>, <code>phase1-w4</code>. The version tag itself will be created by <code>scripts/release.sh</code> on first release.</p>
+  <h3>Features</h3>
+  <ul>
+    <li><strong>Landing site, infra, legal pages, and Hawk error masker</strong> (<code>phase0-w1</code>) — <code>scripts/deploy.sh</code> ships <code>apps/webhook/</code> to <code>auth.mailshade.org</code> (Docker image build → load on VPS → docker compose), nginx configs for <code>mailshade.org</code> + <code>auth.mailshade.org</code> with certbot-managed TLS, privacy / terms / impressum pages, and a Hawk transport wrapper that strips PII (emails, hostnames, message subjects) before any error report leaves the extension.</li>
+    <li><strong>WXT scaffold + Declarative Net Request + tracker database</strong> (<code>phase1-w1</code>) — Manifest V3 extension built with WXT (Chrome / Edge / Firefox channels), <code>rules/pixels.json</code> + <code>rules/links.json</code> DNR rules, IndexedDB-backed tracker store (Dexie) with <code>BlockedRequest</code> schema, popup + report React surfaces.</li>
+    <li><strong>Six supported mail clients + popup + report dashboard</strong> (<code>phase1-w2</code>) — Content scripts for Gmail / Outlook Web / Office 365 / Superhuman / Yahoo / ProtonMail with sender extraction + pixel attribution, popup showing &quot;today / 7d / 30d&quot; counts, full report page with Recharts time-series + per-sender breakdown + CSV export.</li>
+    <li><strong>Link unwrapper, onboarding, Polar webhook, licensing, options page</strong> (<code>phase1-w3</code>) — <code>linkUnwrapper.ts</code> with 35 tracker patterns + click-interceptor link-warning modal across all 5 hosts; 4-step onboarding flow with per-client <code>chrome.permissions.request</code>; <code>apps/webhook/</code> Polar HMAC webhook receiver with file-locked founder counter (cap 1000 @ $19) at <code>/polar/webhook</code> and <code>/polar/founder-quota</code>; Polar <code>/v1</code> license validate client + 7-day grace cache + feature gate (<code>isPro</code> / <code>reportHistoryDays</code> / <code>topSendersLimit</code> / sender + domain whitelists); 9-section options page (General / Clients / Blocking / Senders[Pro] / Domains[Pro] / Reports / Privacy / Upgrade / About).</li>
+    <li><strong>i18n (10 locales), production landing polish, Playwright e2e, store assets, deploy gate</strong> (<code>phase1-w4</code>) — <code>check-i18n.mjs</code> enforces parity across en/ru/de/es/fr/it/ja/ko/pt-BR/zh-CN; site/ landing rewritten for production with Lighthouse CI gate (Perf ≥ 0.90, A11y ≥ 0.95) via <code>scripts/check-lighthouse.mjs --url</code>; Playwright e2e suite (14 specs — popup, report, link-warning, contextmenu-resolver, options-whitelist, onboarding, …); store-listing artefacts (5 PNG @ 1280×800 + <code>marketing/store-listing.md</code> + <code>marketing/privacy-practices.md</code>) gated by <code>scripts/check-store-listing.mjs</code>; live <code>scripts/post-deploy-smoke.sh</code> smoke runner with 11 PASS / 0 SKIP steps including live-URL Lighthouse check.</li>
+  </ul>
+  <h3>Fixes</h3>
+  <ul>
+    <li>ESLint v9 flat config now covers <code>scripts/**/*.{mjs,js}</code> with Node globals (root cause: <code>--ext</code> is a no-op under flat config). <code>pnpm lint</code> restored to exit 0.</li>
+    <li><code>tests/e2e/contextmenu-resolver.spec.ts</code> de-flaked: fresh <code>launchPersistentContext</code> per test + iterative <code>chrome.tabs.query</code> + probe loop replacing the single-tab race. <code>--repeat-each=3</code> and 3 consecutive full-suite runs all 14/14 green.</li>
+    <li><code>linkInterceptor.onOpenDirectly</code> now emits <code>chrome.runtime.sendMessage({type:&#39;toast:show&#39;, variant:&#39;link-opened-directly&#39;, payload:{originalHost, unwrappedHost}})</code> after navigating; producer side wired so the toast asserted in the Playwright spec has a real source.</li>
+  </ul>
+  <h3>Build</h3>
+  <ul>
+    <li>WXT auto-syncs <code>manifest.version</code> from <code>package.json</code> (verified <code>pnpm build</code> → <code>.output/chrome-mv3/manifest.json</code> .version equals package.json .version).</li>
+    <li><code>vite.esbuild.charset = &#39;ascii&#39;</code> in <code>wxt.config.ts</code> to keep the Dexie <code>&quot;￿&quot;</code> range sentinel out of the bundle (Chromium&#39;s <code>IsStringUTF8</code> rejects non-character code points even when bytes are valid UTF-8).</li>
+  </ul>
+  <h3>CI</h3>
+  <ul>
+    <li><code>.github/workflows/ci.yml</code> runs lint + typecheck + unit + e2e + build + store-assets gate + landing Lighthouse on every PR. Tag-triggered release pipeline (this version) lives in <code>.github/workflows/release.yml</code>.</li>
+  </ul>
+</section>
+
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <div>© Mailshade — open-source, AGPL-3.0.</div>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/refund/">Refund</a>
+      <a href="/source/">Source</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

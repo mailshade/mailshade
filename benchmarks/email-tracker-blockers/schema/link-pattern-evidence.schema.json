@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mailshade.org/benchmarks/email-tracker-blockers/link-pattern-evidence.schema.json",
+  "title": "Independent email tracking redirect pattern evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "evidenceId", "retrievedDate", "sources", "observations"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": "1.0.0" },
+    "evidenceId": { "type": "string", "minLength": 1 },
+    "retrievedDate": { "type": "string", "format": "date" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "publisher", "url", "responseSha256", "byteLength", "role"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "publisher": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" },
+          "responseSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "byteLength": { "type": "integer", "minimum": 1 },
+          "role": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "vendor",
+          "classification",
+          "sourceIds",
+          "documentedExamples",
+          "fixtureUrl",
+          "pattern"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "vendor": { "type": "string", "minLength": 1 },
+          "classification": { "const": "tracking-redirect" },
+          "sourceIds": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+          },
+          "documentedExamples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sourceId", "url"],
+              "properties": {
+                "sourceId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+                "url": { "type": "string", "format": "uri" }
+              }
+            }
+          },
+          "fixtureUrl": { "type": "string", "format": "uri" },
+          "pattern": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["hostMatch", "host"],
+            "properties": {
+              "hostMatch": { "enum": ["exact", "suffix"] },
+              "host": { "type": "string", "minLength": 1 },
+              "path": { "type": "string", "minLength": 1 },
+              "pathPrefix": { "type": "string", "minLength": 1 }
+            },
+            "oneOf": [
+              { "required": ["path"], "not": { "required": ["pathPrefix"] } },
+              { "required": ["pathPrefix"], "not": { "required": ["path"] } }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

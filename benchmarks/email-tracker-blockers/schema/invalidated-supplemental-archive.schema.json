@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mailshade.org/benchmarks/email-tracker-blockers/invalidated-supplemental-archive.schema.json",
+  "title": "Invalidated supplemental benchmark archive manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "archiveId",
+    "recordedDate",
+    "status",
+    "reasonCode",
+    "reason",
+    "scoringEligible",
+    "activeRunEligible",
+    "publicClaimEligible",
+    "readmeSha256",
+    "files"
+  ],
+  "properties": {
+    "$schema": { "const": "../../../schema/invalidated-supplemental-archive.schema.json" },
+    "schemaVersion": { "const": "1.0.0" },
+    "archiveId": { "type": "string", "pattern": "^[a-z0-9]+(?:[a-z0-9._-]*[a-z0-9])?$" },
+    "recordedDate": { "type": "string", "format": "date" },
+    "status": { "const": "invalidated-diagnostic-only" },
+    "reasonCode": { "const": "superseded-measurement-plan-or-runner" },
+    "reason": { "type": "string", "minLength": 1 },
+    "scoringEligible": { "const": false },
+    "activeRunEligible": { "const": false },
+    "publicClaimEligible": { "const": false },
+    "readmeSha256": { "$ref": "#/$defs/sha256" },
+    "files": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "originalPath", "archivedPath", "sha256"],
+        "properties": {
+          "role": {
+            "enum": ["supplemental-observation", "evidence-artifact", "derived-report"]
+          },
+          "originalPath": { "type": "string", "minLength": 1 },
+          "archivedPath": { "type": "string", "minLength": 1 },
+          "sha256": { "$ref": "#/$defs/sha256" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

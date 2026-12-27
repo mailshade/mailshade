@@ -1,0 +1,182 @@
+/**
+ * Global styles + design tokens.
+ * Спецификация — docs/03-design-system.md
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f6f7f9;
+    --bg-elevated: #ffffff;
+    --bg-empty-good: #f0fdf4;
+
+    --border-subtle: #e4e6eb;
+    --border-strong: #c7cad1;
+
+    --text-primary: #0f1115;
+    --text-secondary: #566071;
+    --text-tertiary: #8b95a8;
+    --text-on-accent: #ffffff;
+
+    --accent: #7c3aed;
+    --accent-hover: #6d28d9;
+
+    --danger-rgb: 185 28 28;
+    --danger: rgb(var(--danger-rgb));
+    --success-rgb: 4 120 87;
+    --success: rgb(var(--success-rgb));
+    --warn-rgb: 146 64 14;
+    --warn: rgb(var(--warn-rgb));
+
+    --shield-active: #10b981;
+    --shield-detected: #f59e0b;
+    --shield-blocked: #dc2626;
+
+    --warning-bg: rgb(255 251 235 / 80%);
+    --warning-border: rgb(252 211 77 / 50%);
+    --warning-text: #78350f;
+    --warning-text-muted: #d97706;
+
+    --chart-1: #7c3aed;
+    --chart-2: #06b6d4;
+    --chart-3: #f59e0b;
+    --chart-4: #ec4899;
+  }
+
+  :root[data-theme='dark'] {
+    --bg-primary: #0e1014;
+    --bg-secondary: #171a1f;
+    --bg-elevated: #1c2026;
+    --bg-empty-good: #062e17;
+
+    --border-subtle: #23262e;
+    --border-strong: #363b45;
+
+    --text-primary: #f0f2f6;
+    --text-secondary: #9ba3af;
+    --text-tertiary: #6b7280;
+    --text-on-accent: #0f1115;
+
+    --accent: #a78bfa;
+    --accent-hover: #c4b5fd;
+
+    --danger-rgb: 252 165 165;
+    --danger: rgb(var(--danger-rgb));
+    --success-rgb: 110 231 183;
+    --success: rgb(var(--success-rgb));
+    --warn-rgb: 253 230 138;
+    --warn: rgb(var(--warn-rgb));
+
+    --shield-active: #34d399;
+    --shield-detected: #fbbf24;
+    --shield-blocked: #f87171;
+
+    --warning-bg: rgb(245 158 11 / 10%);
+    --warning-border: rgb(245 158 11 / 30%);
+    --warning-text: #fde68a;
+    --warning-text-muted: #fcd34d;
+
+    --chart-1: #a78bfa;
+    --chart-2: #22d3ee;
+    --chart-3: #fbbf24;
+    --chart-4: #f472b6;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      --bg-primary: #0e1014;
+      --bg-secondary: #171a1f;
+      --bg-elevated: #1c2026;
+      --bg-empty-good: #062e17;
+
+      --border-subtle: #23262e;
+      --border-strong: #363b45;
+
+      --text-primary: #f0f2f6;
+      --text-secondary: #9ba3af;
+      --text-tertiary: #6b7280;
+      --text-on-accent: #0f1115;
+
+      --accent: #a78bfa;
+      --accent-hover: #c4b5fd;
+
+      --danger-rgb: 252 165 165;
+      --danger: rgb(var(--danger-rgb));
+      --success-rgb: 110 231 183;
+      --success: rgb(var(--success-rgb));
+      --warn-rgb: 253 230 138;
+      --warn: rgb(var(--warn-rgb));
+
+      --shield-active: #34d399;
+      --shield-detected: #fbbf24;
+      --shield-blocked: #f87171;
+
+      --warning-bg: rgb(245 158 11 / 10%);
+      --warning-border: rgb(245 158 11 / 30%);
+      --warning-text: #fde68a;
+      --warning-text-muted: #fcd34d;
+
+      --chart-1: #a78bfa;
+      --chart-2: #22d3ee;
+      --chart-3: #fbbf24;
+      --chart-4: #f472b6;
+    }
+  }
+
+  :root[data-reduce-motion='true'] *,
+  :root[data-reduce-motion='true'] *::before,
+  :root[data-reduce-motion='true'] *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      scroll-behavior: auto !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .popup-root {
+    box-sizing: border-box;
+    width: 360px;
+    min-height: 360px;
+    max-height: 540px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+@layer components {
+  .warning-surface {
+    border-color: var(--warning-border);
+    background: var(--warning-bg);
+    color: var(--warning-text);
+  }
+
+  .warning-text-muted {
+    color: var(--warning-text-muted);
+  }
+}

@@ -1,0 +1,14 @@
+# Generated / curated JSON — owned by check:i18n and check:rules guards.
+# Prettier may reflow these in unwanted ways; treat as source-of-truth.
+src/public/_locales/**
+src/public/rules/**
+src/core/__tests__/fixtures/tracker-rules.v2.json
+
+# Build / vendor / cache
+.output/
+.wxt/
+coverage/
+node_modules/
+pnpm-lock.yaml
+test-results/
+playwright-report/

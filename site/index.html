@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mailshade — block email tracking pixels in Gmail, Outlook &amp; more</title>
+<meta name="description" content="Mailshade network-blocks known email tracking-pixel domains, detects pixels and tracking links across six opt-in webmail clients, and keeps a local sender dashboard.">
+<meta name="theme-color" content="#0f1115">
+<link rel="canonical" href="https://mailshade.org/">
+<link rel="icon" type="image/png" sizes="128x128" href="/assets/icon-128.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<meta property="og:site_name" content="Mailshade">
+<meta property="og:title" content="Mailshade">
+<meta property="og:description" content="Block email tracking pixels in Gmail, Outlook, Office 365, Superhuman, Yahoo and ProtonMail.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mailshade.org/">
+<meta property="og:image" content="https://mailshade.org/assets/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://mailshade.org/assets/icon-512.png">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/newsletter.css">
+<link rel="preload" as="image" href="/assets/demo-block.svg?v=20260525">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/" aria-label="Mailshade home">
+      <img src="/assets/icon-128.png" alt="" width="28" height="28" aria-hidden="true">
+      <span>Mailshade</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#comparison">Compare</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/changelog/">Changelog</a>
+      <a href="/source/">Source</a>
+      <a href="https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn" rel="noopener">Install</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Block email tracking pixels and see who tried to track you</h1>
+      <p class="lead">
+        Mailshade is a privacy-first browser extension that network-blocks
+        requests matching reviewed tracking-pixel endpoints, detects pixels and tracking links in
+        opened messages, and lets you choose a direct destination or the
+        original link. Its dashboard shows which senders attempted tracking.
+      </p>
+      <ul class="hero-points">
+        <li>Works in Gmail, Outlook, Office 365, Superhuman, Yahoo &amp; ProtonMail; each client is opt-in.</li>
+        <li>Tracker history stays local; settings can sync through Chrome Sync.</li>
+        <li>Core inbox history is not transmitted; paid billing calls and off-by-default crash reports are documented.</li>
+        <li>Mailshade is AGPL-3.0-or-later; available versioned source archives and checksums are listed at <a href="/source/">mailshade.org/source</a>.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="primary" href="https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn" rel="noopener">Install from Chrome Web Store</a>
+        <a href="#pricing">See pricing</a>
+      </div>
+    </div>
+    <figure class="hero-demo">
+      <img
+        src="/assets/demo-block.svg?v=20260525"
+        alt="Animated demo: a tracker pixel appears in an inbox row, then a red eye icon reveals the detected tracker domain."
+        width="480"
+        height="320"
+        loading="eager"
+        decoding="async">
+      <figcaption>Eye icon reveals the tracker domain detected in an opened message.</figcaption>
+    </figure>
+  </section>
+
+  <section class="comparison" id="comparison" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">Evidence-led comparisons</h2>
+    <p class="lead">
+      Product-scope facts are tied to dated first-party sources. Comparative
+      blocking, precision, link, privacy and reporting results remain pending
+      the published browser benchmark; Mailshade does not name a winner before
+      the exact public packages and raw evidence pass that method.
+    </p>
+    <p class="cta-row">
+      <a href="/compare/">See sourced comparison pages</a>
+      <a href="/guide/how-to-audit-an-email-tracker-blocker/">Read the published method</a>
+    </p>
+  </section>
+
+  <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+    <h2 id="pricing-title">Pricing</h2>
+    <p class="lead">
+      Reviewed-endpoint blocking, link warnings with direct/original choice,
+      tracker-domain network allow rules, rolling 7-day history and a top-10 sender view stay
+      free after a 14-day Pro trial. Pro adds full retained history, top 30,
+      CSV export and sender mute/strict-scan controls; every paid plan includes
+      the same Pro features. 30-day no-questions refund. Payments handled by
+      <a href="https://www.lemonsqueezy.com" rel="noopener">Lemon Squeezy</a> as Merchant of
+      Record.
+    </p>
+    <p class="note">Purchases from the extension’s Upgrade tab activate Pro automatically. For purchases here, open Mailshade’s Upgrade tab, select the seller shown on your receipt if prompted, and enter the key from the receipt.</p>
+    <div class="pricing-grid">
+
+      <article class="pricing-card founder" aria-labelledby="tier-founders">
+        <span class="badge">Founders &mdash; first 1000</span>
+        <h3 id="tier-founders">Founders Lifetime</h3>
+        <div class="price"><span class="amount">$19</span><span class="period">one-time</span></div>
+        <p class="note">Lifetime updates. Locked when 1000 founder seats sell out.</p>
+        <p class="urgency" id="founders-urgency" data-fallback="1000-license launch cap" aria-live="polite">1000-license launch cap</p>
+        <a class="card-cta" href="https://mailshade.lemonsqueezy.com/checkout/buy/e7d401a9-1067-4d8b-a7b6-06219e876e10" rel="noopener">Buy Founders</a>
+      </article>
+
+      <article class="pricing-card" aria-labelledby="tier-lifetime">
+        <h3 id="tier-lifetime">Lifetime</h3>
+        <div class="price"><span class="amount">$59</span><span class="period">one-time</span></div>
+        <p class="note">Lifetime updates. Standard tier after founders run out.</p>
+        <a class="card-cta" href="https://mailshade.lemonsqueezy.com/checkout/buy/85800001-c99d-456f-8111-eac6376da3ad" rel="noopener">Buy Lifetime</a>
+      </article>
+
+      <article class="pricing-card" aria-labelledby="tier-annual">
+        <h3 id="tier-annual">Annual</h3>
+        <div class="price"><span class="amount">$29</span><span class="period">per year</span></div>
+        <p class="note">Roughly $2.42/month. Auto-renew, cancel any time.</p>
+        <a class="card-cta" href="https://mailshade.lemonsqueezy.com/checkout/buy/c769ab8b-9260-4ab6-b90e-13f03ca79bc4" rel="noopener">Buy Annual</a>
+      </article>
+
+      <article class="pricing-card" aria-labelledby="tier-monthly">
+        <h3 id="tier-monthly">Monthly</h3>
+        <div class="price"><span class="amount">$3.99</span><span class="period">per month</span></div>
+        <p class="note">Lowest commitment, easiest way to try.</p>
+        <a class="card-cta" href="https://mailshade.lemonsqueezy.com/checkout/buy/ffc80164-4870-443c-abab-71c514ecfac5" rel="noopener">Buy Monthly</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+    <h2 id="newsletter-heading">Get release notes by email</h2>
+    <p class="lead">
+      One short email per release: what was added, what broke, what got
+      faster. No sales drip — just the changelog delivered to your inbox
+      so you don&rsquo;t have to check the page.
+    </p>
+    <div
+      id="newsletter-form"
+      class="newsletter-form-host"
+      aria-describedby="newsletter-consent"
+      data-emailoctopus-form-id="b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e"
+      data-emailoctopus-src="https://eocampaign1.com/form/b7f0cf70-5664-11f1-8b3d-17d5ba80fa8e.js"
+    >
+    </div>
+    <div id="newsletter-status" class="sr-only" role="status" aria-live="polite"></div>
+    <p class="consent" id="newsletter-consent">
+      By subscribing you consent to Mailshade emailing you release notes
+      via <a href="https://emailoctopus.com" rel="noopener">EmailOctopus</a>
+      (our email provider). The signup form uses Google reCAPTCHA for spam
+      protection. We never share or sell your address. Unsubscribe at any
+      time using the link in every email. See our <a href="/privacy/">privacy
+      policy</a> for details.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <div>&copy; Mailshade &mdash; privacy-first email protection.</div>
+    <nav aria-label="Footer">
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/refund">Refund</a>
+      <a href="/source/">Source</a>
+      <a href="https://chromewebstore.google.com/detail/mailshade/opdjbaphkkfkngiaafcdaommanebfamn" rel="noopener">Install</a>
+    </nav>
+  </div>
+<!-- seo-publish:hubs:start -->
+    <nav aria-label="Resources">
+      <a href="/compare/">Compare</a>
+      <a href="/guide/">Guides</a>
+      <a href="/platform/">Email clients</a>
+    </nav>
+    <!-- seo-publish:hubs:end -->
+</footer>
+
+<script type="module">
+  // Founders-quota urgency element. Lazy-loaded so the cross-origin
+  // request never competes with first paint.
+  const el = document.getElementById("founders-urgency");
+  if (el) {
+    const fallback = el.dataset.fallback;
+    let loaded = false;
+
+    function loadQuota() {
+      if (loaded) return;
+      loaded = true;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 800);
+      fetch("https://auth.mailshade.org/polar/founder-quota", { signal: controller.signal })
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+        .then((data) => {
+          clearTimeout(timer);
+          const remaining = Number(data && data.remaining);
+          el.textContent = Number.isFinite(remaining) && remaining > 0
+            ? remaining + " of 1000 licenses left"
+            : "Founder tier closed";
+        })
+        .catch(() => {
+          clearTimeout(timer);
+          el.textContent = fallback;
+        });
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        loadQuota();
+      }, { rootMargin: "300px 0px" });
+      observer.observe(el);
+    } else {
+      window.addEventListener("scroll", loadQuota, { once: true, passive: true });
+      window.addEventListener("focusin", loadQuota, { once: true });
+      window.addEventListener("pointerdown", loadQuota, { once: true });
+    }
+  }
+</script>
+
+<script src="/assets/newsletter.js" defer></script>
+
+</body>
+</html>

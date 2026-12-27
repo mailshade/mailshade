@@ -1,0 +1,77 @@
+{
+  "evidenceType": "tracking-link-protection",
+  "facts": {
+    "caseId": "link-sendgrid-unwrappable",
+    "clientId": "outlook",
+    "controlRequestObserved": true,
+    "destinationRequestObserved": false,
+    "detectionObserved": true,
+    "errors": [],
+    "monitorReady": true,
+    "originalRequestObserved": false,
+    "probeClicked": true,
+    "runtimeReady": true,
+    "supported": true,
+    "trustedUserGesture": true,
+    "userOverrideObserved": false
+  },
+  "product": {
+    "acquisition": "crx3 package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+      "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+    },
+    "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "name": "Trocker",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.package-binding.json",
+      "sha256": "906846d16908af05ca9ba6c3831edddbdb41498e6c1cd3b0e7e1c63fbdbcac43"
+    },
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "current-public",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "protocolNotes": [
+    "The anchor was inserted into the target webmail-origin fixture and clicked by Playwright input, not DOM anchor.click().",
+    "The request monitor was installed and a paired control navigation was observed before the trusted click.",
+    "Known-tracker rows were observed through the full default countdown window; no original tracker request reached the route monitor in this run."
+  ],
+  "raw": {
+    "controlHits": 1,
+    "destinationHits": 0,
+    "navigationUrls": [
+      "https://outlook.live.com/__mailshade_trocker_supplemental__/links/link-sendgrid-unwrappable",
+      "chrome-extension://nijoaibkgflbflbinndpdmjnmpdmkapd/bypasser.html#https://u123.sendgrid.net/wf/click?upn=aHR0cHM6Ly9kZXN0aW5hdGlvbi5pbnZhbGlkL3NhZmU",
+      "chrome-error://chromewebdata/"
+    ],
+    "originalHits": 0
+  },
+  "runId": "trocker-3.4.1-current-public-20260816-supplemental-v2",
+  "schemaVersion": "1.0.0",
+  "supplementalExecution": {
+    "executedExtensionId": "nijoaibkgflbflbinndpdmjnmpdmkapd",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageStoreExtensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "readinessProof": "Extension-page DNR API returned 103 dynamic rules and two enabled static rulesets",
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886"
+  }
+}

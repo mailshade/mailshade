@@ -1,0 +1,10 @@
+{
+  "schema_version": "mailshade.calibration-fixture.v1",
+  "purpose": "Neutral locally replayed image body for an external setup driver's non-scored blocking probe; it conveys no family URL or expected scored case.",
+  "body_file": "fixtures/calibration/neutral-1x1.gif",
+  "content_type": "image/gif",
+  "decoded_resource": "GIF 1x1",
+  "bytes": 43,
+  "sha256": "a065920df8cc4016d67c3a464be90099c9d28ffe7c9e6ee3a18f257efc58cbd7",
+  "derivation": "Byte-for-byte copy of a captured generic transparent GIF response already present in this package; no additional endpoint is contacted for calibration."
+}

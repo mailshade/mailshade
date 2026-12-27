@@ -1,0 +1,43 @@
+{
+  "slug": "how-to-block-email-tracking-on-superhuman",
+  "title": "How to block email tracking in Superhuman web",
+  "description": "Superhuman has a scoped read-status setting. Learn how Mailshade adds opt-in reviewed-endpoint blocking and local link detection in its web app.",
+  "h1": "How to block email tracking on Superhuman",
+  "lead": "Superhuman includes a built-in read-status control scoped to its own behavior. Mailshade separately provides an opt-in integration for the web client: on mail.superhuman.com, Chrome's declarativeNetRequest cancels browser requests that match its reviewed tracker-pixel endpoint catalog. A local DOM scan detects pixels and supported tracking-link patterns; recognized links offer a direct-or-original choice. The dashboard records detected tracker occurrences by sender. This guide describes that tested browser-side scope.",
+  "body": "<h2>Superhuman's built-in setting and its scope</h2><p>Superhuman's read-status control governs its own behavior. Mailshade separately evaluates third-party browser requests against its reviewed tracker-pixel endpoint catalog.</p><h2>Adding Mailshade on Superhuman</h2><ol><li>Install Mailshade and opt into Superhuman.</li><li>Open mail.superhuman.com.</li><li>Open a controlled test message; browser requests matching reviewed tracker-pixel endpoints are cancelled via DNR.</li><li>Use the red-eye overlay and dashboard to review what the separate local scan detected.</li></ol><h2>Dedicated integration</h2><p>Mailshade ships an opt-in Superhuman adapter. Comparative claims about other products belong to the dated benchmark.</p><h2>Link choice</h2><p>For a supported tracking-link pattern, Mailshade shows the direct destination and original URL. You choose which one to open.</p>",
+  "faq": [
+    {
+      "q": "Does Superhuman block email tracking on its own?",
+      "a": "Superhuman has a built-in read-status setting scoped to its own surface. Mailshade separately evaluates browser requests against reviewed tracker-pixel endpoints."
+    },
+    {
+      "q": "How is Mailshade's Superhuman integration scoped?",
+      "a": "Mailshade ships a dedicated adapter and opt-in DNR scope for mail.superhuman.com. Comparative behavior is reported by the dated benchmark rather than inferred from product descriptions."
+    },
+    {
+      "q": "Does Mailshade work in the Superhuman desktop app?",
+      "a": "Mailshade is a Chrome MV3 extension for the Superhuman web client at mail.superhuman.com. It does not run inside a separate desktop wrapper that lacks extension support."
+    },
+    {
+      "q": "Will blocking trackers slow Superhuman down?",
+      "a": "Chrome evaluates declarativeNetRequest rules rather than running an in-page script for each request. Actual responsiveness can vary by environment and requires separate measurement."
+    },
+    {
+      "q": "How much does Mailshade cost?",
+      "a": "Core protection remains free after a 14-day Pro trial. Paid Pro starts at $3.99 per month or $19 one-time for Founders Lifetime, with the same pricing across clients."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "email-tracker-blocker-for-superhuman",
+      "title": "Email tracker blocker for Superhuman",
+      "kind": "platform"
+    },
+    {
+      "slug": "how-to-block-email-tracking",
+      "title": "How to block email tracking",
+      "kind": "guide"
+    },
+    { "slug": "mailshade-vs-trocker", "title": "Mailshade vs Trocker", "kind": "compare" }
+  ]
+}

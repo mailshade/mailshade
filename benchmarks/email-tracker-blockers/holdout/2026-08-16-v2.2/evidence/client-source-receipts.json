@@ -1,0 +1,146 @@
+{
+  "schema_version": "mailshade.client-source-receipts.v2",
+  "capture_method": "HTTPS GET with User-Agent Mozilla/5.0 holdout-source-capture/1.0 and Accept text/html; exact response byte count and SHA-256 retained with a bounded exact response slice for every setup-origin receipt",
+  "receipts": [
+    {
+      "id": "gmail-web-primary",
+      "origin": "https://mail.google.com",
+      "source_url": "https://support.google.com/mail/answer/8494",
+      "captured_at_utc": "2026-08-17T00:48:16Z",
+      "http_status": 200,
+      "final_url": "https://support.google.com/mail/answer/8494",
+      "content_type": "text/html; charset=UTF-8",
+      "response_bytes": 1399354,
+      "response_sha256": "57de17ca969fc36362cb769530516b56b35d85987bf5fb2230d396471658c5d8",
+      "asserted_utf8_needle": "mail.google.com",
+      "asserted_needle_occurrences": 4,
+      "bounded_excerpt": {
+        "response_offset": 277669,
+        "bytes": 495,
+        "sha256": "d0ead6b81c463a6c8ba2643cd12d43e6298d62a88688fd7b1269da24b78f04a7",
+        "needle_occurrences": 1,
+        "base64": "IiBpZD0ib25lYmFyLWhlbHBjZW50ZXIiIHJvbGU9ImxpbmsiPjxsaSBjbGFzcz0iYWN0aXZlIj5IZWxwIENlbnRlcjwvbGk+PC9hPjxhIGhyZWY9Ii9tYWlsL2NvbW11bml0eT9obD1lbiZhbXA7aGVscF9jZW50ZXJfbGluaz1DSzVDRWh0VGFXZHVJR2x1SUhSdklFZHRZV2xzSUMwZ1EyOXRjSFYwWlhJIiBpZD0ib25lYmFyLWNvbW11bml0eSIgcm9sZT0ibGluayI+PGxpPkNvbW11bml0eTwvbGk+PC9hPjxhIGhyZWY9Ii8vbWFpbC5nb29nbGUuY29tLz9obD1lbiIgaWQ9Im9uZWJhci1wcm9kdWN0IiByb2xlPSJsaW5rIiB0YXJnZXQ9Il9ibGFuayI+PGxpPkdtYWlsPHN2ZyBjbGFzcz0ibmF2aWdhdGlvbi1kcmF3ZXJfX21lbnUtaWNvbiIgdmlld2JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTkgMTlINVY1aDdWM0g1Yy0xLjExIDAtMiAuOS0yIDJ2MTRjMCAxLjEuODkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJ2LTdoLTJ2N3pNMTQgM3YyaDMuNTlsLTkuODMgOS44MyAx"
+      }
+    },
+    {
+      "id": "outlook-consumer-web-primary",
+      "origin": "https://outlook.live.com",
+      "source_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "captured_at_utc": "2026-08-17T00:48:16Z",
+      "http_status": 200,
+      "final_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "content_type": "text/html; charset=utf-8",
+      "response_bytes": 125905,
+      "response_sha256": "b1b3404c1f0359ec1e5663c1af2e38cc61f2c5b318a815ee2d3789be6bbbf35c",
+      "asserted_utf8_needle": "outlook.live.com",
+      "asserted_needle_occurrences": 2,
+      "bounded_excerpt": {
+        "response_offset": 75144,
+        "bytes": 637,
+        "sha256": "b67bcf3b04a13839aefba153ef105a381e0900649b1220d16e0c14737982bcd4",
+        "needle_occurrences": 1,
+        "base64": "b3Igc2Nob29sIGFjY291bnQuPC9saT4KPC91bD4KPHA+VG8gYWNjZXNzIGVpdGhlciB3ZWItYmFzZWQgdmVyc2lvbnMgb2YgT3V0bG9vaywgZmlyc3Qgb3BlbiBhIHdlYiBicm93c2VyLiBHbyB0byB0aGUgdXN1YWwgc2lnbiBpbiBsb2NhdGlvbiBmb3IgdGhlIGFjY291bnQgeW91IHVzZSB3aXRoIE91dGxvb2suIEFmdGVyIHNpZ25pbmcgaW46PC9wPgo8dWw+CjxsaT5JZiB0aGUgVVJMIGJlZ2lucyB3aXRoIDxzdHJvbmc+b3V0bG9vay5saXZlLmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2suY29tLjwvbGk+CjxsaT5JZiB0aGUgVVJMIGRvbWFpbiBjb250YWlucyA8c3Ryb25nPm91dGxvb2sub2ZmaWNlLmNvbTwvc3Ryb25nPiBvciA8c3Ryb25nPm91dGxvb2sub2ZmaWNlMzY1LmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2sgb24gdGhlIHdlYi48L2xpPgo8L3VsPgo8ZGl2IGNsYXNzPSJOT1RFIj4KPHA+Tm90ZTwvcD4KPHA+RGVwZW5kaW5nIG9uIHlvdXIgcmVnaW9uLCB0aGUgZG9tYWluIFVSTHMgZm9yIHRoZSB3ZWIgdmVyc2lvbnMgb2YgT3V0bG9vayBtaWdodCBlbmQgaW4gc29tZXRoaW5nIG90aGVyIHRoYW4gPHN0cm9uZz4uY29tPC9zdHJvbmc+LjwvcD4KPC9kaXY+CjxzZWN0aW9uIA=="
+      }
+    },
+    {
+      "id": "m365-outlook-web-primary",
+      "origin": "https://outlook.office.com",
+      "source_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "captured_at_utc": "2026-08-17T00:48:16Z",
+      "http_status": 200,
+      "final_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "content_type": "text/html; charset=utf-8",
+      "response_bytes": 125905,
+      "response_sha256": "b1b3404c1f0359ec1e5663c1af2e38cc61f2c5b318a815ee2d3789be6bbbf35c",
+      "asserted_utf8_needle": "outlook.office.com",
+      "asserted_needle_occurrences": 2,
+      "bounded_excerpt": {
+        "response_offset": 75144,
+        "bytes": 637,
+        "sha256": "b67bcf3b04a13839aefba153ef105a381e0900649b1220d16e0c14737982bcd4",
+        "needle_occurrences": 1,
+        "base64": "b3Igc2Nob29sIGFjY291bnQuPC9saT4KPC91bD4KPHA+VG8gYWNjZXNzIGVpdGhlciB3ZWItYmFzZWQgdmVyc2lvbnMgb2YgT3V0bG9vaywgZmlyc3Qgb3BlbiBhIHdlYiBicm93c2VyLiBHbyB0byB0aGUgdXN1YWwgc2lnbiBpbiBsb2NhdGlvbiBmb3IgdGhlIGFjY291bnQgeW91IHVzZSB3aXRoIE91dGxvb2suIEFmdGVyIHNpZ25pbmcgaW46PC9wPgo8dWw+CjxsaT5JZiB0aGUgVVJMIGJlZ2lucyB3aXRoIDxzdHJvbmc+b3V0bG9vay5saXZlLmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2suY29tLjwvbGk+CjxsaT5JZiB0aGUgVVJMIGRvbWFpbiBjb250YWlucyA8c3Ryb25nPm91dGxvb2sub2ZmaWNlLmNvbTwvc3Ryb25nPiBvciA8c3Ryb25nPm91dGxvb2sub2ZmaWNlMzY1LmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2sgb24gdGhlIHdlYi48L2xpPgo8L3VsPgo8ZGl2IGNsYXNzPSJOT1RFIj4KPHA+Tm90ZTwvcD4KPHA+RGVwZW5kaW5nIG9uIHlvdXIgcmVnaW9uLCB0aGUgZG9tYWluIFVSTHMgZm9yIHRoZSB3ZWIgdmVyc2lvbnMgb2YgT3V0bG9vayBtaWdodCBlbmQgaW4gc29tZXRoaW5nIG90aGVyIHRoYW4gPHN0cm9uZz4uY29tPC9zdHJvbmc+LjwvcD4KPC9kaXY+CjxzZWN0aW9uIA=="
+      }
+    },
+    {
+      "id": "m365-outlook-web-office365-companion",
+      "origin": "https://outlook.office365.com",
+      "source_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "captured_at_utc": "2026-08-17T00:48:16Z",
+      "http_status": 200,
+      "final_url": "https://support.microsoft.com/en-us/outlook/getstarted/what-version-of-outlook-do-i-have",
+      "content_type": "text/html; charset=utf-8",
+      "response_bytes": 125905,
+      "response_sha256": "b1b3404c1f0359ec1e5663c1af2e38cc61f2c5b318a815ee2d3789be6bbbf35c",
+      "asserted_utf8_needle": "outlook.office365.com",
+      "asserted_needle_occurrences": 2,
+      "bounded_excerpt": {
+        "response_offset": 75144,
+        "bytes": 637,
+        "sha256": "b67bcf3b04a13839aefba153ef105a381e0900649b1220d16e0c14737982bcd4",
+        "needle_occurrences": 1,
+        "base64": "b3Igc2Nob29sIGFjY291bnQuPC9saT4KPC91bD4KPHA+VG8gYWNjZXNzIGVpdGhlciB3ZWItYmFzZWQgdmVyc2lvbnMgb2YgT3V0bG9vaywgZmlyc3Qgb3BlbiBhIHdlYiBicm93c2VyLiBHbyB0byB0aGUgdXN1YWwgc2lnbiBpbiBsb2NhdGlvbiBmb3IgdGhlIGFjY291bnQgeW91IHVzZSB3aXRoIE91dGxvb2suIEFmdGVyIHNpZ25pbmcgaW46PC9wPgo8dWw+CjxsaT5JZiB0aGUgVVJMIGJlZ2lucyB3aXRoIDxzdHJvbmc+b3V0bG9vay5saXZlLmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2suY29tLjwvbGk+CjxsaT5JZiB0aGUgVVJMIGRvbWFpbiBjb250YWlucyA8c3Ryb25nPm91dGxvb2sub2ZmaWNlLmNvbTwvc3Ryb25nPiBvciA8c3Ryb25nPm91dGxvb2sub2ZmaWNlMzY1LmNvbTwvc3Ryb25nPiwgeW91J3JlIHVzaW5nIE91dGxvb2sgb24gdGhlIHdlYi48L2xpPgo8L3VsPgo8ZGl2IGNsYXNzPSJOT1RFIj4KPHA+Tm90ZTwvcD4KPHA+RGVwZW5kaW5nIG9uIHlvdXIgcmVnaW9uLCB0aGUgZG9tYWluIFVSTHMgZm9yIHRoZSB3ZWIgdmVyc2lvbnMgb2YgT3V0bG9vayBtaWdodCBlbmQgaW4gc29tZXRoaW5nIG90aGVyIHRoYW4gPHN0cm9uZz4uY29tPC9zdHJvbmc+LjwvcD4KPC9kaXY+CjxzZWN0aW9uIA=="
+      }
+    },
+    {
+      "id": "superhuman-web-primary",
+      "origin": "https://mail.superhuman.com",
+      "source_url": "https://superhuman.com/email",
+      "captured_at_utc": "2026-08-17T00:48:17Z",
+      "http_status": 200,
+      "final_url": "https://superhuman.com/email",
+      "content_type": "text/html; charset=utf-8",
+      "response_bytes": 710792,
+      "response_sha256": "c33a4eb0e1fd2c2a97e7f5fc62ad988bcc0b5cd7b6a89ca1f6a4f8f5385c6614",
+      "asserted_utf8_needle": "mail.superhuman.com",
+      "asserted_needle_occurrences": 6,
+      "bounded_excerpt": {
+        "response_offset": 605027,
+        "bytes": 499,
+        "sha256": "5530e5961d658ff4aeed2152e7d278707a5c7fad03e1ecd1441872515aa704fb",
+        "needle_occurrences": 2,
+        "base64": "ZXh0LXN1YiBhY2NvcmRpb25fY29udGVudF9fRHFuSTMiPjxwIGNsYXNzPSJ0eXBlLXRleHQtc21hbGwiPk1haWwgaXMgaW5jbHVkZWQgd2l0aCB5b3VyIFN1cGVyaHVtYW4gQnVzaW5lc3MgcGxhbi4gVG8gZ2V0IHN0YXJ0ZWQsIGNsaWNrIEluc3RhbGwgTWFpbCBmb3IgQ2hyb21lIG9uIHRoaXMgcGFnZSwgb3IgZ28gdG8gPGEgdGFyZ2V0PSJfYmxhbmsiIGNsYXNzPSJsaW5rX2xpbmtfXzVLbmZjIiBocmVmPSJodHRwOi8vbWFpbC5zdXBlcmh1bWFuLmNvbSI+bWFpbC5zdXBlcmh1bWFuLmNvbTwvYT4gYW5kIHNpZ24gaW4uPC9wPjwvc3Bhbj48L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJhY2NvcmRpb25faXRlbV9feXlXSTUiPjxoMyBjbGFzcz0iYWNjb3JkaW9uX3RyaWdnZXJfX0hTUTNoIj48YnV0dG9uIHR5cGU9ImJ1dHRvbiIgYXJpYS1leHBhbmRlZD0iZmFsc2UiIGNsYXNzPSJhY2NvcmRpb25fYnV0dG9uX19XUFB1aCIgYXJpYS1jb250cm9scz0iM0RhYzZXQ3dhTmg0OVdSZg=="
+      }
+    },
+    {
+      "id": "yahoo-mail-web-primary",
+      "origin": "https://mail.yahoo.com",
+      "source_url": "https://help.yahoo.com/kb/mail",
+      "captured_at_utc": "2026-08-17T00:48:18Z",
+      "http_status": 200,
+      "final_url": "https://help.yahoo.com/kb/new-yahoo-mail",
+      "content_type": "text/html;charset=utf-8",
+      "response_bytes": 230264,
+      "response_sha256": "a0889643c1f8a1987dc869fb9e1a75719c7c1ba89ea59c1ce7f2a6ae8f2f01b4",
+      "asserted_utf8_needle": "mail.yahoo.com",
+      "asserted_needle_occurrences": 2,
+      "bounded_excerpt": {
+        "response_offset": 95832,
+        "bytes": 494,
+        "sha256": "3757468b35a74a71eda6294071ac47c20faac49fe6f082fdbebcfd0fd7b8f6e6",
+        "needle_occurrences": 1,
+        "base64": "eT0iMCI+CiAgICAgICAgICAgICAgICAKICAgICAgICAgICAgPC9mb3JtPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJmbGV4IG1pbi13LW1pbiBtaW4taC04IG1kOm1pbi1oLTEwIHNocmluayBncm93IGJhc2lzLTAgaXRlbXMtY2VudGVyIGp1c3RpZnktZW5kIG1kOmdhcC0zIj4KICAgICAgICAgICAgICAgIDxhIGRhdGEteWxrPSJlbG06YnRuO2l0YzowO3NlYzp5YmFyO3NsazpNYWlsO3N1YnNlYzptYWlscHJldjt0YXI6bWFpbC55YWhvby5jb207IiBhcmlhLWxhYmVsPSJ1aC5NQUlMX0JVVFRPTiIgY2xhc3M9ImZvY3VzLXZpc2libGU6b3V0bGluZS1bcmdiKDk2XzFfMjEwLzUwJSldIGdyb3VwIHotMSBoaWRkZW4gaC0xMCB3LWF1dG8gbWluLXctMTAgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yIHJvdW5kZWQtZnVsbCB0ZXh0LXNtIGZvbnQtbWVkaXVtIGxlYWRpbmctdGlnaHQgW3RyYW5zaXRpb246YWxsXy4wNnNfZWFzZS1pbl0gaG92ZXI6Y3Vyc28="
+      }
+    },
+    {
+      "id": "proton-mail-web-primary",
+      "origin": "https://mail.proton.me",
+      "source_url": "https://proton.me/support/mail-desktop-app",
+      "captured_at_utc": "2026-08-17T00:48:21Z",
+      "http_status": 200,
+      "final_url": "https://proton.me/support/mail-desktop-app",
+      "content_type": "text/html; charset=UTF-8",
+      "response_bytes": 337648,
+      "response_sha256": "175fb56c2859f32204685452653d9292edf0794c9347a3fa04428d553407a020",
+      "asserted_utf8_needle": "mail.proton.me",
+      "asserted_needle_occurrences": 9,
+      "bounded_excerpt": {
+        "response_offset": 77303,
+        "bytes": 494,
+        "sha256": "0d387fd6dd724819357df623d0a33c0078c9c474ebbfd23d96c03541425a9897",
+        "needle_occurrences": 1,
+        "base64": "b2N1bWVudC5jdXJyZW50U2NyaXB0LnBhcmVudEVsZW1lbnQpPC9zY3JpcHQ+PC9hPjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9InNwYWNlLXktNiI+PGRpdiBjbGFzcz0ic3BhY2UteS0xIj48ZGl2IGNsYXNzPSJtYi0yIHB4LTQgZm9udC1zZW1pYm9sZCB0ZXh0LXB1cnBsZS04MDAgdGV4dC1zbSI+V2ViIGFwcDwvZGl2PjxhIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIgdGFyZ2V0PSJfYmxhbmsiIGhyZWY9Imh0dHBzOi8vbWFpbC5wcm90b24ubWU/cmVmPXBtZV9zdXBwb3J0X2IyY19wcm90b25fc3VibWVudSIgY2xhc3M9Imdyb3VwIGZsZXggdy1maXQgaXRlbXMtY2VudGVyIHJvdW5kZWQtM3hsIHB4LTQgcHktMiB0ZXh0LWdyYXktNjAwIHRleHQtc20gb3V0bGluZS1ub25lIHJpbmctMSByaW5nLXRyYW5zcGFyZW50IGhvdmVyOmJnLXB1cnBsZS01MDAvMTAgaG92ZXI6dGV4dC1wdXJwbGUtNTAwIGZvY3VzLXZpc2libGU6YmctcHVycGxlLTUwMC8xMCBmb2N1cy12aXM="
+      }
+    }
+  ]
+}

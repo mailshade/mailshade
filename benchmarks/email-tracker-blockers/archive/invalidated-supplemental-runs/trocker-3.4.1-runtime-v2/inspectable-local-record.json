@@ -1,0 +1,202 @@
+{
+  "evidenceType": "inspectable-local-record-diagnostic",
+  "finding": "The hash-bound plan declares no event-level export/runtime message.",
+  "inspected": {
+    "controls": [
+      {
+        "download": null,
+        "tag": "a",
+        "text": "",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "<all_urls> permission",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "<all_urls> permission",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "<all_urls> permission",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "button",
+        "text": "Restore default",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "button",
+        "text": "Save",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "button",
+        "text": "Restore default",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "button",
+        "text": "Save",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "text"
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Click to open the test page",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Change log",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "trockerapp@gmail.com",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "GitHub",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "trockerapp@gmail.com",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Chrome\n\t\t\t\t\t\t\t\t\tWebstore",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Firefox add-ons\n\t\t\t\t\t\t\t\t\tpage",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "BuyMeACoffee",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Patreon",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Tweeting (X'ing?)",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Follow @trockerapp",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "input",
+        "text": "",
+        "type": "checkbox"
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Follow\n\t\t\t\t\t@trockerapp",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Email Us",
+        "type": null
+      },
+      {
+        "download": null,
+        "tag": "a",
+        "text": "Website",
+        "type": null
+      }
+    ],
+    "text": "Extension Options\nBlock Trackers:\n Enable\n\nClarification about permissions: the following key features are why Trocker needs the <all_urls> permission to function:\n\nReliably running inside webmails (in Firefox) so that it can whitelist safe images and allow them to load\nBlocking email trackers in any webmail that does not proxy images on its own server (e.g. outlook.com)\nBypassing tracked links (links that track when you click on them)\n\nWithout the <all_urls> permission, Trocker cannot reliably check images within webmails (especially in Firefox) to make sure safe images are whiteliested and can load. This may lead to all images being blocked (if Trocker's script does not run inside the webmail). Since we don't want to break your email experience, out of an abundance of caution, Trocker disables itself unless this permission is granted. Enabling Trocker will prompt you to grant this permission.\n\nShow Current Tab Trackers Count:\n Enable\n\n\nShows the number of tracking links found in the current tab on the Trocker icon.\n(The number includes invisible trackers loaded in the background and also tracked links)\n\nExpose Trackers:\n Enable\n\nHidden Tracking images will become visible as  (block-listed trackers) or  (auto-detected trackers)\nMouse pointer turns into  over tracked links.\nSome statistics:\n(Since 16.08.2026)\nEmail Open Trackers: 1 blocked. 0 exposed but allowed.\nLink Click Trackers: 9 exposed in email. 0 redirected clicks. 0 allowed clicks.\nVersion:\n\n3.4.1 (Change log)\n\nHelp us improve:\n\nIf you like Trocker and would like to support it, you can:\n\nReport any issues with Trocker by emailing us at trockerapp@gmail.com or opening an issue on GitHub.\nIf you think an email is tracked but Trocker doesn't block it, remove your personal info and forward it to us at trockerapp@gmail.com.\nThanks for reporting issues. Given that Trocker needs to react to any breaking changes in webmails, we may not know about new issues unless you report them. Also, please consider giving us a chance to fix the issues before leaving a bad rating/review.\nConsider rating Trocker on the Chrome Webstore and/or the Firefox add-ons page.\nConsider supporting Trocker on BuyMeACoffee or Patreon.\nTell your friends about Trocker, for example by Tweeting (X'ing?) about it!\nFollow @trockerapp\n\nStatus!\n Advanced\nFollow @trockerapp Email Us Website"
+  },
+  "product": {
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "version": "3.4.1"
+  },
+  "recordedDate": "2026-08-16",
+  "schemaVersion": "1.0.0"
+}

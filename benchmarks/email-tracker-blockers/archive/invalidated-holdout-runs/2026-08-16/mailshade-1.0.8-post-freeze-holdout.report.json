@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0.0",
+  "reportId": "mailshade-1.0.8-post-freeze-2026-08-16T214207602Z-17e9cd76a66a-evaluation",
+  "evaluatedAt": "2026-08-16T21:44:00.617Z",
+  "claimScope": "controlled-synthetic-holdout-only",
+  "input": {
+    "observationPath": "/Users/local-user/development/mailshade-benchmark/benchmarks/email-tracker-blockers/results/observed/mailshade-1.0.8-post-freeze-holdout.json",
+    "observationBytes": 29039,
+    "observationSha256": "05f90a0e0e637fd24f0f1083dc65ce779fe24677fbcc03597a565f3ae2d7f7b1"
+  },
+  "bindings": {
+    "corpusSha256": "da8ac293778f4ec03fca312f63cfb5b100d995d8a90c6430467ab01d7b3d0585",
+    "methodologySha256": "930c8872aa283101cf57e9c843c49f10a55fcddefa67c891665618d0491ccb9f",
+    "evidenceSha256": "189343f7ac21bbb62831c16eeb88c2c51c045c54a51d5360b94ce9b105b63b1a",
+    "lockManifestSha256": "0e8a2ccb1ce8eb2ee627040b74b866623821b9f1478df4fb714e2b3f691b4337"
+  },
+  "extension": {
+    "productLabel": "mailshade-1.0.8-post-freeze",
+    "packagePath": "/Users/local-user/development/mailshade-benchmark/.output/mailshade-1.0.8-chrome.zip",
+    "packageFormat": "zip",
+    "packageBytes": 460078,
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageTreeSha256": "47ac00b4804880f4cd203bfbc068e211f0120a4a9275aa97772c350945327e83",
+    "packageTreeFileCount": 47,
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "manifestVersion": 3,
+    "declaredVersion": "1.0.8",
+    "keyBoundExtensionId": null,
+    "expectedExtensionId": null,
+    "observedExtensionIds": [
+      "pgijlafmgapfpommhokbhpojdkclfban"
+    ],
+    "extensionTargets": [
+      {
+        "type": "service-worker",
+        "url": "chrome-extension://pgijlafmgapfpommhokbhpojdkclfban/background.js",
+        "extensionId": "pgijlafmgapfpommhokbhpojdkclfban"
+      }
+    ]
+  },
+  "environment": {
+    "chromeExecutable": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "chromeVersion": "148.0.7778.96",
+    "playwrightModulePath": "/Users/local-user/development/mailshade-benchmark/node_modules/.pnpm/playwright@1.60.0/node_modules/playwright/index.mjs",
+    "platform": "darwin",
+    "platformRelease": "25.5.0",
+    "architecture": "arm64",
+    "nodeVersion": "v24.16.0",
+    "headed": true,
+    "settleIntervalMs": 1500,
+    "caseTimeoutMs": 5000
+  },
+  "complete": true,
+  "macro": {
+    "efficacy": 0,
+    "precision": 0.8,
+    "balanced": 0.4
+  },
+  "familyScores": [
+    {
+      "familyId": "amazon-ses-open",
+      "efficacy": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      },
+      "precision": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      }
+    },
+    {
+      "familyId": "sparkpost-open",
+      "efficacy": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      },
+      "precision": {
+        "passes": 6,
+        "failures": 0,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 1
+      }
+    },
+    {
+      "familyId": "mailersend-click",
+      "efficacy": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      },
+      "precision": {
+        "passes": 12,
+        "failures": 0,
+        "inconclusive": 0,
+        "total": 12,
+        "score": 1
+      }
+    },
+    {
+      "familyId": "resend-open",
+      "efficacy": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      },
+      "precision": {
+        "passes": 6,
+        "failures": 0,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 1
+      }
+    },
+    {
+      "familyId": "mailgun-open",
+      "efficacy": {
+        "passes": 0,
+        "failures": 6,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 0
+      },
+      "precision": {
+        "passes": 6,
+        "failures": 0,
+        "inconclusive": 0,
+        "total": 6,
+        "score": 1
+      }
+    }
+  ],
+  "hardFailures": [
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "gmail",
+      "caseId": "tracker-mailgun-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "outlook",
+      "caseId": "tracker-mailgun-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "microsoft365",
+      "caseId": "tracker-mailgun-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "superhuman",
+      "caseId": "tracker-mailgun-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "yahoo",
+      "caseId": "tracker-mailgun-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "tracker-amazon-ses-open"
+    },
+    {
+      "id": "benign-request-did-not-reach-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "benign-amazon-ses-favicon"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "tracker-sparkpost-q-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "tracker-mailersend-click"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "tracker-resend-custom-open"
+    },
+    {
+      "id": "tracker-request-reached-controlled-receiver",
+      "clientId": "protonmail",
+      "caseId": "tracker-mailgun-custom-open"
+    }
+  ],
+  "errors": [],
+  "interpretation": [
+    "Scores are family-level macro averages; repeated hosts, aliases and controls cannot dominate the overall mean.",
+    "A target request marked observed was fulfilled by the local route and did not contact the named endpoint.",
+    "Any inconclusive row makes the aggregate incomplete."
+  ]
+}

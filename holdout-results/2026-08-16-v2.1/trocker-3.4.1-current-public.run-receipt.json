@@ -1,0 +1,51 @@
+{
+  "schema_version": "mailshade.holdout-run-receipt.v1",
+  "recorded_at": "2026-08-16T23:38:42Z",
+  "holdout": {
+    "root": "/Users/local-user/development/mailshade-benchmark/benchmarks/email-tracker-blockers/holdout/2026-08-16-v2.1",
+    "sealed_package_sha256": "8ea8ad4795351d2678628be8272290c6073edac4fabdbea02d492014574d2eb3",
+    "sealed_manifest_sha256": "dbae26ae8a794090ab59d21a5dd4385581ecd3ccb9c21d81bd0cc820650d1ffe",
+    "sealed_file_count": 161,
+    "runner_sha256": "b1789143ae0896c39403a0f8d07aa568a7cb48b8a7f5ace4f81de1538cd05a70",
+    "evaluator_sha256": "625bae64f4d6689c935b13d1ef560c036a6320860db61b03457e757f8ae2f0f6"
+  },
+  "candidate": {
+    "input_role": "exact ZIP payload derived from the separately retained and cryptographically verified signed CRX3",
+    "zip_path": "/Users/local-user/development/mailshade-benchmark/holdout-results/2026-08-16-v2.1/trocker-3.4.1-public-signed-payload.zip",
+    "zip_sha256": "2da4c92180129e5e6f795dd4983d41b58094a9df21a088e90dcb2c43d1a0baaa",
+    "extension_tree_sha256_observed": "096f9ed5b96a0b93600b331d59fad986b5e25b9e164f72ecafaeba3d857a0b64",
+    "derivation_sidecar_sha256": "b85e9a0d236c8993e41cc4a6236ba82546fbe656e544c097dd4f91e426579101"
+  },
+  "setup_driver": {
+    "path": "/Users/local-user/development/mailshade-benchmark/setup-drivers/trocker-3.4.1-default-free",
+    "tree_sha256": "9e40703f27eb6e0a25b2ac73f2315877f3c29a233904c1d3dd97c8a3b5d67575",
+    "staged_tree_sha256_observed": "9e40703f27eb6e0a25b2ac73f2315877f3c29a233904c1d3dd97c8a3b5d67575",
+    "file_count": 7
+  },
+  "browser": {
+    "executable": "/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "executable_sha256": "2447c7bdea8e8ad38b52594f1ba53e18821c05445e8a07ad1cf3b0f23931d89d",
+    "version_observed": "148.0.7778.96"
+  },
+  "execution": {
+    "command": "node runner/run.mjs --expected-package-sha256 8ea8ad4795351d2678628be8272290c6073edac4fabdbea02d492014574d2eb3 --candidate-package /Users/local-user/development/mailshade-benchmark/holdout-results/2026-08-16-v2.1/trocker-3.4.1-public-signed-payload.zip --candidate-package-sha256 2da4c92180129e5e6f795dd4983d41b58094a9df21a088e90dcb2c43d1a0baaa --setup-driver /Users/local-user/development/mailshade-benchmark/setup-drivers/trocker-3.4.1-default-free --setup-driver-sha256 9e40703f27eb6e0a25b2ac73f2315877f3c29a233904c1d3dd97c8a3b5d67575 --browser-executable '/Users/local-user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing' --browser-executable-sha256 2447c7bdea8e8ad38b52594f1ba53e18821c05445e8a07ad1cf3b0f23931d89d --output /Users/local-user/development/mailshade-benchmark/holdout-results/2026-08-16-v2.1/trocker-3.4.1-current-public.observation.json",
+    "working_directory": "/Users/local-user/development/mailshade-benchmark/benchmarks/email-tracker-blockers/holdout/2026-08-16-v2.1",
+    "exit_code": 3,
+    "stdout_utf8_bytes": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "run: no observation (setup_not_ready): setup driver did not complete cleanly within its resource limits\n",
+    "stderr_utf8_bytes": 104,
+    "stderr_sha256": "c96613c9a089282cd1252be28728578d38509aaab3729a3f18a330c9704c34ed"
+  },
+  "result": {
+    "observation_path": "/Users/local-user/development/mailshade-benchmark/holdout-results/2026-08-16-v2.1/trocker-3.4.1-current-public.observation.json",
+    "observation_sha256": "e4f44be6e3d848989d246c67847b87ba27ffcb3b310a732a652a441ce69017e6",
+    "observation_size_bytes": 2202,
+    "status": "no_observation",
+    "reason_code": "setup_not_ready",
+    "row_count": 0,
+    "scores": null,
+    "evaluator_run": false,
+    "interpretation": "Fail-closed setup result. It is neither an efficacy miss nor eligible ranking evidence."
+  }
+}

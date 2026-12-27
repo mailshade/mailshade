@@ -1,0 +1,96 @@
+{
+  "$schema": "../../schema/link-pattern-evidence.schema.json",
+  "schemaVersion": "1.0.0",
+  "evidenceId": "independent-email-tracking-redirect-patterns-v1",
+  "retrievedDate": "2026-08-16",
+  "sources": [
+    {
+      "id": "mailchimp-official-click-tracking",
+      "publisher": "Mailchimp",
+      "url": "https://mailchimp.com/help/enable-and-view-click-tracking/",
+      "responseSha256": "5610248935b7f924471367afd96ea07107f5564ed6b492f9938005ebb1934fbd",
+      "byteLength": 288937,
+      "role": "Publisher documentation confirms tracked links redirect through Mailchimp servers before the intended destination."
+    },
+    {
+      "id": "gmass-independent-list-manage-example",
+      "publisher": "GMass",
+      "url": "https://www.gmass.co/blog/tracking-pixel-blockers/",
+      "responseSha256": "e856352bd4425aab5c0761c0a68a7623e1dc75c8962f57f31e6e7faa2e9c2165",
+      "byteLength": 348692,
+      "role": "Independent public page contains a concrete tenant.list-manage.com/track/click URL reported by a Mailchimp user."
+    },
+    {
+      "id": "sendgrid-official-deliverability",
+      "publisher": "Twilio SendGrid",
+      "url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "responseSha256": "d8be5ff5c246b5dd8f40db1d477b03f740cba86b2bc1f3bc42328fc3e93bfd35",
+      "byteLength": 367294,
+      "role": "Publisher documentation gives a concrete sendgrid.net/wf/click replacement URL."
+    },
+    {
+      "id": "postmark-official-link-router",
+      "publisher": "Postmark",
+      "url": "https://postmarkapp.com/blog/how-we-built-link-tracking-to-be-reliable-fast-and-secure",
+      "responseSha256": "4730d26b302d693c3d49c03fbbd921c1e2fe30cba95ecfb39d9256e23cc6a562",
+      "byteLength": 105771,
+      "role": "Publisher engineering article gives a concrete click.pstmrk.it redirect URL."
+    }
+  ],
+  "observations": [
+    {
+      "id": "mailchimp-list-manage-track-click",
+      "vendor": "Mailchimp",
+      "classification": "tracking-redirect",
+      "sourceIds": ["mailchimp-official-click-tracking", "gmass-independent-list-manage-example"],
+      "documentedExamples": [
+        {
+          "sourceId": "gmass-independent-list-manage-example",
+          "url": "https://mydomain.us20.list-manage.com/track/click"
+        }
+      ],
+      "fixtureUrl": "https://bench.list-manage.com/track/click?u=corpus&id=v1&e=fixture",
+      "pattern": {
+        "hostMatch": "suffix",
+        "host": ".list-manage.com",
+        "path": "/track/click"
+      }
+    },
+    {
+      "id": "sendgrid-wf-click",
+      "vendor": "SendGrid",
+      "classification": "tracking-redirect",
+      "sourceIds": ["sendgrid-official-deliverability"],
+      "documentedExamples": [
+        {
+          "sourceId": "sendgrid-official-deliverability",
+          "url": "http://beertemp.sendgrid.net/wf/click?upn=a2quqXSHnxzJyDEtVGmF4w3cWg6voxuzvZ4oDr9WeNk-3D_4MHh"
+        }
+      ],
+      "fixtureUrl": "https://u123.sendgrid.net/wf/click?upn=aHR0cHM6Ly9kZXN0aW5hdGlvbi5pbnZhbGlkL3NhZmU",
+      "pattern": {
+        "hostMatch": "suffix",
+        "host": ".sendgrid.net",
+        "path": "/wf/click"
+      }
+    },
+    {
+      "id": "postmark-click-router",
+      "vendor": "Postmark",
+      "classification": "tracking-redirect",
+      "sourceIds": ["postmark-official-link-router"],
+      "documentedExamples": [
+        {
+          "sourceId": "postmark-official-link-router",
+          "url": "https://click.pstmrk.it/2s/example.com/AQ/-----w/bTkM0XzMBY"
+        }
+      ],
+      "fixtureUrl": "https://click.pstmrk.it/2s/example.com/AQ/-----w/bTkM0XzMBY",
+      "pattern": {
+        "hostMatch": "exact",
+        "host": "click.pstmrk.it",
+        "pathPrefix": "/2s/"
+      }
+    }
+  ]
+}

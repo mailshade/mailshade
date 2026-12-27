@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "pages": {
+    "best-email-tracker-blocker": "637b7402f41ab3aa545353d7ed109ec9035e3b87175d238be6623f7b677078dd",
+    "email-tracker-blocker-open-source": "8792ac6ced9a786355fe88a0ec95c3c5930f3ec73d7155ea02785549d929d9c4",
+    "mailshade-vs-gblock": "d9d0f1344963a7c6472e9b79839d765da8a5e29fa69844501d2f05cf786b50f4",
+    "mailshade-vs-pixelblock": "b10a06e6ad4a1d79c6eb711de18cd965d3e6124e9a86cb6a9528f060919619aa",
+    "mailshade-vs-trocker": "864ded5ce51be668093a65c492ec176c6308d2836f508bace41432026b9cb6e8",
+    "mailshade-vs-ugly-email": "f5952cab3260fd208f620c62875868f37a4cdcb857093ab83128e653c07c77ae",
+    "ugly-email-alternative": "fc4e2aa54db0996356698c4aaeae037ddc12aff56bf4307c983c2904d3ccec43"
+  }
+}

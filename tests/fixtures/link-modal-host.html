@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mailshade — link-warning modal fixture</title>
+    <style>
+      body { font: 14px/1.4 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #0f172a; }
+      .email { border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; background: #ffffff; }
+      h1 { font-size: 18px; margin: 0 0 8px; }
+      p { margin: 0 0 12px; }
+      a { color: #2563eb; }
+      .icon { display: inline-block; vertical-align: middle; }
+    </style>
+  </head>
+  <body>
+    <h1>Newsletter — September issue</h1>
+    <div class="email">
+      <p>
+        Hi reader, here is the
+        <a
+          id="mailchimp-tracker"
+          href="https://example.us2.list-manage.com/track/click?u=abc&id=xyz&e=42"
+        >
+          September edition
+          <span class="icon">🔗</span>
+        </a>
+        of our newsletter.
+      </p>
+      <p>
+        Read more on
+        <a id="plain-link" href="https://example.com/article">our blog</a>.
+      </p>
+      <p>
+        Short link: <a id="tco-tracker" href="https://t.co/aBcDeFg">t.co/aBcDeFg</a>.
+      </p>
+    </div>
+  </body>
+</html>

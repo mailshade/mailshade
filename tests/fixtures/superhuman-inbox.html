@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>superhuman-inbox fixture</title>
+  <style>
+    body { font: 13px -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; margin: 16px; background: #0a0a0a; color: #f5f5f5; }
+    [role="grid"] { border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; }
+    [data-testid="thread-row"] { display: grid; grid-template-columns: 220px 1fr; gap: 12px; padding: 10px 12px; border-bottom: 1px solid #1f1f1f; }
+    [data-testid="thread-row__sender"] { font-weight: 600; color: #ff8a3d; }
+    [data-testid="conversation"] { padding: 16px; border: 1px solid #1f1f1f; margin-top: 16px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Mailshade fixture — Superhuman-like grid</h1>
+
+  <!-- Superhuman's inbox is a virtualised grid; the entrypoint scopes its
+       MutationObserver to this [role="grid"] container. Row containers
+       carry `data-testid="thread-row"` and the sender chip carries
+       `data-testid="thread-row__sender"` — both stable across the
+       emotion-hashed class churn. -->
+  <div role="grid" aria-label="Inbox" id="mailshade-grid">
+    <div role="row" aria-selected="true" data-testid="thread-row"
+         aria-label="Mailchimp News &lt;news1@list-manage.com&gt;, Black Friday is here">
+      <div>
+        <span data-testid="thread-row__sender" title="news1@list-manage.com">Mailchimp News</span>
+      </div>
+      <div>Black Friday is here — 50% off everything</div>
+    </div>
+
+    <div role="row" aria-selected="false" data-testid="thread-row"
+         aria-label="Constant Contact &lt;hello@cclink.net&gt;, Your monthly digest">
+      <div>
+        <span data-testid="thread-row__sender" title="hello@cclink.net">Constant Contact</span>
+      </div>
+      <div>Your monthly digest, May 2026</div>
+    </div>
+
+    <div role="row" aria-selected="false" data-testid="thread-row"
+         aria-label="HubSpot Marketing &lt;updates@hubspotemail.net&gt;, 3 ways AI">
+      <div>
+        <span data-testid="thread-row__sender" title="updates@hubspotemail.net">HubSpot Marketing</span>
+      </div>
+      <div>3 ways AI is changing your team</div>
+    </div>
+
+    <div role="row" aria-selected="false" data-testid="thread-row"
+         aria-label="Klaviyo Sender &lt;sales@klaviyomail.com&gt;, Cart reminder">
+      <div>
+        <span data-testid="thread-row__sender" title="sales@klaviyomail.com">Klaviyo Sender</span>
+      </div>
+      <div>Reminder: cart left behind 🛒</div>
+    </div>
+  </div>
+
+  <!-- Opened-conversation view -->
+  <section role="main">
+    <div data-testid="conversation">
+      <p>Hello — your weekly digest is here.</p>
+      <img src="https://list-manage.com/track/open.php?u=demo" width="1" height="1" alt="">
+    </div>
+  </section>
+</body>
+</html>

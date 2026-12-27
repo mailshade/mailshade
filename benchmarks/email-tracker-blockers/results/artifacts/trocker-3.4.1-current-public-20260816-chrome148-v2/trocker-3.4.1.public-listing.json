@@ -1,0 +1,22 @@
+{
+  "currentPublicVersion": "3.4.1",
+  "evidenceType": "public-listing",
+  "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+  "namedWebmailClients": [
+    "gmail",
+    "outlook",
+    "yahoo"
+  ],
+  "publicListingClaimsInboundBlocking": true,
+  "recordedDate": "2026-08-16",
+  "retrievedAt": "2026-08-16T21:35:00.000Z",
+  "reviewedListingFacts": {
+    "accessTier": "free public Chrome extension; no paid blocking tier is described",
+    "inboundBlockingClaim": "The listing describes blocking attempts by email trackers in received email.",
+    "namedClientClaim": "The listing names Gmail, Yahoo Mail and Outlook.com for additional webmail-specific capabilities.",
+    "versionLocation": "Chrome Web Store Details section"
+  },
+  "schemaVersion": "1.0.0",
+  "sourceUrl": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb",
+  "testedTierProvidesInboundBlocking": true
+}

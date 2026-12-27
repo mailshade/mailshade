@@ -1,0 +1,19 @@
+{
+  "$comment": "Mailshade landing-site Lighthouse budget. scripts/check-lighthouse.mjs reads this — tune thresholds here without code changes. assertions[*].minScore is the float score (0..1) the page must beat per category per preset. routes are the URLs (relative to the static server) to audit. Performance ≥ 0.9 / Accessibility ≥ 0.95 are the DoD floor; raising either is fine, lowering needs a roadmap-level sign-off.",
+  "presets": ["desktop", "mobile"],
+  "routes": ["/", "/privacy/", "/terms/", "/refund/"],
+  "assertions": [
+    {
+      "category": "performance",
+      "minScore": 0.9,
+      "$comment": "DoD: ≥ 0.9 on both desktop and mobile for / (home)."
+    },
+    {
+      "category": "accessibility",
+      "minScore": 0.95,
+      "$comment": "DoD: ≥ 0.95 on both desktop and mobile for / (home)."
+    }
+  ],
+  "strictRoutes": ["/"],
+  "$strictRoutesComment": "Only routes listed in strictRoutes fail the build on assertion miss. Other routes are still audited and their scores are reported, but a regression there does not break CI — gives us headroom while we iterate copy on /privacy /terms /refund without blocking releases."
+}

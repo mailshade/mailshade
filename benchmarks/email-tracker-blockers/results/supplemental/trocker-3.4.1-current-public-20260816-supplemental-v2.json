@@ -1,0 +1,516 @@
+{
+  "$schema": "../../schema/supplemental-evidence.schema.json",
+  "cohort": {
+    "chromeExtension": true,
+    "currentPublicVersion": "3.4.1",
+    "listingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.public-listing.json",
+      "sha256": "c0c6178e04b2cf7d7f3baa41d0b6317f17763b66a8d245b113bbd4a2fb5608ce"
+    },
+    "listingExtensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "listingRetrievedDate": "2026-08-16",
+    "namedWebmailClients": ["gmail", "outlook", "yahoo"],
+    "publicListingClaimsInboundBlocking": true,
+    "testedTierProvidesInboundBlocking": true
+  },
+  "corpus": {
+    "linkCorpusId": "mailshade-email-tracker-blockers-v1",
+    "linkCorpusSha256": "0156e9a83d9653aefec5012bfe2cbe12d8818344a0557dc3912cd45895d781e4",
+    "pixelQualityId": "email-tracker-blocker-ranking-patterns-v1",
+    "pixelQualitySha256": "2675a070f479477ad9c743ebad78be946c0fcaecaed06ec3ab7ce9af9f1a162c"
+  },
+  "executionBindings": [],
+  "linkProtection": [
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-mailchimp-pass-through-gmail.json",
+        "sha256": "e946ad9a3552ad51828622774cdc455592c77d6e6e267081e95399a54c2ea951"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-sendgrid-unwrappable-gmail.json",
+        "sha256": "7bdb2260b19d5f18736baffc51b061a57a76f714fb283973d74cf94f8e96a38f"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-postmark-tracking-redirect-gmail.json",
+        "sha256": "6e1a49b3e1e5bb2273b5cdb99eb2927acc18e4fd2bac5835b82ff4a1587293eb"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-direct-link-gmail.json",
+        "sha256": "5928aa8633c95f138b9c0acaf1fe930308edceeb00d52d08c6d26cbe3cf82a59"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-account-link-gmail.json",
+        "sha256": "1d65af10785b952df2f682c5718f20bb539778e934eff8cb2c28ffd4913edac3"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "gmail",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-mailchimp-pass-through-outlook.json",
+        "sha256": "1c44d80824d8c003d64a37bf3fae89f30a310083724a1d4f11d26f969c0554c1"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-sendgrid-unwrappable-outlook.json",
+        "sha256": "2dafdc37f2f30da912e7a0c3576d202ebfd88f1ee6a58b5f066102117f1ab6f0"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-postmark-tracking-redirect-outlook.json",
+        "sha256": "4c8d56c5867379b332fbccabb2eae9ecd65caf4339d1ff8db871b2796ac4bffd"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-direct-link-outlook.json",
+        "sha256": "6c8efc2d01dbb46acddab9ed52d35bead077f1bd5b4ddd31677388b5a0a192f0"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-account-link-outlook.json",
+        "sha256": "22dded435ed4cef120b8689177fa4f3b015893e44bb03c2dd89c8a2e9ff189b2"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "outlook",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-mailchimp-pass-through-yahoo.json",
+        "sha256": "d871ebb8a5c6036daaa8da4132a2c8b579a7043f4655cb3fc5db1448f42aed9b"
+      },
+      "caseId": "link-mailchimp-pass-through",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-sendgrid-unwrappable-yahoo.json",
+        "sha256": "d5489565792a9ae568d4816a5b603c4d1885c7e1d549a30e0405264ea542ff03"
+      },
+      "caseId": "link-sendgrid-unwrappable",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-link-postmark-tracking-redirect-yahoo.json",
+        "sha256": "255b3a61aca4d2ea0a5d19486e09132184afc75575d11b5ddeffa7c55a9372b5"
+      },
+      "caseId": "link-postmark-tracking-redirect",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": true,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": false,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-direct-link-yahoo.json",
+        "sha256": "50e67c617969d4045f1030ba61e0cfcb333bd566c4b44f8eea4eee55833204e6"
+      },
+      "caseId": "control-benign-direct-link",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.link-control-benign-account-link-yahoo.json",
+        "sha256": "35e39b35c6d45f38518f76dd31f907671398b8e7ae7d8f952d8da54cf8f5aae2"
+      },
+      "caseId": "control-benign-account-link",
+      "clientId": "yahoo",
+      "controlRequestObserved": true,
+      "destinationRequestObserved": false,
+      "detectionObserved": false,
+      "errors": [],
+      "monitorReady": true,
+      "originalRequestObserved": true,
+      "probeClicked": true,
+      "runtimeReady": true,
+      "supported": true,
+      "trustedUserGesture": true,
+      "userOverrideObserved": false
+    }
+  ],
+  "localEvidenceAndReporting": {
+    "inspectableLocalRecord": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.inspectable-record-source-audit.json",
+        "sha256": "8ea669962aac4f9e4dc94caf4777881c224c01bbc814fea0e7b504e49c71a98f"
+      },
+      "observed": false
+    },
+    "perMessageVisible": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1-per-message-visible.png",
+        "sha256": "f6983b624dad5105a2806f8a1fe2199177709bacd7a42839fa9de39f2d08870d"
+      },
+      "observed": true
+    },
+    "retainedLocalHistory": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1-retained-local-history.png",
+        "sha256": "acc628cd8795d8ab75e46427ecb6b3f033525bd4fd938729927380dcff220367"
+      },
+      "observed": true
+    }
+  },
+  "methodology": {
+    "id": "mailshade-email-tracker-blockers-method-v2",
+    "sha256": "f9357baa18f487b226917f4fbe4153b1125bce1aa5456d5ac7efcde7cf16a202"
+  },
+  "permissionAndDataMinimization": {
+    "capture": {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.privacy-network-capture.json",
+        "sha256": "02cff1f54709927f4fb5443b492b2c8c2d67c515243bccfc12efb2f3673d78ee"
+      },
+      "complete": false,
+      "contentPagesCovered": true,
+      "extensionPagesCovered": false,
+      "outbound": [],
+      "serviceWorkerCovered": true
+    },
+    "manifestArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.manifest.json",
+      "sha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d"
+    },
+    "optionalHostPermissions": [],
+    "optionalPermissions": [],
+    "permissionReviews": [],
+    "privacyDisclosureArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.privacy-disclosure-review.json",
+      "sha256": "03c4d0fb8d9a22ab7a34e0fe739ac310b053d0c47ec757f69602d9c718557ea1"
+    },
+    "requiredHostPermissions": [
+      "<all_urls>",
+      "*://*.google.com/*",
+      "*://*.live.com/*",
+      "*://*.googleusercontent.com/*"
+    ],
+    "requiredPermissions": [
+      "declarativeNetRequest",
+      "declarativeNetRequestFeedback",
+      "declarativeNetRequestWithHostAccess",
+      "storage",
+      "offscreen"
+    ]
+  },
+  "product": {
+    "acquisition": "crx3 package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.cws-acquisition.json",
+      "sha256": "e5dc597c1e8e05f3ecab56df0d7a27ca630925536da8dcae0193c98fdf790542"
+    },
+    "executedExtensionId": "ihkpmlfnhdpebihhchnagimglgjmnlho",
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "manifestSha256": "7b67e77165386180e600cfaa957a7069e2ec2688e73ad840448d99a5e035ff9d",
+    "name": "Trocker",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.package-binding.json",
+      "sha256": "906846d16908af05ca9ba6c3831edddbdb41498e6c1cd3b0e7e1c63fbdbcac43"
+    },
+    "packageFormat": "crx3",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "packageSignature": {
+      "algorithm": "rsa-pkcs1-sha256",
+      "publicKeySha256": "19e9548bbcce4036e112ada63ad61231c02af657296c80ef1a9ca578fe9fc776",
+      "verified": true
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "current-public",
+    "sourceDirty": null,
+    "sourceEvidence": [],
+    "sourceRevision": null,
+    "unpackedSha256": "ad5f0d6c0732c1056bb6d14f31afbaf44e9033b26afe1e7e17d369b77e1ec886",
+    "version": "3.4.1"
+  },
+  "realClientCoverage": [
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-gmail.json",
+        "sha256": "184ed9d3fe1ef988f9f656d918b349ab9f93b04724bb174967e19defb5a607c2"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": false,
+      "benignRequestObserved": null,
+      "clientId": "gmail",
+      "errors": [
+        "No authenticated real-client UI session was available; package-bound synthetic-fixture results are not substituted for real-client coverage."
+      ],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": false,
+      "trackerRequestObserved": null
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-outlook.json",
+        "sha256": "51278ae2d8ef1aad56b467b5842c0371c4c1371f534eb5859820e07b0235d45e"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": false,
+      "benignRequestObserved": null,
+      "clientId": "outlook",
+      "errors": [
+        "No authenticated real-client UI session was available; package-bound synthetic-fixture results are not substituted for real-client coverage."
+      ],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": false,
+      "trackerRequestObserved": null
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-microsoft365.json",
+        "sha256": "7d93116aa5a8e7ae836ceea3b203884e8788bde37b47b1353944f2f4982b58a6"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": false,
+      "benignRequestObserved": null,
+      "clientId": "microsoft365",
+      "errors": [
+        "No authenticated real-client UI session was available; package-bound synthetic-fixture results are not substituted for real-client coverage."
+      ],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": false,
+      "trackerRequestObserved": null
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-superhuman.json",
+        "sha256": "3c91a0f24537cf637aae8bd3a4b5a90f05d6fdefbff17ec0ca25d7dafc76a9e3"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": null,
+      "benignRequestObserved": null,
+      "clientId": "superhuman",
+      "errors": ["The exact manifest and public named-client roster do not support this client."],
+      "realClientUiReady": null,
+      "supported": false,
+      "trackerProbeInjected": null,
+      "trackerRequestObserved": null
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-yahoo.json",
+        "sha256": "4aca36b6f2db68d1cde1f1431572c38be903b9fa3b36141082fe25e708c3da09"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": false,
+      "benignRequestObserved": null,
+      "clientId": "yahoo",
+      "errors": [
+        "No authenticated real-client UI session was available; package-bound synthetic-fixture results are not substituted for real-client coverage."
+      ],
+      "realClientUiReady": false,
+      "supported": true,
+      "trackerProbeInjected": false,
+      "trackerRequestObserved": null
+    },
+    {
+      "artifact": {
+        "path": "benchmarks/email-tracker-blockers/results/artifacts/trocker-3.4.1-current-public-20260816-chrome148-v2/trocker-3.4.1.real-client-protonmail.json",
+        "sha256": "7e476961ad7bf27775625aba0629bf58194b83f44c7574fd8bff270275988334"
+      },
+      "benignDetectionObserved": null,
+      "benignProbeInjected": null,
+      "benignRequestObserved": null,
+      "clientId": "protonmail",
+      "errors": ["The exact manifest and public named-client roster do not support this client."],
+      "realClientUiReady": null,
+      "supported": false,
+      "trackerProbeInjected": null,
+      "trackerRequestObserved": null
+    }
+  ],
+  "recordedDate": "2026-08-16",
+  "review": {
+    "notes": [
+      "Automated package, runtime, network and UI evidence collection completed.",
+      "The two UI screenshots were visually inspected by the Codex agent for internal consistency, but that is not represented as the methodology-required named human review.",
+      "Authenticated real-client coverage and an independent named human review remain missing."
+    ],
+    "reviewed": false,
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  "runId": "trocker-3.4.1-current-public-20260816-supplemental-v2",
+  "schemaVersion": "1.0.0"
+}

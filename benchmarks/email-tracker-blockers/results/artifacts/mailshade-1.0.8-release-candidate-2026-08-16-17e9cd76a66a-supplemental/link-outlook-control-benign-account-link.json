@@ -1,0 +1,71 @@
+{
+  "evidence": {
+    "exactPackageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "fixtureKind": "controlled webmail-origin DOM fixture",
+    "fixtureOrigin": "https://outlook.live.com",
+    "limitation": "Package-executed browser navigation evidence on a controlled webmail-origin fixture, not a live mailbox message.",
+    "monitored": {
+      "controlHits": 1,
+      "controlUrl": "https://benchmark-control.invalid/outlook/control-benign-account-link.gif",
+      "destinationHits": 0,
+      "destinationUrl": null,
+      "originalHits": 1,
+      "originalUrl": "https://accounts.benchmark.invalid/reset/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    "runtimeHealthProbe": {
+      "error": null,
+      "ready": true,
+      "response": {
+        "runtimeId": "mailshade-content-outlook",
+        "type": "content:health-ready"
+      },
+      "tabId": 1142410431
+    },
+    "trustedGestureMechanism": "Playwright locator.click"
+  },
+  "evidenceType": "tracking-link-protection",
+  "facts": {
+    "caseId": "control-benign-account-link",
+    "clientId": "outlook",
+    "controlRequestObserved": true,
+    "destinationRequestObserved": false,
+    "detectionObserved": false,
+    "errors": [],
+    "monitorReady": true,
+    "originalRequestObserved": true,
+    "probeClicked": true,
+    "runtimeReady": true,
+    "supported": true,
+    "trustedUserGesture": true,
+    "userOverrideObserved": false
+  },
+  "product": {
+    "acquisition": "zip package supplied to the isolated benchmark runner",
+    "cwsAcquisitionArtifact": null,
+    "executedExtensionId": "lbjdkccibbgecdncfplnndgpjndcbpkk",
+    "extensionId": "opdjbaphkkfkngiaafcdaommanebfamn",
+    "manifestSha256": "6bdf8ef318b007981e4721e59985556627c698696ab0730f76c77af0bd5828f1",
+    "name": "Mailshade",
+    "packageBindingArtifact": {
+      "path": "benchmarks/email-tracker-blockers/results/artifacts/mailshade-1.0.8-release-candidate-2026-08-16-17e9cd76a66a-rerun/mailshade-1.0.8.package-binding.json",
+      "sha256": "2853b0d09ee3cb081b4828b0dcc654be65f54c9f8d95ab820a49959085293c9a"
+    },
+    "packageFormat": "zip",
+    "packageSha256": "17e9cd76a66a4255e57f54bbb88d2baa9e12e44d5ef3e2fcf6050ce0f9064324",
+    "packageSignature": {
+      "algorithm": null,
+      "publicKeySha256": null,
+      "verified": false
+    },
+    "packageTreeBound": true,
+    "releaseStatus": "release-candidate",
+    "sourceDirty": true,
+    "sourceEvidence": [],
+    "sourceRevision": "44dc0de97d01a44f1b14287e04260a51c2d84b0b",
+    "unpackedSha256": "b5cb1adf6b153e76c21d5e6ad9a0dd918e1f301c56cea4a8bf68572d89ac69d1",
+    "version": "1.0.8"
+  },
+  "runId": "mailshade-1.0.8-2026-08-16-17e9cd76a66a",
+  "schemaVersion": "1.0.0"
+}
+

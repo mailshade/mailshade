@@ -1,0 +1,28 @@
+{
+  "baseUrl": "https://mailshade.org",
+  "exportDir": "out",
+  "kinds": ["compare", "guide", "platform"],
+  "assetDirs": ["_next", "og"],
+  "siteDir": "../site",
+  "sitemap": {
+    "file": "sitemap.xml",
+    "extraPaths": ["/privacy/", "/terms/", "/refund/", "/changelog/", "/source/"]
+  },
+  "robots": {
+    "disallow": ["/upgrade-success/"],
+    "sitemapUrl": "https://mailshade.org/sitemap.xml"
+  },
+  "footer": {
+    "file": "../site/index.html",
+    "anchor": "</footer>",
+    "navLabel": "Resources",
+    "links": [
+      { "href": "/compare/", "text": "Compare" },
+      { "href": "/guide/", "text": "Guides" },
+      { "href": "/platform/", "text": "Email clients" }
+    ]
+  },
+  "deploy": {
+    "cmd": "bash ../scripts/deploy-static.sh"
+  }
+}

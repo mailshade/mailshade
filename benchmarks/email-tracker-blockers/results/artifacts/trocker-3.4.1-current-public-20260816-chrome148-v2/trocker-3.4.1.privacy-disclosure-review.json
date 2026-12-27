@@ -1,0 +1,26 @@
+{
+  "evidenceType": "privacy-disclosure-review",
+  "limitations": [
+    "A disclosure is not substituted for runtime capture.",
+    "The bounded runtime capture is recorded separately and does not prove behavior outside the exercised surfaces."
+  ],
+  "product": {
+    "extensionId": "bjojfeillmmoeadgobbcknkgdkngbcdb",
+    "packageSha256": "a155d1e7713b0f4e1e208425287e38167a500fec4afc209326e337ff168383e1",
+    "version": "3.4.1"
+  },
+  "recordedDate": "2026-08-16",
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "authority": "Chrome Web Store public listing",
+      "finding": "The developer disclosure says the extension does not collect or use user data and the overview says processing is local.",
+      "url": "https://chromewebstore.google.com/detail/trocker/bjojfeillmmoeadgobbcknkgdkngbcdb"
+    },
+    {
+      "authority": "Developer website linked from the listing and manifest",
+      "finding": "Developer-controlled privacy information is publicly linked from the store listing.",
+      "url": "https://trockerapp.github.io/"
+    }
+  ]
+}

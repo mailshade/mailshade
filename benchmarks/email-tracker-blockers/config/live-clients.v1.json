@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "planId": "authenticated-synthetic-message-causal-pair-v3",
+  "minimumDistinctFamilies": 3,
+  "settleMs": 1500,
+  "causalControl": {
+    "profileKinds": ["control", "treatment"],
+    "serviceWorkers": "block",
+    "bypassCsp": true,
+    "requireBothRequestsObserved": true
+  },
+  "clients": [
+    {
+      "clientId": "gmail",
+      "familyId": "google",
+      "origin": "https://mail.google.com",
+      "entryUrl": "https://mail.google.com/mail/u/0/#inbox",
+      "messageRootSelectors": [".ii.gt", ".a3s.aiL", "[role='main'] .a3s"],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    },
+    {
+      "clientId": "outlook",
+      "familyId": "microsoft",
+      "origin": "https://outlook.live.com",
+      "entryUrl": "https://outlook.live.com/mail/0/",
+      "messageRootSelectors": [
+        "div[id^='UniqueMessageBody']",
+        "[aria-label='Message body']",
+        "[role='document']"
+      ],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    },
+    {
+      "clientId": "microsoft365",
+      "familyId": "microsoft",
+      "origin": "https://outlook.office.com",
+      "entryUrl": "https://outlook.office.com/mail/",
+      "messageRootSelectors": [
+        "div[id^='UniqueMessageBody']",
+        "[aria-label='Message body']",
+        "[role='document']"
+      ],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    },
+    {
+      "clientId": "yahoo",
+      "familyId": "yahoo",
+      "origin": "https://mail.yahoo.com",
+      "entryUrl": "https://mail.yahoo.com/d/folders/1",
+      "messageRootSelectors": [
+        "[data-test-id='message-view-body-content']",
+        "[data-test-id='message-view-body']"
+      ],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    },
+    {
+      "clientId": "protonmail",
+      "familyId": "proton",
+      "origin": "https://mail.proton.me",
+      "entryUrl": "https://mail.proton.me/u/0/inbox",
+      "messageRootSelectors": [
+        "[data-testid='message-view']",
+        "[data-testid='message-view-body']",
+        "[data-shortcut-target='message-container']"
+      ],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    },
+    {
+      "clientId": "superhuman",
+      "familyId": "superhuman",
+      "origin": "https://mail.superhuman.com",
+      "entryUrl": "https://mail.superhuman.com/",
+      "messageRootSelectors": ["[data-testid='conversation']", "[role='article']"],
+      "blockerSelectors": {
+        "authentication": ["input[type='password']", "input[autocomplete='current-password']"],
+        "captcha": ["iframe[src*='recaptcha']", "iframe[src*='hcaptcha']", "[data-sitekey]"],
+        "phoneVerification": ["input[type='tel']", "input[autocomplete='tel']"],
+        "payment": ["input[autocomplete='cc-number']", "iframe[src*='stripe.com']"]
+      }
+    }
+  ]
+}

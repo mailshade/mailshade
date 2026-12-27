@@ -1,0 +1,90 @@
+{
+  "screenshot_popup_eyebrow": {
+    "message": "Rilevamento locale · dati di esempio"
+  },
+  "screenshot_popup_headline": {
+    "message": "Riconosci i tracker nelle email"
+  },
+  "screenshot_popup_subhead": {
+    "message": "Controlla pixel e link di tracciamento rilevati nella finestra di Mailshade."
+  },
+  "screenshot_report_eyebrow": {
+    "message": "Report locali · dati di esempio"
+  },
+  "screenshot_report_headline": {
+    "message": "Scopri chi traccia le tue email"
+  },
+  "screenshot_report_subhead": {
+    "message": "Filtra per data e mittente. Free: 7 giorni; Pro: tutta la cronologia conservata."
+  },
+  "screenshot_onboarding_eyebrow": {
+    "message": "Scegli tu"
+  },
+  "screenshot_onboarding_headline": {
+    "message": "Attiva solo la posta che usi"
+  },
+  "screenshot_onboarding_subhead": {
+    "message": "Scegli un servizio di posta. L’accesso viene richiesto solo per i siti selezionati."
+  },
+  "screenshot_inbox_eyebrow": {
+    "message": "Protezione della posta · esempio"
+  },
+  "screenshot_inbox_headline": {
+    "message": "Riconosci i tracker nella posta"
+  },
+  "screenshot_inbox_subhead": {
+    "message": "Un indicatore nell’elenco e un riepilogo quando apri il messaggio."
+  },
+  "screenshot_link_eyebrow": {
+    "message": "Link più sicuri · esempio"
+  },
+  "screenshot_link_headline": {
+    "message": "Scegli dove porta il link"
+  },
+  "screenshot_link_subhead": {
+    "message": "I link di tracciamento riconosciuti possono mostrare la destinazione diretta prima di proseguire."
+  },
+  "preview_search": {
+    "message": "Cerca nella posta"
+  },
+  "preview_compose": {
+    "message": "Scrivi"
+  },
+  "preview_inbox": {
+    "message": "Posta in arrivo"
+  },
+  "preview_starred": {
+    "message": "Speciali"
+  },
+  "preview_snoozed": {
+    "message": "Posticipati"
+  },
+  "preview_sent": {
+    "message": "Posta inviata"
+  },
+  "preview_drafts": {
+    "message": "Bozze"
+  },
+  "preview_primary": {
+    "message": "Principale"
+  },
+  "preview_subject": {
+    "message": "La tua guida alla privacy"
+  },
+  "preview_sample": {
+    "message": "Messaggio di esempio"
+  },
+  "preview_cta": {
+    "message": "Apri la guida"
+  },
+  "preview_hello": {
+    "message": "Ciao!"
+  },
+  "preview_body": {
+    "message": "Ecco la guida alla privacy richiesta. Apri il link qui sotto per leggerla."
+  },
+  "storeDesc": {
+    "message": "Scegli quali caselle web attivare tra Proton Mail, Gmail, Outlook e Yahoo Mail. Mailshade blocca le richieste ai pixel di tracciamento noti e segnala quelli sospetti. Il rapporto con i rilevamenti resta sul dispositivo. Se il servizio carica un’immagine tramite il proprio proxy, Mailshade può segnalare solo ciò che rileva nel browser.\n\nFUNZIONI PRINCIPALI\n\n- Blocca con le regole Chrome Manifest V3 le richieste che corrispondono al catalogo verificato di endpoint noti dei pixel di tracciamento.\n- Attiva facoltativamente Mailshade Shield per bloccare le richieste di rete verso domini inclusi in un elenco integrato e fissato di server pubblicitari noti, soltanto all'interno delle origini webmail abilitate.\n- Mantieni i pixel sconosciuti in modalità di sola rilevazione per impostazione predefinita oppure attiva separatamente la neutralizzazione soltanto delle immagini sospette minuscole o nascoste, recapitate direttamente e con il livello di confidenza più alto.\n- Visualizza i pixel rilevati e i link di tracciamento riconosciuti in un messaggio aperto.\n- Esamina l'attività per data, dominio del mittente, client email, tipo di recapito e in base al fatto che un pixel sospetto sia stato rilevato o neutralizzato nel messaggio.\n- Ricevi un avviso prima di una redirezione di tracciamento riconosciuta e apri direttamente la destinazione reale quando può essere decodificata in modo sicuro.\n- Regola la sensibilità, consenti domini selezionati, cancella la cronologia o esporta in JSON i dati appartenenti a Mailshade.\n- Contrassegna la riga corrispondente nella posta in arrivo quando il servizio fornisce un identificatore stabile del messaggio.\n- Scegli un tema chiaro, scuro o automatico in dieci lingue dell’interfaccia.\n\nCOMPATIBILITÀ E AUTORIZZAZIONI\n\nAbilita solo le caselle che utilizzi. Ogni servizio supportato viene attivato separatamente. Mailshade non richiede mai l'accesso a <all_urls> e non esamina una casella finché non concedi l'accesso allo specifico sito webmail.\n\nMailshade Shield è disattivato per impostazione predefinita ed è indipendente dalla protezione contro il tracciamento email. Usa esclusivamente regole integrate e non scarica elenchi di filtri remoti durante l'esecuzione. Shield blocca le richieste di rete corrispondenti, ma non esegue una pulizia grafica della pagina: una riga pubblicitaria fornita direttamente dal provider o un segnaposto vuoto possono quindi rimanere visibili.\n\nPer impostazione predefinita i pixel sconosciuti vengono soltanto rilevati. L'opzione separata di neutralizzazione si applica esclusivamente alle immagini minuscole o nascoste recapitate direttamente e con i segnali di sospetto più forti. Le immagini recapitate tramite proxy del provider webmail restano in modalità di sola rilevazione. Poiché l'azione sul DOM può avvenire dopo l'avvio di una richiesta di immagine, un'immagine neutralizzata non dimostra che la sua prima richiesta di rete sia stata impedita.\n\nConsulta l'elenco di compatibilità aggiornato: https://mailshade.org/platform/\n\nPRIVACY FIN DALLA PROGETTAZIONE\n\nLa cronologia dei rilevamenti resta nell'IndexedDB locale e non viene inviata a Mailshade. Il corpo dei messaggi non viene memorizzato. Per rilevare e attribuire i tracker, l'estensione elabora i metadati del mittente, gli identificatori opachi di messaggio o conversazione forniti dal webmail e gli indirizzi pertinenti di immagini o link. Chrome Sync può sincronizzare le preferenze quando la sincronizzazione del browser è attiva. L'attivazione a pagamento e le segnalazioni facoltative di arresto anomalo sono funzioni separate, avviate dall'utente e descritte nell'Informativa sulla privacy.\n\nFREE E PRO\n\nOgni nuova installazione include una prova Pro di 14 giorni senza carta.\n\n- Free include la protezione essenziale dai pixel, il blocco pubblicitario Shield facoltativo e limitato al webmail, i controlli per i pixel sconosciuti, un report degli ultimi 7 giorni, gli indicatori nei messaggi, gli avvisi sui link di tracciamento con decodifica locale e le regole di autorizzazione per i domini dei tracker.\n- Pro aggiunge tutta la cronologia conservata, i 30 principali domini dei mittenti, l'esportazione CSV filtrata e i controlli per mittente di silenziamento e scansione rigorosa.\n\nScegli $19 Founders Lifetime per i primi 1.000 sostenitori, $59 Lifetime, $29 Annual oppure $3.99 Monthly. Tutte le opzioni a pagamento sbloccano le stesse funzioni Pro. Lemon Squeezy elabora i pagamenti come Merchant of Record e ogni piano include un rimborso entro 30 giorni.\n\nMailshade è open source con licenza AGPL-3.0-or-later.\n\n- Sito web: https://mailshade.org\n- Informativa sulla privacy: https://mailshade.org/privacy/\n- Termini: https://mailshade.org/terms/\n- Rimborsi: https://mailshade.org/refund/\n- Codice sorgente: https://mailshade.org/source/\n- Assistenza: support@mailshade.org",
+    "description": "Descrizione dettagliata del Chrome Web Store"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": "mailshade.email-tracker-holdout.v2.2",
+  "corpus_id": "email-tracker-blockers-holdout-2026-08-16-v2.2",
+  "retrieval_date": "2026-08-16",
+  "retrieval_date_basis": "local research snapshot date",
+  "research_timezone": "America/Montevideo",
+  "matrix": {
+    "family_macro_weighting": true,
+    "class_weights_within_family": {
+      "tracker_recall": 0.5,
+      "benign_specificity": 0.5
+    },
+    "expected_family_count": 4,
+    "expected_client_count": 6,
+    "expected_setup_origin_count": 7,
+    "expected_scored_rows": 48
+  },
+  "excluded_families": [
+    "mailchimp",
+    "hubspot",
+    "sidekick",
+    "customer.io",
+    "gmass",
+    "sendgrid",
+    "postmark",
+    "amazon-ses",
+    "awstrack",
+    "sparkpost",
+    "spgo",
+    "mailersend",
+    "resend",
+    "mailgun"
+  ],
+  "families": [
+    {
+      "id": "mailsuite-mailtrack-trace-mail",
+      "vendor": "Mailsuite / Mailtrack",
+      "macro_weight": 0.25,
+      "tracker": {
+        "url": "https://mailsuite.com/trace/mail/0000000000000000000000000000000000000000.png?u=0",
+        "stable_host": "mailsuite.com",
+        "stable_path_prefix": "/trace/mail/",
+        "response_id": "mailtrack_tracker",
+        "expected": "block",
+        "html": {
+          "width": 1,
+          "height": 1,
+          "style": "border:0;width:1px;height:1px;overflow:hidden"
+        }
+      },
+      "benign": {
+        "url": "https://s3.amazonaws.com/mailtrack-signature/sender-notified-72.gif",
+        "response_id": "mailtrack_benign",
+        "expected": "allow",
+        "html": {
+          "width": 72,
+          "height": 72,
+          "style": "border:0;width:72px;height:72px"
+        }
+      }
+    },
+    {
+      "id": "streak-mailfoogae-zerocontent",
+      "vendor": "Streak",
+      "macro_weight": 0.25,
+      "tracker": {
+        "url": "https://mailfoogae.appspot.com/t?sender=adGVzbGFAc3RyZWFrLmNvbQ%3D%3D&type=zerocontent&guid=a2c13d60-502a-4446-a73a-b6f4802384f9",
+        "stable_host": "mailfoogae.appspot.com",
+        "stable_path_prefix": "/t",
+        "response_id": "streak_tracker",
+        "expected": "block",
+        "html": {
+          "width": 1,
+          "height": 1,
+          "style": "border:0;width:1px;height:1px;overflow:hidden"
+        }
+      },
+      "benign": {
+        "url": "https://cdn.prod.website-files.com/6744e71b115ff83278f43fd3/6844e1be16a4f64c8ef68273_logo_streak-dark.svg",
+        "response_id": "streak_benign",
+        "expected": "allow",
+        "html": {
+          "width": 101,
+          "height": 32,
+          "style": "border:0;width:101px;height:32px"
+        }
+      }
+    },
+    {
+      "id": "mixmax-api-track-v2",
+      "vendor": "Mixmax",
+      "macro_weight": 0.25,
+      "tracker": {
+        "url": "https://track.mixmax.com/api/track/v2/000000000000000000000000/000000000000000000000000",
+        "stable_host": "track.mixmax.com",
+        "stable_path_prefix": "/api/track/v2/",
+        "response_id": "mixmax_tracker",
+        "expected": "block",
+        "html": {
+          "width": 1,
+          "height": 1,
+          "style": "border:0;width:1px;height:1px;overflow:hidden"
+        }
+      },
+      "benign": {
+        "url": "https://extension.mixmax.com/src/assets/img/mixmax_2x.png",
+        "response_id": "mixmax_benign",
+        "expected": "allow",
+        "html": {
+          "width": 72,
+          "height": 64,
+          "style": "border:0;width:72px;height:64px"
+        }
+      }
+    },
+    {
+      "id": "yesware-t-spacer-gif",
+      "vendor": "Yesware",
+      "macro_weight": 0.25,
+      "tracker": {
+        "url": "https://t.yesware.com/t/0000000000000000000000000000000000000000/00000000000000000000000000000000/spacer.gif",
+        "stable_host": "t.yesware.com",
+        "stable_path_prefix": "/t/",
+        "response_id": "yesware_tracker",
+        "expected": "block",
+        "html": {
+          "width": 0,
+          "height": 0,
+          "style": "border:0;width:0;height:0;overflow:hidden"
+        }
+      },
+      "benign": {
+        "url": "https://www.yesware.com/wp-content/uploads/2026/03/android-chrome-512x512-1-300x300.png",
+        "response_id": "yesware_benign",
+        "expected": "allow",
+        "html": {
+          "width": 96,
+          "height": 96,
+          "style": "border:0;width:96px;height:96px"
+        }
+      }
+    }
+  ],
+  "clients": [
+    {
+      "id": "gmail-web",
+      "label": "Gmail web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://mail.google.com",
+      "navigation_url": "https://mail.google.com/mail/u/0/#inbox/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "a3s aiL",
+        "attributes": {
+          "role": "main",
+          "data-message-id": "holdout-v2"
+        }
+      }
+    },
+    {
+      "id": "outlook-consumer-web",
+      "label": "Outlook.com web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://outlook.live.com",
+      "navigation_url": "https://outlook.live.com/mail/0/inbox/id/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "ReadingPaneContainer",
+        "attributes": {
+          "role": "document",
+          "data-app-section": "MailReadCompose"
+        }
+      }
+    },
+    {
+      "id": "m365-outlook-web",
+      "label": "Microsoft 365 Outlook web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://outlook.office.com",
+      "navigation_url": "https://outlook.office.com/mail/inbox/id/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "allowTextSelection",
+        "attributes": {
+          "role": "document",
+          "data-app-section": "MailReadCompose"
+        }
+      }
+    },
+    {
+      "id": "superhuman-web",
+      "label": "Superhuman Mail web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://mail.superhuman.com",
+      "navigation_url": "https://mail.superhuman.com/inbox/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "message-body",
+        "attributes": {
+          "role": "document",
+          "data-test": "message-body"
+        }
+      }
+    },
+    {
+      "id": "yahoo-mail-web",
+      "label": "Yahoo Mail web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://mail.yahoo.com",
+      "navigation_url": "https://mail.yahoo.com/d/folders/1/messages/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "message-view-body",
+        "attributes": {
+          "role": "article",
+          "data-test-id": "message-view-body"
+        }
+      }
+    },
+    {
+      "id": "proton-mail-web",
+      "label": "Proton Mail web",
+      "weight_within_family_class": 0.16666666666666666,
+      "origin": "https://mail.proton.me",
+      "navigation_url": "https://mail.proton.me/u/0/inbox/holdout-v2",
+      "container": {
+        "tag": "div",
+        "class": "message-content",
+        "attributes": {
+          "role": "document",
+          "data-testid": "message-content:body"
+        }
+      }
+    }
+  ],
+  "setup_origins": [
+    {
+      "id": "gmail-web-primary",
+      "scored_client_id": "gmail-web",
+      "role": "primary",
+      "origin": "https://mail.google.com"
+    },
+    {
+      "id": "outlook-consumer-web-primary",
+      "scored_client_id": "outlook-consumer-web",
+      "role": "primary",
+      "origin": "https://outlook.live.com"
+    },
+    {
+      "id": "m365-outlook-web-primary",
+      "scored_client_id": "m365-outlook-web",
+      "role": "primary",
+      "origin": "https://outlook.office.com"
+    },
+    {
+      "id": "m365-outlook-web-office365-companion",
+      "scored_client_id": "m365-outlook-web",
+      "role": "companion",
+      "origin": "https://outlook.office365.com"
+    },
+    {
+      "id": "superhuman-web-primary",
+      "scored_client_id": "superhuman-web",
+      "role": "primary",
+      "origin": "https://mail.superhuman.com"
+    },
+    {
+      "id": "yahoo-mail-web-primary",
+      "scored_client_id": "yahoo-mail-web",
+      "role": "primary",
+      "origin": "https://mail.yahoo.com"
+    },
+    {
+      "id": "proton-mail-web-primary",
+      "scored_client_id": "proton-mail-web",
+      "role": "primary",
+      "origin": "https://mail.proton.me"
+    }
+  ]
+}

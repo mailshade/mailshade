@@ -1,0 +1,36 @@
+{
+  "name": "@mailshade/webhook",
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "private": true,
+  "description": "Polar webhook receiver — signature verification, founder-quota counter (1000-tier auto-deactivation), license revocation",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "format": "prettier --write .",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.2",
+    "@lemonsqueezy/lemonsqueezy.js": "4.0.0",
+    "hono": "^4.6.5",
+    "proper-lockfile": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "@types/proper-lockfile": "^4.1.4",
+    "@vitest/coverage-v8": "^2.1.2",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.2"
+  }
+}

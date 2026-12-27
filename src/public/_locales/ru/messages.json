@@ -1,0 +1,1047 @@
+{
+  "onboarding_first_action_inactive_title": {
+    "message": "Пока не включена ни одна почта"
+  },
+  "onboarding_first_action_inactive_body": {
+    "message": "Без доступа к выбранной почте Mailshade не может проверять письма. Выберите почтовые клиенты сейчас или включите их позже в настройках."
+  },
+  "onboarding_first_step_inbox": {
+    "message": "Откройте почту и обновите вкладки почты, которые уже были открыты."
+  },
+  "onboarding_first_step_popup": {
+    "message": "Откройте письмо, затем нажмите значок Mailshade на панели браузера и проверьте статус. Отсутствие обнаруженных трекеров не гарантирует, что слежки нет."
+  },
+  "onboarding_first_step_report": {
+    "message": "Посмотрите обнаруженные события в локальном отчёте. Пока Mailshade не обнаружит слежение, отчёт будет пустым."
+  },
+  "popup_shield_title": { "message": "Mailshade Shield" },
+  "popup_shield_manage": { "message": "Настроить блокировку рекламы" },
+  "popup_shield_checking": { "message": "Проверяем статус блокировки рекламы…" },
+  "popup_shield_off": { "message": "Блокировка рекламы выключена. Защита от трекеров работает отдельно." },
+  "popup_shield_enabled": { "message": "Правила блокировки рекламы включены для этого почтового клиента." },
+  "popup_shield_inactive": { "message": "Блокировка рекламы не активна для этого почтового клиента." },
+  "popup_shield_other_tab": { "message": "Откройте включённый почтовый клиент, чтобы проверить блокировку рекламы." },
+  "popup_shield_unavailable": { "message": "Не удалось проверить статус блокировки рекламы." },
+  "appName": {
+    "message": "Mailshade",
+    "description": "Extension name."
+  },
+  "extName": {
+    "message": "Mailshade — блокировщик email-трекеров",
+    "description": "Название расширения в Интернет-магазине Chrome."
+  },
+  "extDescription": {
+    "message": "Блокируйте известные пиксели слежения. Узнавайте о ссылках с трекингом и смотрите отчёт на устройстве.",
+    "description": "Краткое описание для Интернет-магазина Chrome."
+  },
+  "commandOpenPopup": {
+    "message": "Открыть окно Mailshade"
+  },
+  "commandOpenReport": {
+    "message": "Открыть полный отчёт"
+  },
+  "loading": {
+    "message": "Загрузка…"
+  },
+  "settings_label": {
+    "message": "Настройки"
+  },
+  "review_prompt_title": {
+    "message": "Поделитесь впечатлением"
+  },
+  "review_prompt_body": {
+    "message": "Как вам Mailshade? Поделитесь честным отзывом, чтобы помочь другим сделать выбор."
+  },
+  "review_prompt_leave": {
+    "message": "Оставить отзыв"
+  },
+  "review_prompt_later": {
+    "message": "Не сейчас"
+  },
+  "review_prompt_never": {
+    "message": "Больше не показывать"
+  },
+  "today_label": {
+    "message": "СЕГОДНЯ"
+  },
+  "this_week_top_trackers": {
+    "message": "СЕГОДНЯ · ТОП ТРЕКЕРОВ"
+  },
+  "kpi_trackers_blocked": {
+    "message": "ПОДТВЕРЖДЁННЫЕ ТРЕКЕРЫ"
+  },
+  "kpi_senders_tracked": {
+    "message": "ПОДТВЕРЖДЁННЫЕ ОТПРАВИТЕЛИ"
+  },
+  "kpi_links_stripped": {
+    "message": "ПОДТВЕРЖДЁННЫЕ ССЫЛКИ-ТРЕКЕРЫ"
+  },
+  "cta_open_full_report": {
+    "message": "Открыть полный отчёт ↗"
+  },
+  "empty_today_message": {
+    "message": "Нет данных об отправителях подтверждённых событий."
+  },
+  "last_detection_with_value": {
+    "message": "Последний сигнал: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "report_title": {
+    "message": "Mailshade — Отчёт по трекерам"
+  },
+  "range_last_7_days": {
+    "message": "Последние 7 дней"
+  },
+  "range_last_30_days": {
+    "message": "Последние 30 дней"
+  },
+  "range_last_90_days": {
+    "message": "Последние 90 дней"
+  },
+  "export_csv": {
+    "message": "Экспорт в CSV"
+  },
+  "export_csv_pro": {
+    "message": "Экспорт в CSV — Pro"
+  },
+  "exporting_csv": {
+    "message": "Экспорт…"
+  },
+  "export_csv_error": {
+    "message": "Не удалось экспортировать отчёт. Попробуйте ещё раз."
+  },
+  "kpi_tracker_events": {
+    "message": "ПОДТВЕРЖДЁННЫЕ СОБЫТИЯ ТРЕКЕРОВ"
+  },
+  "kpi_senders_unique": {
+    "message": "ОТПРАВИТЕЛИ С ПОДТВЕРЖДЁННЫМИ СОБЫТИЯМИ"
+  },
+  "kpi_link_trackers": {
+    "message": "ПОДТВЕРЖДЁННЫЕ ССЫЛКИ-ТРЕКЕРЫ"
+  },
+  "kpi_vs_prev_period": {
+    "message": "К ПРЕДЫДУЩЕМУ ПЕРИОДУ"
+  },
+  "kpi_no_prior_data": {
+    "message": "НЕТ ДАННЫХ ЗА ПРОШЛЫЙ ПЕРИОД"
+  },
+  "top_senders": {
+    "message": "ОТПРАВИТЕЛИ С ПОДТВЕРЖДЁННЫМИ СОБЫТИЯМИ"
+  },
+  "table_sender": {
+    "message": "ОТПРАВИТЕЛЬ"
+  },
+  "table_trackers": {
+    "message": "ПОДТВЕРЖДЁННЫЕ СОБЫТИЯ"
+  },
+  "table_last_seen": {
+    "message": "ПОСЛЕДНИЙ РАЗ"
+  },
+  "empty_no_trackers_yet": {
+    "message": "Пока нет отправителей с подтверждёнными трекерами. Предполагаемые сигналы отображаются в недавней активности."
+  },
+  "empty_today_title": {
+    "message": "Сегодня нет подтверждённых событий трекеров"
+  },
+  "empty_today_body": {
+    "message": "Сегодня Mailshade не зарегистрировал подтверждённую активность трекеров в подключённых почтовых ящиках."
+  },
+  "empty_proton_caveat": {
+    "message": "Proton может удалить пиксели отслеживания или загрузить внешние изображения через прокси до проверки Mailshade. Нулевой счётчик не доказывает, что в исходном письме не было трекеров."
+  },
+  "tab_health_ready": { "message": "Подключено к этой вкладке почты." },
+  "tab_health_repaired": { "message": "Подключение к этой вкладке восстановлено." },
+  "tab_health_disabled": { "message": "Mailshade отключён для этой почты." },
+  "tab_health_permission_required": { "message": "Для этой почты нужен доступ к сайту." },
+  "tab_health_unavailable": {
+    "message": "Не удалось подключиться. Повторите попытку или обновите вкладку почты."
+  },
+  "tab_health_unavailable_generic": {
+    "message": "Не удалось проверить эту вкладку. Повторите попытку."
+  },
+  "tab_health_unsupported": {
+    "message": "Откройте поддерживаемую почту, чтобы проверить подключение."
+  },
+  "tab_health_manage": { "message": "Настроить" },
+  "tab_health_retry": { "message": "Повторить" },
+  "empty_last_detection_with_vendor": {
+    "message": "Последний сигнал: $1, источник: $2",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "2 days ago"
+      },
+      "2": {
+        "content": "$2",
+        "example": "MailChimp"
+      }
+    }
+  },
+  "empty_no_activity_yet": {
+    "message": "Активности пока нет."
+  },
+  "empty_no_events_7d_title": {
+    "message": "За последние 7 дней ничего"
+  },
+  "empty_no_events_7d_body": {
+    "message": "Откройте маркетинговое письмо в любом подключённом клиенте — и график начнёт заполняться."
+  },
+  "empty_no_senders_title": {
+    "message": "Пока никого"
+  },
+  "empty_no_senders_whitelist_body": {
+    "message": "Здесь появятся отправители без уведомлений. Запросы к известным конечным точкам пикселей отслеживания продолжат блокироваться."
+  },
+  "empty_no_senders_blocked_body": {
+    "message": "Здесь появятся отправители со строгой проверкой. Все внешние изображения считаются подозрительными трекерами."
+  },
+  "upgrade_label": {
+    "message": "Перейти на Pro"
+  },
+  "free_tier_senders_truncated": {
+    "message": "На бесплатном тарифе показываются топ-$1 отправителей. В Pro доступны топ-30.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "free_tier_activity_window": {
+    "message": "Бесплатный тариф — активность за последние 7 дней. В Pro доступна вся сохранённая история."
+  },
+  "filter_range_label": {
+    "message": "Период:"
+  },
+  "filter_clients_label": {
+    "message": "События из:"
+  },
+  "range_today": {
+    "message": "Сегодня"
+  },
+  "range_all": {
+    "message": "За всё время"
+  },
+  "range_custom": {
+    "message": "Произвольный"
+  },
+  "custom_from_label": {
+    "message": "С"
+  },
+  "custom_to_label": {
+    "message": "По"
+  },
+  "client_gmail": {
+    "message": "Gmail"
+  },
+  "client_outlook": {
+    "message": "Outlook"
+  },
+  "client_office365": {
+    "message": "Microsoft 365"
+  },
+  "client_superhuman": {
+    "message": "Superhuman Mail"
+  },
+  "client_yahoo": {
+    "message": "Yahoo Mail"
+  },
+  "client_protonmail": {
+    "message": "Proton Mail"
+  },
+  "activity_over_time": {
+    "message": "АКТИВНОСТЬ ВО ВРЕМЕНИ"
+  },
+  "recent_activity_title": {
+    "message": "НЕДАВНЯЯ АКТИВНОСТЬ (ПОСЛЕДНИЕ 50)"
+  },
+  "log_time": {
+    "message": "ВРЕМЯ"
+  },
+  "log_sender": {
+    "message": "ОТПРАВИТЕЛЬ"
+  },
+  "log_tracker": {
+    "message": "СИГНАЛ"
+  },
+  "log_client": {
+    "message": "КЛИЕНТ"
+  },
+  "log_sender_unknown": {
+    "message": "Неизвестный отправитель"
+  },
+  "table_action": {
+    "message": "ДЕЙСТВИЕ"
+  },
+  "action_block": {
+    "message": "Строгая проверка"
+  },
+  "action_blocked": {
+    "message": "Строго"
+  },
+  "kpi_delta_with_value": {
+    "message": "$1 к пред.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "▲ 24%"
+      }
+    }
+  },
+  "tooltip_kpi_blocked": {
+    "message": "Подтверждённые ресурсы трекеров, обнаруженные Mailshade; известные пиксельные эндпоинты блокируются на сетевом уровне."
+  },
+  "tooltip_kpi_senders": {
+    "message": "Уникальные домены отправителей, связанные с подтверждёнными событиями трекеров."
+  },
+  "tooltip_kpi_link_trackers": {
+    "message": "Подтверждённые ссылки-переадресации для отслеживания, найденные Mailshade до нажатия."
+  },
+  "tooltip_kpi_vs_prev": {
+    "message": "Изменение по сравнению с тем же окном за прошлый период. Меньше — лучше."
+  },
+  "skeleton_kpi_loading": {
+    "message": "Загрузка карточки KPI"
+  },
+  "skeleton_chart_loading": {
+    "message": "Загрузка графика активности"
+  },
+  "skeleton_table_loading": {
+    "message": "Загрузка таблицы отправителей"
+  },
+  "toast_dismiss_label": {
+    "message": "Закрыть уведомление"
+  },
+  "toast_region_label": {
+    "message": "Уведомления"
+  },
+  "toast_wipe_error": {
+    "message": "Не удалось удалить данные. Попробуйте ещё раз."
+  },
+  "toast_clear_history_success": {
+    "message": "История трекеров очищена."
+  },
+  "toast_clear_all_success": {
+    "message": "Все данные Mailshade удалены."
+  },
+  "toast_export_success": {
+    "message": "JSON-экспорт скачан."
+  },
+  "toast_export_error": {
+    "message": "Не удалось экспортировать данные. Попробуйте ещё раз."
+  },
+  "toast_sender_whitelisted": {
+    "message": "Отключены уведомления для $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_sender_blocked": {
+    "message": "Строгая проверка включена для $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "toast_onboarding_clients_enabled": {
+    "message": "Подключено клиентов: $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "toast_onboarding_finish_error": {
+    "message": "Не удалось завершить онбординг. Проверьте консоль и повторите."
+  },
+  "confirm_wipe_title": {
+    "message": "Удалить все данные Mailshade?"
+  },
+  "confirm_wipe_body": {
+    "message": "Будут удалены история трекеров, настройки, состояние онбординга и локальная лицензия. Разрешениями сайтов управляет Chrome."
+  },
+  "confirm_clear_history_title": {
+    "message": "Очистить историю трекеров?"
+  },
+  "confirm_clear_history_body": {
+    "message": "Все события и статистика отправителей будут удалены. Настройки и лицензия сохранятся."
+  },
+  "confirm_sender_remove_title": {
+    "message": "Удалить домен?"
+  },
+  "confirm_sender_remove_body": {
+    "message": "$1 больше не будет в этом списке.",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "confirm_cancel_label": {
+    "message": "Отмена"
+  },
+  "settings_title": {
+    "message": "Mailshade — Настройки"
+  },
+  "settings_subtitle": {
+    "message": "Настройте почтовые клиенты, Mailshade Shield, списки разрешений и Pro-функции."
+  },
+  "section_clients": {
+    "message": "Почтовые клиенты"
+  },
+  "clients_intro": {
+    "message": "Mailshade работает только в тех почтовых клиентах, которые вы явно включили. Никаких широких разрешений."
+  },
+  "onboarding_welcome_title": {
+    "message": "Добро пожаловать в Mailshade"
+  },
+  "onboarding_welcome_subtitle": {
+    "message": "Останавливайте трекинг в письмах и смотрите, кто пытался следить."
+  },
+  "onboarding_get_started": {
+    "message": "Начать →"
+  },
+  "onboarding_progress_label": {
+    "message": "Прогресс онбординга"
+  },
+  "onboarding_step_back": {
+    "message": "Назад"
+  },
+  "onboarding_step_continue": {
+    "message": "Продолжить →"
+  },
+  "onboarding_step_waiting_permission": {
+    "message": "Ожидаем…"
+  },
+  "onboarding_clients_title": {
+    "message": "Выберите почтовых клиентов"
+  },
+  "onboarding_clients_subtitle": {
+    "message": "Выберите клиентов, которые должен защищать Mailshade. Доступ запросим только к выбранным сайтам — ни к чему больше."
+  },
+  "onboarding_clients_data_disclosure": {
+    "message": "На включённых сайтах Mailshade обрабатывает имя/адрес отправителя, непрозрачные ID сообщения или цепочки и URL изображений/ссылок для обнаружения трекеров. Тема и текст письма не извлекаются для атрибуции, не сохраняются и не передаются. В Outlook, Superhuman и Yahoo локально может разбираться accessibility label строки с данными отправителя, который также может содержать тему. Вложения и списки получателей не читаются и не сохраняются. История остаётся локальной; намерение включить клиент может использовать Chrome Sync, а действующие host grants остаются локальными в этом профиле браузера. После окончания пробного или платного периода история вне видимого 7-дневного отчёта Free может локально храниться в течение фиксированного 14-дневного периода восстановления и экспорта."
+  },
+  "history_retention_disclosure_title": {
+    "message": "Обновление хранения истории"
+  },
+  "history_retention_disclosure_body": {
+    "message": "После окончания пробного или платного периода история трекеров вне видимого 7-дневного отчёта Free может оставаться на этом устройстве в течение фиксированного 14-дневного периода восстановления и экспорта. Эта локальная история не отправляется в Mailshade."
+  },
+  "history_retention_disclosure_dismiss": {
+    "message": "Понятно"
+  },
+  "history_retention_disclosure_error": {
+    "message": "Не удалось сохранить подтверждение. Повторите попытку."
+  },
+  "onboarding_clients_permission_waiting": {
+    "message": "Подтвердите запрос разрешения Chrome, чтобы продолжить."
+  },
+  "onboarding_clients_permission_denied": {
+    "message": "Для некоторых клиентов разрешение не выдано. Их можно включить позже в настройках."
+  },
+  "onboarding_trial_title": {
+    "message": "Pro-триал на 14 дней активирован"
+  },
+  "onboarding_trial_body": {
+    "message": "Вся сохранённая история, топ-30 отправителей, CSV-экспорт и управление отправителями на 14 дней — без карты."
+  },
+  "onboarding_first_action_title": {
+    "message": "Готово!"
+  },
+  "onboarding_first_action_subtitle": {
+    "message": "Откройте почту, чтобы увидеть Mailshade в работе, или перейдите сразу к дашборду."
+  },
+  "onboarding_open_inbox_cta": {
+    "message": "Открыть почту"
+  },
+  "onboarding_view_dashboard_cta": {
+    "message": "Перейти к дашборду"
+  },
+  "gmail_banner_sender_prefix": {
+    "message": "Отправитель:"
+  },
+  "gmail_banner_details": {
+    "message": "Подробнее"
+  },
+  "gmail_banner_dismiss": {
+    "message": "Закрыть"
+  },
+  "outlook_banner_sender_prefix": {
+    "message": "Отправитель:"
+  },
+  "outlook_banner_details": {
+    "message": "Подробнее"
+  },
+  "outlook_banner_dismiss": {
+    "message": "Закрыть"
+  },
+  "superhuman_banner_sender_prefix": {
+    "message": "Отправитель:"
+  },
+  "superhuman_banner_details": {
+    "message": "Подробнее"
+  },
+  "superhuman_banner_dismiss": {
+    "message": "Закрыть"
+  },
+  "yahoo_banner_sender_prefix": {
+    "message": "Отправитель:"
+  },
+  "yahoo_banner_details": {
+    "message": "Подробнее"
+  },
+  "yahoo_banner_dismiss": {
+    "message": "Закрыть"
+  },
+  "protonmail_banner_sender_prefix": {
+    "message": "Отправитель:"
+  },
+  "protonmail_banner_details": {
+    "message": "Подробнее"
+  },
+  "protonmail_banner_dismiss": {
+    "message": "Закрыть"
+  },
+  "link_warning_title": {
+    "message": "Эта ссылка — трекер"
+  },
+  "link_warning_body": {
+    "message": "Mailshade может открыть страницу назначения напрямую, не переходя по распознанной отслеживающей переадресации."
+  },
+  "link_warning_opaque_title": {
+    "message": "Отслеживающая переадресация"
+  },
+  "link_warning_opaque_body": {
+    "message": "Mailshade распознал отслеживающую переадресацию, но её конечный адрес скрыт. При продолжении откроется отслеживаемая ссылка."
+  },
+  "link_warning_continue_tracked": {
+    "message": "Продолжить по отслеживаемой ссылке"
+  },
+  "link_warning_possible_title": {
+    "message": "Возможная отслеживающая переадресация"
+  },
+  "link_warning_possible_body": {
+    "message": "Эта ссылка похожа на отслеживающую переадресацию, но Mailshade не может проверить её конечный адрес. Проверьте URL перед продолжением."
+  },
+  "link_warning_continue_possible": {
+    "message": "Перейти по ссылке"
+  },
+  "link_warning_allow_domain": {
+    "message": "Разрешить этот домен"
+  },
+  "link_warning_original_label": {
+    "message": "Исходный URL"
+  },
+  "link_warning_real_label": {
+    "message": "Реальный адрес"
+  },
+  "link_warning_open_directly": {
+    "message": "Открыть напрямую"
+  },
+  "link_warning_open_original": {
+    "message": "Открыть исходную"
+  },
+  "link_warning_whitelist": {
+    "message": "Разрешить этот домен трекера"
+  },
+  "link_warning_whitelist_error": {
+    "message": "Не удалось сохранить этот домен. Попробуйте ещё раз."
+  },
+  "link_warning_cancel": {
+    "message": "Отмена"
+  },
+  "trial_active_n_days": {
+    "message": "✦ ТРИАЛ — закончится $1",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "11"
+      }
+    }
+  },
+  "trial_3_days_left_cta": {
+    "message": "✦ Триал закончится $1 — закрепите цену основателя сейчас",
+    "placeholders": {
+      "1": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "trial_expired_cta": {
+    "message": "Триал закончился — перейдите на Pro, чтобы хранить историю дольше 7 дней"
+  },
+  "section_general": {
+    "message": "Общее"
+  },
+  "section_blocking": {
+    "message": "Mailshade Shield"
+  },
+  "section_senders": {
+    "message": "Отправители"
+  },
+  "section_domains": {
+    "message": "Домены"
+  },
+  "section_reports": {
+    "message": "Отчёты"
+  },
+  "section_privacy": {
+    "message": "Приватность"
+  },
+  "section_upgrade": {
+    "message": "Обновление"
+  },
+  "section_about": {
+    "message": "О программе"
+  },
+  "section_general_intro": {
+    "message": "Тема, язык и настройки уведомлений."
+  },
+  "blocking_intro": {
+    "message": "Защита от отслеживания работает независимо. Дополнительная блокировка рекламы в веб-почте блокирует запросы к известным рекламным серверам только во включённых почтовых клиентах."
+  },
+  "shield_tracker_title": {
+    "message": "Защита от отслеживания в письмах"
+  },
+  "shield_tracker_description": {
+    "message": "Блокирует известные запросы пикселей отслеживания и обнаруживает другие пиксели отслеживания во включённых почтовых клиентах."
+  },
+  "shield_unknown_pixel_action_title": {
+    "message": "Действие для неизвестных пикселей"
+  },
+  "shield_unknown_pixel_action_description": {
+    "message": "Выберите: только отмечать предполагаемые неизвестные пиксели или также нейтрализовать в открытом письме прямые изображения с самой высокой уверенностью."
+  },
+  "shield_unknown_pixel_detect_only": {
+    "message": "Только обнаруживать (рекомендуется)"
+  },
+  "shield_unknown_pixel_detect_only_description": {
+    "message": "Записывать предполагаемые неизвестные пиксели, не изменяя изображение."
+  },
+  "shield_unknown_pixel_neutralize": {
+    "message": "Нейтрализовать прямые изображения с высокой уверенностью"
+  },
+  "shield_unknown_pixel_neutralize_description": {
+    "message": "Явно разрешить замену только предполагаемых прямых изображений, совпавших с самыми надёжными признаками размера и URL. Изображения через прокси почтового сервиса остаются только обнаруживаемыми."
+  },
+  "shield_unknown_pixel_limitations": {
+    "message": "DOM-нейтрализация не гарантирует остановку уже начавшегося сетевого запроса. Если отключить её, уже нейтрализованные изображения останутся такими до перезагрузки страницы."
+  },
+  "shield_ad_blocking_title": {
+    "message": "Блокировка рекламы в веб-почте"
+  },
+  "shield_ad_blocking_description": {
+    "message": "Блокирует запросы к известным рекламным серверам только во включённых почтовых клиентах. Реклама, которую показывает сам почтовый провайдер, может остаться."
+  },
+  "shield_ad_blocking_off": {
+    "message": "Выключена"
+  },
+  "shield_ad_blocking_off_description": {
+    "message": "Не блокировать рекламные запросы. Защита от отслеживания в письмах продолжит работать без изменений."
+  },
+  "shield_ad_blocking_webmail": {
+    "message": "Во включённых почтовых клиентах"
+  },
+  "shield_ad_blocking_webmail_description": {
+    "message": "Блокировать запросы к известным рекламным серверам только при работе в почтовых клиентах, включённых выше."
+  },
+  "shield_ad_blocking_independent": {
+    "message": "Блокировка рекламы не влияет на защиту от отслеживания в письмах."
+  },
+  "senders_intro": {
+    "message": "Отключайте обнаружения и предупреждения ссылок для отправителя или включайте строгую проверку. Известные конечные точки пикселей отслеживания остаются заблокированными."
+  },
+  "domains_intro": {
+    "message": "Домены трекеров, запросы пикселей к которым Mailshade должен разрешать."
+  },
+  "reports_intro": {
+    "message": "Период по умолчанию при открытии отчёта."
+  },
+  "privacy_intro": {
+    "message": "История трекеров остаётся на устройстве. Chrome может синхронизировать настройки; платные функции и необязательные отчёты о сбоях используют сервисы из политики конфиденциальности."
+  },
+  "upgrade_intro": {
+    "message": "Откройте всю сохранённую историю, топ-30 отправителей, CSV-экспорт и управление отправителями."
+  },
+  "about_intro": {
+    "message": "Версия и контакты."
+  },
+  "pro_badge_label": {
+    "message": "PRO"
+  },
+  "settings_theme": {
+    "message": "Тема"
+  },
+  "settings_language": {
+    "message": "Язык"
+  },
+  "settings_language_description": {
+    "message": "Выберите язык для всех экранов Mailshade."
+  },
+  "language_auto": {
+    "message": "Использовать язык браузера"
+  },
+  "theme_auto": {
+    "message": "Авто"
+  },
+  "theme_light": {
+    "message": "Светлая"
+  },
+  "theme_dark": {
+    "message": "Тёмная"
+  },
+  "settings_reduce_motion": {
+    "message": "Уменьшить анимацию"
+  },
+  "settings_show_toasts": {
+    "message": "Показывать подтверждения в Настройках"
+  },
+  "settings_aggressiveness": {
+    "message": "Чувствительность обнаружения неизвестных пикселей"
+  },
+  "settings_agg_strict": {
+    "message": "Строго"
+  },
+  "settings_agg_balanced": {
+    "message": "Сбалансированно (рекомендуется)"
+  },
+  "settings_agg_permissive": {
+    "message": "Лояльно"
+  },
+  "settings_block_link_trackers": {
+    "message": "Обнаруживать и разворачивать поддерживаемые трекинговые ссылки"
+  },
+  "settings_show_indicator": {
+    "message": "Показывать «глаз»-индикатор в строках писем"
+  },
+  "settings_show_link_warning": {
+    "message": "Предупреждать перед открытием ссылок с обёрткой-трекером"
+  },
+  "settings_default_range": {
+    "message": "Период по умолчанию"
+  },
+  "settings_telemetry": {
+    "message": "Отправлять отфильтрованные отчёты о сбоях (необязательно, по умолчанию выкл.)"
+  },
+  "senders_whitelist_title": {
+    "message": "Отправители без уведомлений (скрыть обнаружения и предупреждения)"
+  },
+  "senders_blocked_title": {
+    "message": "Отправители со строгой проверкой"
+  },
+  "senders_domain_placeholder": {
+    "message": "например, example.com"
+  },
+  "senders_add": {
+    "message": "Добавить"
+  },
+  "senders_remove": {
+    "message": "Удалить"
+  },
+  "senders_invalid_domain": {
+    "message": "Введите корректный домен, например example.com"
+  },
+  "domains_placeholder": {
+    "message": "например, images.example.com"
+  },
+  "domains_empty": {
+    "message": "Разрешённых доменов трекеров пока нет."
+  },
+  "upsell_senders_body": {
+    "message": "Pro открывает отключение уведомлений и строгую проверку по отправителям. В Free доступен только просмотр."
+  },
+  "upsell_cta_upgrade": {
+    "message": "Перейти к Pro"
+  },
+  "privacy_local_only": {
+    "message": "История трекеров: локальный IndexedDB. Настройки: Chrome Sync. Отчёты о сбоях: необязательны и по умолчанию выключены."
+  },
+  "privacy_export_title": {
+    "message": "Экспорт всех данных"
+  },
+  "privacy_export_explainer": {
+    "message": "Скачать все данные Mailshade в JSON: историю трекеров, настройки, onboarding и платный статус. Файл может содержать лицензионный ключ."
+  },
+  "privacy_export_button": {
+    "message": "Экспортировать JSON"
+  },
+  "privacy_clear_history_title": {
+    "message": "Очистить историю трекеров"
+  },
+  "privacy_clear_history_explainer": {
+    "message": "Удалить события и статистику отправителей, сохранив настройки и лицензию."
+  },
+  "privacy_clear_history_button": {
+    "message": "Очистить историю"
+  },
+  "privacy_clear_all_title": {
+    "message": "Удалить все данные Mailshade"
+  },
+  "privacy_clear_all_explainer": {
+    "message": "Удалить историю, настройки, онбординг и локальную лицензию. Разрешения сайтов Chrome не изменятся."
+  },
+  "privacy_clear_all_button": {
+    "message": "Удалить все данные"
+  },
+  "pricing_founders_title": {
+    "message": "Founders Lifetime"
+  },
+  "pricing_lifetime_title": {
+    "message": "Lifetime"
+  },
+  "pricing_annual_title": {
+    "message": "Годовая"
+  },
+  "pricing_monthly_title": {
+    "message": "Месячная"
+  },
+  "pricing_badge_founder": {
+    "message": "Только первые 1000"
+  },
+  "pricing_cta_buy": {
+    "message": "Купить"
+  },
+  "pricing_cta_loading": {
+    "message": "Открываем оплату…"
+  },
+  "pricing_checkout_error": {
+    "message": "Не удалось открыть оплату. Попробуйте ещё раз."
+  },
+  "pricing_billing_country": { "message": "Страна или регион оплаты" },
+  "pricing_billing_country_other": { "message": "Другая страна или регион (USD)" },
+  "pricing_billing_country_resume": { "message": "Этот выбор действует для новых оплат. Уже открытая оплата сохраняет исходную валюту." },
+  "pricing_checkout_local_unavailable": {
+    "message": "Региональная цена временно недоступна."
+  },
+  "pricing_checkout_partial_unavailable": {
+    "message": "Можно выбрать тариф, для которого указана цена. Нажмите «Повторить», чтобы загрузить недостающие цены."
+  },
+  "pricing_checkout_price_changed": {
+    "message": "Цена изменилась. Перед продолжением проверьте новую цену — $PRICE$.",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_use_usd": {
+    "message": "Продолжить за $PRICE$",
+    "placeholders": {
+      "price": {
+        "content": "$1"
+      }
+    }
+  },
+  "pricing_checkout_tab_choice": {
+    "message": "Если страница оплаты ещё открыта, вернитесь в прежнюю вкладку. Если вы ушли с неё, снова откройте ту же сессию оплаты."
+  },
+  "pricing_checkout_use_original_tab": {
+    "message": "Вернуться в прежнюю вкладку"
+  },
+  "pricing_checkout_open_new_tab": {
+    "message": "Снова открыть оплату"
+  },
+  "pricing_checkout_resume_price": {
+    "message": "Откройте страницу оплаты снова, чтобы увидеть цену этой покупки."
+  },
+  "pricing_coming_soon": {
+    "message": "Скоро"
+  },
+  "upgrade_feature_unlimited_history": {
+    "message": "Вся сохранённая история трекеров"
+  },
+  "upgrade_feature_full_sender_list": {
+    "message": "Полный список топ-30 отправителей"
+  },
+  "upgrade_feature_link_unwrap": {
+    "message": "Экспорт отчёта в CSV"
+  },
+  "upgrade_feature_custom_domains": {
+    "message": "Отключение уведомлений и строгая проверка отправителей"
+  },
+  "upgrade_already_pro": {
+    "message": "Pro уже активен в этом профиле. Спасибо за поддержку."
+  },
+  "upgrade_paid_account_note": {
+    "message": "У Mailshade нет отдельного аккаунта. Платёжный провайдер управляет покупками по почте, которую вы указали при оплате."
+  },
+  "billing_manage_button": {
+    "message": "Управлять покупкой"
+  },
+  "billing_manage_loading": {
+    "message": "Открываем управление покупкой…"
+  },
+  "billing_manage_success": {
+    "message": "Управление покупкой открыто в новой вкладке."
+  },
+  "billing_manage_fallback": {
+    "message": "Открываем портал покупок. Используйте почту из чека."
+  },
+  "upgrade_restore_title": {
+    "message": "Восстановить в другом браузере"
+  },
+  "upgrade_restore_body": {
+    "message": "Используйте лицензионный ключ из чека или личного кабинета покупателя, чтобы активировать Mailshade Pro в другом профиле Chrome. Выберите продавца, указанного в чеке."
+  },
+  "license_seller_label": {
+    "message": "Продавец из чека"
+  },
+  "license_seller_placeholder": {
+    "message": "Выберите продавца"
+  },
+  "license_key_helper": {
+    "message": "Есть лицензионный ключ? Вставьте его здесь:"
+  },
+  "license_key_placeholder": {
+    "message": "XXXX-XXXX-XXXX-XXXX"
+  },
+  "license_activate_button": {
+    "message": "Активировать"
+  },
+  "license_state_loading": {
+    "message": "Проверяем лицензию…"
+  },
+  "license_state_valid": {
+    "message": "Активировано — Pro-функции разблокированы"
+  },
+  "license_state_invalid": {
+    "message": "Неверный ключ лицензии"
+  },
+  "license_state_revoked": {
+    "message": "Лицензия неактивна. Проверьте продавца и ключ в чеке."
+  },
+  "license_state_network_error": {
+    "message": "Ошибка сети — не удалось проверить лицензию"
+  },
+  "about_version_label": {
+    "message": "Версия:"
+  },
+  "about_storage_label": {
+    "message": "Хранение данных:"
+  },
+  "about_local_only": {
+    "message": "История трекеров локальна; настройки могут синхронизироваться через Chrome"
+  },
+  "contextmenu_block_sender": {
+    "message": "Mailshade: строгая проверка этого отправителя"
+  },
+  "contextmenu_whitelist_sender": {
+    "message": "Mailshade: отключить обнаружения для отправителя"
+  },
+  "badge_setup_incomplete_title": {
+    "message": "Mailshade — настройка не завершена. Нажмите для настройки."
+  },
+  "clients_setup_incomplete_hint": {
+    "message": "Mailshade установлен, но ещё не активен. Отметьте клиент ниже, чтобы включить блокировку трекеров в вашем почтовом ящике."
+  },
+  "client_local_grant_needed": {
+    "message": "Нужен доступ на этом устройстве"
+  },
+  "popup_setup_incomplete_cta": {
+    "message": "Настроить Mailshade →"
+  },
+  "in_page_eye_confirmed": {
+    "message": "Подтверждённый сигнал трекера: $SOURCE$",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "Mailchimp"
+      }
+    }
+  },
+  "in_page_eye_suspected": {
+    "message": "Возможный сигнал отслеживания: $SOURCE$",
+    "placeholders": {
+      "SOURCE": {
+        "content": "$1",
+        "example": "unknown.example"
+      }
+    }
+  },
+  "in_page_banner_confirmed": {
+    "message": "Mailshade обнаружил в этом письме подтверждённые пиксели отслеживания: $PIXELS$; подтверждённые ссылки отслеживания: $LINKS$.",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "in_page_banner_suspected_only": {
+    "message": "Mailshade обнаружил в этом письме возможные сигналы отслеживания: $SUSPECTED$; ни один из них не подтверждён.",
+    "placeholders": {
+      "SUSPECTED": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "in_page_banner_mixed": {
+    "message": "Mailshade обнаружил в этом письме подтверждённые пиксели отслеживания: $PIXELS$, подтверждённые ссылки отслеживания: $LINKS$ и предполагаемые сигналы: $SUSPECTED$.",
+    "placeholders": {
+      "PIXELS": {
+        "content": "$1",
+        "example": "3"
+      },
+      "LINKS": {
+        "content": "$2",
+        "example": "1"
+      },
+      "SUSPECTED": {
+        "content": "$3",
+        "example": "2"
+      }
+    }
+  },
+  "confidence_confirmed": {
+    "message": "Подтверждено"
+  },
+  "confidence_suspected": {
+    "message": "Предположительно"
+  },
+  "activity_action_dom_neutralized": {
+    "message": "Действие: нейтрализовано в письме"
+  },
+  "activity_action_detected": {
+    "message": "Действие: только обнаружено"
+  },
+  "activity_delivery_direct": {
+    "message": "Доставка: напрямую"
+  },
+  "activity_delivery_gmail_proxy": {
+    "message": "Доставка: прокси Gmail"
+  },
+  "activity_delivery_provider_proxy": {
+    "message": "Доставка: прокси почтового сервиса"
+  },
+  "activity_delivery_unknown": {
+    "message": "Доставка: неизвестна"
+  },
+  "suspected_signals_with_value": {
+    "message": "Предполагаемых сигналов: $COUNT$ (не включены в подтверждённые итоги)",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  }
+}

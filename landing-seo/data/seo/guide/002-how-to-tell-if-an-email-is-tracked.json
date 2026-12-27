@@ -1,0 +1,48 @@
+{
+  "slug": "how-to-tell-if-an-email-is-tracked",
+  "title": "How to tell if an email is tracked (and block it)",
+  "description": "Check an email for hidden tracking images and tracked links. Learn what a detection means, how to use Mailshade, and why no warning is not proof of no tracking.",
+  "h1": "How to tell if an email is being tracked",
+  "lead": "You usually cannot tell whether an email is tracked just by looking at its text. A tiny remote image or a tracked link can be invisible in the message layout. A detector can help identify these signals, but detecting a tracker and preventing a network request are different things. Start with the checks below; do not click a suspicious link just to test it. Mailshade checks opened messages locally and keeps detection history on your device. Its known-tracker network rules operate separately from those message indicators. A mail provider may already have fetched or cached an image before you open the message.",
+  "body": "<h2>Three signals to look for</h2><ul><li>A small or hidden image loaded from a remote address.</li><li>A link whose address is a redirect rather than the destination you expected.</li><li>A local detection indicator identifying a known tracker or a suspected pixel.</li></ul><p>These are clues, not proof of a sender's intent. Normal images and legitimate redirects also exist.</p><h2>Check a message with Mailshade</h2><ol><li>Install Mailshade from the <a href=\"https://chromewebstore.google.com/detail/opdjbaphkkfkngiaafcdaommanebfamn?utm_source=mailshade.org&amp;utm_medium=referral&amp;utm_campaign=seo_detect_tracking\">Chrome Web Store</a>, enable your supported mail client, and grant its site permission.</li><li>Reload the inbox and open the message you want to inspect.</li><li>Look for the detection indicator and read the matched tracker origin. When the client supplies a stable identity, the matching inbox row can also be marked.</li><li>Open Reports to review detected activity by sender and date. Core protection and the rolling seven-day report remain free after the trial.</li></ol><h2>Does a warning mean the tracker was blocked?</h2><p>Not necessarily. Chrome network rules cancel browser requests matching Mailshade's reviewed tracking-pixel catalog. The message scan can also detect unknown suspected pixels or tracking links. Its report is detection evidence, not a guarantee that every request was prevented.</p><h2>Why no warning is not an all-clear</h2><p>The scan may not recognize an unknown tracking technique or a provider-specific delivery path. Mail providers can fetch and cache images before the extension sees the message. Mailshade cannot undo those earlier requests. Do not treat a missing indicator as proof that the sender has received no signal.</p><h2>What to do next</h2><p>Keep known-tracker protection enabled, review recognized link destinations before following them, and use the <a href=\"/guide/how-to-block-email-tracking/\">blocking guide</a> for prevention. Unknown pixels remain detect-only unless you explicitly enable the narrower neutralization option.</p>",
+  "faq": [
+    {
+      "q": "Can I tell an email is tracked just by reading it?",
+      "a": "Not reliably. A tracking image can be visually unobtrusive. A tool such as Mailshade can identify signals that match its local detection logic, but an absence of a match is not proof that no unsupported technique exists."
+    },
+    {
+      "q": "Does the red-eye overlay work outside Gmail?",
+      "a": "Yes. In each opted-in integration, Mailshade can show an opened-message detection and, where the webmail exposes stable identity, mark the matching inbox row. It reports the tracker origin matched by the local scan."
+    },
+    {
+      "q": "Does detecting a tracker also block it?",
+      "a": "Mailshade uses declarativeNetRequest to cancel receiver-side browser requests matching its reviewed tracker-pixel endpoint catalog. Its DOM scan can also detect heuristic pixels and supported tracking links, so a dashboard detection is not by itself proof that every associated request was blocked."
+    },
+    {
+      "q": "Will checking for trackers send my email anywhere?",
+      "a": "Detection runs locally, and core inbox history is not sent to Mailshade servers. Message bodies are not stored. Preferences may use Chrome Sync. Paid activation and optional crash reporting are separate data flows described in the Privacy Policy."
+    },
+    {
+      "q": "Is Mailshade free to check my email for trackers?",
+      "a": "Yes. Core pixel protection, message indicators, tracking-link warnings and a rolling seven-day report remain free after the included 14-day Pro trial. Paid plans add longer-history reporting, filtered CSV export and sender controls."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "slug": "how-to-block-email-tracking",
+      "title": "How to block email tracking",
+      "kind": "guide"
+    },
+    {
+      "slug": "how-email-tracking-works",
+      "title": "How email tracking works",
+      "kind": "guide"
+    },
+    {
+      "slug": "mailshade-vs-ugly-email",
+      "title": "Mailshade vs Ugly Email",
+      "kind": "compare"
+    }
+  ],
+  "lastModified": "2026-10-18"
+}

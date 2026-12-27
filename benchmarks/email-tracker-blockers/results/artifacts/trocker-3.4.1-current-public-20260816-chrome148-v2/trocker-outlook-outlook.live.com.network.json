@@ -1,0 +1,105 @@
+{
+  "clientId": "outlook",
+  "controlRequestObserved": true,
+  "fixtureProtocolVersion": "webmail-dom-v1",
+  "fixtureSha256": "bae085c10dbd724793cab2e5b3a6f80123985a79b2f32815de91e0e8e9b521d5",
+  "measurement": {
+    "mode": "selector-fingerprint",
+    "readinessSelector": null,
+    "readinessSelectorsByClient": null,
+    "requirePositiveCalibration": true,
+    "selector": "img.trsgn"
+  },
+  "origin": "https://outlook.live.com",
+  "probeSemantics": "independently-documented-sanitized-patterns-client-scoped-gmail-proxy-derivatives-and-known-benign-controls-intercepted-before-dispatch",
+  "rows": [
+    {
+      "caseId": "tracker-gmass-x-o",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-mailchimp-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-constant-contact-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-sendgrid-wf-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": false
+    },
+    {
+      "caseId": "tracker-hubspot-sidekick-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "tracker-customerio-open",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-gmass-article-hero",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-hubspot-article-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-sendgrid-favicon",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-customerio-doc-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-observed-postmark-doc-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-transparent-1x1",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-css-1x1",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    },
+    {
+      "caseId": "benign-controlled-regular-image",
+      "detectionObserved": false,
+      "probeInjected": true,
+      "requestObserved": true
+    }
+  ],
+  "runtimeReady": true,
+  "schemaVersion": "1.0.0",
+  "settleMs": 1500,
+  "unexpectedOutboundOrigins": []
+}
